@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>☕ LoFi 咖啡時光 ☕</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&family=Quicksand:wght@400;600;700&display=swap');
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  font-family:'Quicksand','Noto Sans TC',sans-serif;
+  background:#1a1a2e; overflow:hidden; height:100vh;
+  display:flex; align-items:center; justify-content:center;
+  user-select:none;
+}
+#bg-canvas{position:fixed;top:0;left:0;z-index:0}
+.app {
+  position:relative; z-index:1;
+  background:rgba(26,26,46,0.7); backdrop-filter:blur(20px);
+  border-radius:32px; padding:40px;
+  width:520px; max-width:92vw;
+  border:1px solid rgba(255,255,255,0.08);
+  box-shadow:0 30px 80px rgba(0,0,0,0.6);
+  text-align:center;
+}
+/* Cassette */
+.cassette {
+  position:relative; width:240px; height:160px;
+  margin:0 auto 24px; perspective:600px;
+  cursor:pointer;
+}
+.cassette-inner {
+  position:absolute; inset:0;
+  background:linear-gradient(145deg,#2d2d44,#1e1e32);
+  border-radius:16px 16px 20px 20px;
+  border:2px solid rgba(255,255,255,0.06);
+  box-shadow:0 8px 24px rgba(0,0,0,0.4);
+  transition:transform .15s;
+}
+.cassette:hover .cassette-inner{transform:scale(1.03)}
+.cassette-label {
+  position:absolute; top:16px; left:50%; transform:translateX(-50%);
+  width:160px; height:60px;
+  background:linear-gradient(135deg,#f7d794,#f5cd79);
+  border-radius:6px; display:flex; flex-direction:column;
+  align-items:center; justify-content:center;
+  font-size:11px; color:#2d2d44; font-weight:700;
+  letter-spacing:1px; text-transform:uppercase;
+}
+.cassette-label span{font-size:8px;opacity:.6;margin-top:2px}
+.reel {
+  position:absolute; bottom:22px;
+  width:48px; height:48px; border-radius:50%;
+  background:radial-gradient(circle,#3d3d5c 30%,#2a2a42 70%);
+  border:2px solid rgba(255,255,255,0.1);
+  display:flex; align-items:center; justify-content:center;
+}
+.reel-l{left:52px}.reel-r{right:52px}
+.reel-hole{
+  width:20px;height:20px;border-radius:50%;
+  background:radial-gradient(circle,#1a1a2e,#2d2d44);
+  transition:transform .8s linear;
+}
+.spinning{animation:spin 2s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tape-path{
+  position:absolute;bottom:44px;left:76px;right:76px;height:4px;
+  background:rgba(255,255,255,0.06);border-radius:2px;overflow:hidden;
+}
+.tape-line{
+  height:100%;width:0%;background:linear-gradient(90deg,#f7d794,#f5cd79);
+  border-radius:2px;transition:width .3s;
+}
+
+h1{font-size:22px;color:#f7d794;font-weight:700;letter-spacing:2px}
+.sub{font-size:13px;color:rgba(255,255,255,0.4);margin:4px 0 20px}
+
+/* Controls */
+.controls{display:flex;gap:12px;justify-content:center;margin:20px 0}
+.btn{
+  width:48px;height:48px;border-radius:50%;border:none;
+  background:rgba(255,255,255,0.06);
+  color:#f7d794;font-size:20px;cursor:pointer;
+  transition:all .2s;display:flex;align-items:center;justify-content:center;
+}
+.btn:hover{background:rgba(247,215,148,0.2);transform:scale(1.1)}
+.btn.active{background:#f7d794;color:#1a1a2e}
+
+/* Visualizer */
+.visualizer{
+  display:flex;align-items:flex-end;justify-content:center;
+  gap:4px;height:80px;margin:16px 0 8px;
+}
+.vis-bar{
+  width:6px;border-radius:3px 3px 0 0;
+  background:linear-gradient(to top,#f7d794,#e77f67);
+  transition:height .1s ease;height:4px;
+}
+
+/* Info */
+.info{font-size:12px;color:rgba(255,255,255,0.3);margin-top:12px}
+.info span{color:#f7d794;cursor:pointer}
+.info span:hover{text-decoration:underline}
+.eq-grid{
+  display:grid;grid-template-columns:repeat(8,1fr);gap:2px;
+  margin:16px 0;height:4px;
+}
+.eq-dot{background:#f7d794;border-radius:1px;opacity:.15;transition:all .15s}
+.eq-dot.on{opacity:.7;box-shadow:0 0 6px rgba(247,215,148,0.4)}
+
+/* Record player overlay */
+.record{
+  position:fixed;bottom:-120px;right:-120px;z-index:0;
+  width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,#2d2d44 35%,#1a1a2e 70%,transparent 75%);
+  border:3px solid rgba(255,255,255,0.03);
+  opacity:.3;pointer-events:none;
+}
+.record.spin{animation:spin 12s linear infinite}
+
+.now-playing{
+  font-size:11px;color:rgba(255,255,255,0.25);
+  margin-top:8px;min-height:16px;
+  transition:opacity .5s;
+}
+
+@keyframes float{
+  0%,100%{transform:translateY(0) rotate(0deg)}
+  25%{transform:translateY(-8px) rotate(2deg)}
+  75%{transform:translateY(4px) rotate(-1deg)}
+}
+.floating{animation:float 4s ease-in-out infinite}
+
+.progress-bar{
+  width:100%;height:3px;background:rgba(255,255,255,0.06);
+  border-radius:2px;margin-top:16px;overflow:hidden;cursor:pointer;
+}
+.progress-fill{
+  height:100%;width:0%;background:linear-gradient(90deg,#f7d794,#e77f67);
+  border-radius:2px;transition:width .1s linear;
+}
+</style>
+</head>
+<body>
+
+<canvas id="bg-canvas"></canvas>
+<div class="record" id="record"></div>
+
+<div class="app">
+  <div class="cassette floating" id="cassette" title="點擊播放 / 暫停">
+    <div class="cassette-inner">
+      <div class="cassette-label">
+        LOFI <span>☕ chill beats</span>
+      </div>
+      <div class="tape-path"><div class="tape-line" id="tapeLine"></div></div>
+      <div class="reel reel-l"><div class="reel-hole" id="reelL"></div></div>
+      <div class="reel reel-r"><div class="reel-hole" id="reelR"></div></div>
+    </div>
+  </div>
+
+  <h1>☕ LoFi 咖啡時光</h1>
+  <div class="sub">chill beats to relax / study / code to</div>
+
+  <div class="eq-grid" id="eqGrid"></div>
+
+  <div class="visualizer" id="visualizer"></div>
+
+  <div class="controls">
+    <button class="btn" id="prevBtn" title">⏮</button>
+    <button class="btn active" id="playBtn" title="播放 / 暫停">▶</button>
+    <button class="btn" id="nextBtn" title="下一首">⏭</button>
+  </div>
+
+  <div class="now-playing" id="nowPlaying">🎵 lo-fi hip hop radio</div>
+
+  <div class="progress-bar" id="progressBar">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+
+  <div class="info">
+    🎧 點擊播放 &nbsp;·&nbsp; <span id="keyHint">空白鍵切換</span>
+  </div>
+</div>
+
+<script>
+// ======== BACKGROUND PARTICLES ========
+const bgCanvas = document.getElementById('bg-canvas');
+const ctx = bgCanvas.getContext('2d');
+let particles = [];
+
+function resizeBg(){
+  bgCanvas.width = window.innerWidth;
+  bgCanvas.height = window.innerHeight;
+}
+window.addEventListener('resize', resizeBg);
+resizeBg();
+
+class Particle{
+  constructor(){this.reset()}
+  reset(){
+    this.x = Math.random()*bgCanvas.width;
+    this.y = Math.random()*bgCanvas.height;
+    this.size = Math.random()*2.5 + 0.5;
+    this.speedX = (Math.random()-0.5)*0.3;
+    this.speedY = (Math.random()-0.5)*0.3;
+    this.opacity = Math.random()*0.5 + 0.1;
+    this.hue = Math.random()*60 + 30; // warm tones
+  }
+  update(){
+    this.x += this.speedX;
+    this.y += this.speedY;
+    if(this.x < 0 || this.x > bgCanvas.width) this.speedX *= -1;
+    if(this.y < 0 || this.y > bgCanvas.height) this.speedY *= -1;
+  }
+  draw(){
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.size, 0, Math.PI*2);
+    ctx.fillStyle = `hsla(${this.hue}, 70%, 70%, ${this.opacity})`;
+    ctx.fill();
+  }
+}
+
+for(let i=0;i<100;i++) particles.push(new Particle());
+
+function drawConnections(){
+  for(let i=0;i<particles.length;i++){
+    for(let j=i+1;j<particles.length;j++){
+      const dx = particles[i].x - particles[j].x;
+      const dy = particles[i].y - particles[j].y;
+      const dist = Math.sqrt(dx*dx + dy*dy);
+      if(dist < 120){
+        ctx.beginPath();
+        ctx.moveTo(particles[i].x, particles[i].y);
+        ctx.lineTo(particles[j].x, particles[j].y);
+        ctx.strokeStyle = `rgba(247,215,148,${0.03 * (1 - dist/120)})`;
+        ctx.lineWidth = 0.5;
+        ctx.stroke();
+      }
+    }
+  }
+}
+
+function animateBg(){
+  ctx.clearRect(0,0,bgCanvas.width,bgCanvas.height);
+  particles.forEach(p=>{p.update();p.draw()});
+  drawConnections();
+  requestAnimationFrame(animateBg);
+}
+animateBg();
+
+// ======== AUDIO ENGINE ========
+let audioCtx, isPlaying = false;
+let masterGain, analyser;
+let currentBeat = 0;
+let beatTimer = null;
+
+const tracks = [
+  { name:'☕ 午後拿鐵', bpm:80, key:'C', chords:['C','Am','F','G'] },
+  { name:'🌙 深夜代碼', bpm:75, key:'Dm', chords:['Dm','Bb','C','F'] },
+  { name:'🌧️ 雨天書店', bpm:85, key:'G', chords:['G','Em','C','D'] },
+  { name:'🌸 春風旋律', bpm:78, key:'Am', chords:['Am','F','C','G'] },
+];
+let currentTrack = 0;
+
+// Build visualizer bars
+const vis = document.getElementById('visualizer');
+for(let i=0;i<48;i++){
+  const bar = document.createElement('div');
+  bar.className = 'vis-bar';
+  vis.appendChild(bar);
+}
+const visBars = vis.querySelectorAll('.vis-bar');
+
+// Build EQ dots
+const eqGrid = document.getElementById('eqGrid');
+for(let i=0;i<32;i++){
+  const dot = document.createElement('div');
+  dot.className = 'eq-dot';
+  eqGrid.appendChild(dot);
+}
+const eqDots = eqGrid.querySelectorAll('.eq-dot');
+
+function initAudio(){
+  if(audioCtx) return;
+  audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+  masterGain = audioCtx.createGain();
+  masterGain.gain.value = 0.3;
+  masterGain.connect(audioCtx.destination);
+  analyser = audioCtx.createAnalyser();
+  analyser.fftSize = 256;
+  masterGain.connect(analyser);
+}
+
+// Sound generators
+function playKick(time){
+  const osc = audioCtx.createOscillator();
+  const gain = audioCtx.createGain();
+  osc.type = 'sine';
+  osc.frequency.setValueAtTime(150, time);
+  osc.frequency.exponentialRampToValueAtTime(40, time + 0.08);
+  gain.gain.setValueAtTime(0.7, time);
+  gain.gain.exponentialRampToValueAtTime(0.001, time + 0.2);
+  osc.connect(gain); gain.connect(masterGain);
+  osc.start(time); osc.stop(time + 0.2);
+}
+
+function playSnare(time){
+  const bufferSize = audioCtx.sampleRate * 0.15;
+  const buffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
+  const data = buffer.getChannelData(0);
+  for(let i=0;i<bufferSize;i++){
+    const n = i/bufferSize;
+    data[i] = (Math.random()*2-1) * Math.pow(1-n, 3);
+    data[i] += Math.sin(n*Math.PI*8) * 0.3 * (1-n);
+  }
+  const noise = audioCtx.createBufferSource();
+  noise.buffer = buffer;
+  const gain = audioCtx.createGain();
+  gain.gain.setValueAtTime(0.4, time);
+  gain.gain.exponentialRampToValueAtTime(0.001, time + 0.15);
+  noise.connect(gain); gain.connect(masterGain);
+  noise.start(time); noise.stop(time + 0.15);
+}
+
+function playHihat(time, isOpen=false){
+  const bufferSize = audioCtx.sampleRate * (isOpen ? 0.3 : 0.06);
+  const buffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
+  const data = buffer.getChannelData(0);
+  for(let i=0;i<bufferSize;i++){
+    data[i] = (Math.random()*2-1) * Math.pow(1-i/bufferSize, 2);
+    data[i] *= (Math.random() > 0.3 ? 1 : 0.3);
+  }
+  const noise = audioCtx.createBufferSource();
+  noise.buffer = buffer;
+  const gain = audioCtx.createGain();
+  const hp = audioCtx.createBiquadFilter();
+  hp.type = 'highpass'; hp.frequency.value = 8000;
+  gain.gain.setValueAtTime(isOpen ? 0.15 : 0.2, time);
+  gain.gain.exponentialRampToValueAtTime(0.001, time + (isOpen ? 0.3 : 0.06));
+  noise.connect(hp); hp.connect(gain); gain.connect(masterGain);
+  noise.start(time); noise.stop(time + 0.3);
+}
+
+// Chord voicings (simple triads)
+const chordNotes = {
+  'C':[261.63,329.63,392.00], 'Dm':[293.66,349.23,440.00],
+  'Em':[329.63,392.00,493.88], 'F':[349.23,440.00,523.25],
+  'G':[392.00,493.88,587.33], 'Am':[440.00,523.25,659.25],
+  'Bb':[466.16,587.33,698.46], 'D':[293.66,369.99,440.00],
+};
+
+function playChord(chordName, time, duration){
+  const notes = chordNotes[chordName];
+  if(!notes) return;
+  notes.forEach((freq,i)=>{
+    const osc = audioCtx.createOscillator();
+    const gain = audioCtx.createGain();
+    osc.type = 'sine';
+    osc.frequency.value = freq * (i===1?2:1) * 0.5;
+    const v = 0.12 + Math.random()*0.04;
+    gain.gain.setValueAtTime(0, time);
+    gain.gain.linearRampToValueAtTime(v, time + 0.05);
+    gain.gain.setValueAtTime(v, time + duration - 0.05);
+    gain.gain.linearRampToValueAtTime(0.001, time + duration);
+    const filter = audioCtx.createBiquadFilter();
+    filter.type = 'lowpass'; filter.frequency.value = 1200;
+    osc.connect(filter); filter.connect(gain); gain.connect(masterGain);
+    osc.start(time); osc.stop(time + duration);
+  });
+}
+
+function playBass(chordName, time, duration){
+  const notes = chordNotes[chordName];
+  if(!notes) return;
+  const osc = audioCtx.createOscillator();
+  const gain = audioCtx.createGain();
+  osc.type = 'triangle';
+  osc.frequency.value = notes[0] * 0.25;
+  gain.gain.setValueAtTime(0, time);
+  gain.gain.linearRampToValueAtTime(0.25, time + 0.03);
+  gain.gain.setValueAtTime(0.25, time + duration - 0.03);
+  gain.gain.linearRampToValueAtTime(0.001, time + duration);
+  osc.connect(gain); gain.connect(masterGain);
+  osc.start(time); osc.stop(time + duration);
+}
+
+// Melody notes (pentatonic-ish)
+function playMelodyNote(time, note, duration){
+  const osc = audioCtx.createOscillator();
+  const gain = audioCtx.createGain();
+  osc.type = 'sine';
+  osc.frequency.value = note;
+  gain.gain.setValueAtTime(0.08 + Math.random()*0.04, time);
+  gain.gain.linearRampToValueAtTime(0.001, time + duration);
+  const filter = audioCtx.createBiquadFilter();
+  filter.type = 'lowpass'; filter.frequency.value = 2000;
+  osc.connect(filter); filter.connect(gain); gain.connect(masterGain);
+  osc.start(time); osc.stop(time + duration);
+}
+
+const pentatonic = {
+  'C':[261.63,293.66,329.63,392.00,440.00,523.25],
+  'Am':[220.00,261.63,293.66,329.63,392.00,440.00],
+  'G':[196.00,220.00,261.63,293.66,329.63,392.00],
+  'Dm':[146.83,164.81,196.00,220.00,261.63,293.66],
+};
+
+function scheduleBeat(){
+  const t = audioCtx.currentTime;
+  const track = tracks[currentTrack];
+  const bpm = track.bpm;
+  const beatDuration = 60 / bpm;
+  const barDuration = beatDuration * 4; // 4/4 time
+  const chordProg = track.chords;
+  const chordDuration = barDuration * 2; // each chord lasts 2 bars
+
+  // Schedule 4 bars ahead
+  for(let bar=0; bar<4; bar++){
+    const barTime = t + bar * barDuration;
+    const chordIdx = bar % chordProg.length;
+    const chordName = chordProg[chordIdx];
+
+    // Play chord on beat 1 of each bar
+    playChord(chordName, barTime, beatDuration * 3.5);
+    playBass(chordName, barTime, barDuration);
+
+    // Melody - random pentatonic notes
+    const scale = pentatonic[chordName] || pentatonic['C'];
+    const melodyCount = 3 + Math.floor(Math.random()*3);
+    for(let m=0; m<melodyCount; m++){
+      const mTime = barTime + Math.random() * barDuration * 0.8;
+      const note = scale[Math.floor(Math.random()*scale.length)] *
+        (Math.random()>0.7 ? 2 : 1);
+      playMelodyNote(mTime, note, 0.2 + Math.random()*0.3);
+    }
+
+    // Drums for each beat in the bar
+    for(let beat=0; beat<4; beat++){
+      const beatTime = barTime + beat * beatDuration;
+      playHihat(beatTime);
+      if(beat === 0) playKick(beatTime);
+      if(beat === 2) { playKick(beatTime); playHihat(beatTime + beatDuration/2, true); }
+      if(beat === 1 || beat === 3) playSnare(beatTime);
+    }
+  }
+
+  // Update UI
+  updateVisualizer();
+}
+
+function scheduleLoop(){
+  if(!isPlaying) return;
+  scheduleBeat();
+  const ms = (60 / tracks[currentTrack].bpm) * 4 * 1000; // 4 bars
+  beatTimer = setTimeout(scheduleLoop, ms - 100);
+}
+
+function updateVisualizer(){
+  if(!isPlaying || !analyser) return;
+  const data = new Uint8Array(analyser.frequencyBinCount);
+  analyser.getByteFrequencyData(data);
+
+  // Visualizer bars
+  const step = Math.floor(data.length / visBars.length);
+  visBars.forEach((bar,i)=>{
+    const val = data[i * step] || 0;
+    const h = Math.max(2, (val/255) * 72);
+    bar.style.height = h + 'px';
+    const hue = 35 + (val/255)*30;
+    bar.style.background = `linear-gradient(to top, hsl(${hue},80%,70%), hsl(${hue+10},70%,60%))`;
+  });
+
+  // EQ dots
+  eqDots.forEach((dot,i)=>{
+    const idx = Math.floor(i/eqDots.length * data.length);
+    const val = data[idx] || 0;
+    dot.classList.toggle('on', val > 40);
+    if(val > 40){
+      dot.style.opacity = Math.min(1, 0.15 + (val/255)*0.85);
+    }
+  });
+
+  // Progress fill
+  const fill = document.getElementById('progressFill');
+  fill.style.width = ((currentBeat % 64) / 64 * 100) + '%';
+
+  // Reel spinning speed based on energy
+  const avg = data.reduce((a,b)=>a+b,0)/data.length;
+  const speed = Math.max(1.5, 3 - avg/100);
+  document.getElementById('reelL').style.animationDuration = speed + 's';
+  document.getElementById('reelR').style.animationDuration = speed + 's';
+
+  // Tape line
+  document.getElementById('tapeLine').style.width =
+    Math.min(100, 30 + avg/2) + '%';
+
+  currentBeat++;
+  requestAnimationFrame(updateVisualizer);
+}
+
+// ======== CONTROLS ========
+const playBtn = document.getElementById('playBtn');
+const prevBtn = document.getElementById('prevBtn');
+const nextBtn = document.getElementById('nextBtn');
+const nowPlaying = document.getElementById('nowPlaying');
+
+playBtn.addEventListener('click', togglePlay);
+document.addEventListener('keydown', e=>{
+  if(e.code === 'Space'){e.preventDefault();togglePlay()}
+  if(e.code === 'ArrowRight'){nextTrack()}
+  if(e.code === 'ArrowLeft'){prevTrack()}
+});
+
+function togglePlay(){
+  if(isPlaying) stop(); else start();
+}
+
+function start(){
+  initAudio();
+  if(audioCtx.state === 'suspended') audioCtx.resume();
+  isPlaying = true;
+  playBtn.textContent = '⏸';
+  playBtn.classList.add('active');
+  document.getElementById('record').classList.add('spin');
+  document.getElementById('reelL').classList.add('spinning');
+  document.getElementById('reelR').classList.add('spinning');
+  scheduleLoop();
+}
+
+function stop(){
+  isPlaying = false;
+  if(beatTimer){clearTimeout(beatTimer);beatTimer=null}
+  playBtn.textContent = '▶';
+  playBtn.classList.remove('active');
+  document.getElementById('record').classList.remove('spin');
+  document.getElementById('reelL').classList.remove('spinning');
+  document.getElementById('reelR').classList.remove('spinning');
+  visBars.forEach(b=>b.style.height='4px');
+  eqDots.forEach(d=>{d.classList.remove('on');d.style.opacity='.15'});
+  document.getElementById('tapeLine').style.width = '0%';
+  document.getElementById('progressFill').style.width = '0%';
+  currentBeat = 0;
+}
+
+function nextTrack(){
+  currentTrack = (currentTrack + 1) % tracks.length;
+  if(isPlaying){stop();start()} else updateTrackInfo();
+  updateTrackInfo();
+}
+function prevTrack(){
+  currentTrack = (currentTrack - 1 + tracks.length) % tracks.length;
+  if(isPlaying){stop();start()} else updateTrackInfo();
+  updateTrackInfo();
+}
+prevBtn.addEventListener('click', prevTrack);
+nextBtn.addEventListener('click', nextTrack);
+
+function updateTrackInfo(){
+  const t = tracks[currentTrack];
+  nowPlaying.textContent = `🎵 ${t.name} · ${t.bpm} BPM · ${t.key}`;
+  nowPlaying.style.opacity = '0.3';
+  setTimeout(()=>nowPlaying.style.opacity='1', 50);
+}
+updateTrackInfo();
+
+// Click cassette to toggle
+document.getElementById('cassette').addEventListener('click', togglePlay);
+
+// Click progress bar to "skip" (visual effect)
+document.getElementById('progressBar').addEventListener('click', (e)=>{
+  const rect = e.currentTarget.getBoundingClientRect();
+  const pct = (e.clientX - rect.left) / rect.width;
+  document.getElementById('progressFill').style.width = (pct*100)+'%';
+  if(isPlaying){
+    // Visual feedback only - we restart the loop
+    if(beatTimer) clearTimeout(beatTimer);
+    currentBeat = Math.floor(pct * 64);
+    scheduleLoop();
+  }
+});
+
+console.log('☕ LoFi 咖啡時光已啟用！');
+console.log('🎵 點擊播放或按空白鍵開始 chill');
+</script>
+</body>
+</html>
