@@ -1,0 +1,3971 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e5]:
+    - button "Google 應用程式" [ref=e9] [cursor=pointer]:
+      - img [ref=e10]
+    - button "Google 帳戶： 鍾進益 (jychun2005@gmail.com)" [ref=e15] [cursor=pointer]:
+      - img [ref=e17]
+      - img [ref=e23]
+  - generic [ref=e26]:
+    - generic [ref=e28]:
+      - link "NotebookLM 首頁" [ref=e30] [cursor=pointer]:
+        - /url: /
+        - img "NotebookLM 標誌" [ref=e32]
+      - generic "設定" [ref=e35]:
+        - button "設定" [ref=e37]:
+          - img [ref=e38]: settings
+          - generic [ref=e40]: 設定
+      - generic [ref=e45]: PRO
+    - generic [ref=e46]:
+      - generic [ref=e47]:
+        - radiogroup [ref=e48]:
+          - radio "全部" [checked] [ref=e49] [cursor=pointer]:
+            - generic [ref=e50]: 全部
+          - radio "我的筆記本" [ref=e51] [cursor=pointer]:
+            - generic [ref=e52]: 我的筆記本
+          - radio "精選筆記本" [ref=e53] [cursor=pointer]:
+            - generic [ref=e55]: 精選筆記本
+          - radio "與我共用" [ref=e56] [cursor=pointer]:
+            - generic [ref=e57]: 與我共用
+        - generic [ref=e58]:
+          - button "開啟搜尋" [ref=e60] [cursor=pointer]:
+            - img [ref=e61]: search
+          - radiogroup [ref=e65]:
+            - radio "格狀檢視" [checked] [ref=e66] [cursor=pointer]:
+              - img [ref=e70]: grid_view
+            - radio "清單檢視" [ref=e71] [cursor=pointer]:
+              - img [ref=e74]: view_headline
+          - generic [ref=e75]:
+            - button "最新" [ref=e76]:
+              - generic [ref=e78]:
+                - text: 最新
+                - img [ref=e79]: arrow_drop_down
+            - button "建立新的筆記本" [ref=e85]:
+              - img [ref=e86]: add
+              - generic [ref=e87]: 新建
+      - generic [ref=e90]:
+        - generic [ref=e91]:
+          - heading "精選筆記本" [level=2] [ref=e93]
+          - generic [ref=e95]:
+            - generic [ref=e97] [cursor=pointer]:
+              - link "完整 Sherlock Holmes 與遊戲" [ref=e98]:
+                - /url: /notebook/2c4f0f26-0797-4cc0-a350-48c4b70d14cc
+              - img [ref=e100]: public
+              - generic [ref=e101]:
+                - img [ref=e102]
+                - generic [ref=e103]: Sir Arthur Conan Doyle
+              - generic [ref=e105]: 完整 Sherlock Holmes 與遊戲
+              - generic [ref=e106]:
+                - text: 2026年5月27日·
+                - generic [ref=e107]: 62 個來源
+            - generic [ref=e109] [cursor=pointer]:
+              - link "父母的疑問——ZEIT 家庭議會" [ref=e110]:
+                - /url: /notebook/16e06fa5-3ec4-4eec-8a02-46d081a2bb4e
+              - img [ref=e112]: public
+              - generic [ref=e113]:
+                - img [ref=e114]
+                - generic [ref=e115]: DIE ZEIT
+              - generic [ref=e117]: 父母的疑問——ZEIT 家庭議會
+              - generic [ref=e118]:
+                - text: 2025年12月3日·
+                - generic [ref=e119]: 40 個來源
+            - generic [ref=e121] [cursor=pointer]:
+              - link "如何學習" [ref=e122]:
+                - /url: /notebook/90f0bb1a-6f69-4a13-b581-5fe8ae88a475
+              - img [ref=e124]: public
+              - generic [ref=e125]:
+                - img [ref=e126]
+                - generic [ref=e127]: Bloomsbury Publishing
+              - generic [ref=e129]: 如何學習
+              - generic [ref=e130]:
+                - text: 2026年2月20日·
+                - generic [ref=e131]: 36 個來源
+          - button "查看所有精選筆記本" [ref=e133]:
+            - generic [ref=e134]: 查看全部
+            - img [ref=e135]: chevron_right
+        - generic [ref=e138]:
+          - heading "最近開啟的筆記本" [level=2] [ref=e140]
+          - generic [ref=e142]:
+            - button "建立新的筆記本" [ref=e143] [cursor=pointer]:
+              - generic [ref=e144]:
+                - img [ref=e146]: add
+                - generic [ref=e147]: 建立新的筆記本
+            - generic [ref=e149] [cursor=pointer]:
+              - link "特力屋衛浴裝修指南與實測心得 🚿" [ref=e150]:
+                - /url: /notebook/7b0e70d0-2b08-4d7b-b249-fe3a61948573
+              - generic [ref=e151]:
+                - generic [ref=e152]: 🚿
+                - button "專案動作選單" [ref=e154]:
+                  - img [ref=e155]: more_vert
+              - generic [ref=e159]: 特力屋衛浴裝修指南與實測心得
+              - generic [ref=e160]:
+                - text: 2026年6月19日·
+                - generic [ref=e161]: 12 個來源
+            - generic [ref=e163] [cursor=pointer]:
+              - link "黃仁勳的AI啟示與畢業季感言 🎓" [ref=e164]:
+                - /url: /notebook/6ca4a37b-acb5-4ef9-9649-ae62544a2b18
+              - generic [ref=e165]:
+                - generic [ref=e166]: 🎓
+                - button "專案動作選單" [ref=e168]:
+                  - img [ref=e169]: more_vert
+              - generic [ref=e173]: 黃仁勳的AI啟示與畢業季感言
+              - generic [ref=e174]:
+                - text: 2026年6月15日·
+                - generic [ref=e175]: 10 個來源
+            - generic [ref=e177] [cursor=pointer]:
+              - link "Claude 與 AI 實戰教學：從基礎功到打造第二大腦 🤖" [ref=e178]:
+                - /url: /notebook/d1a48011-573d-4c96-9b54-c292a75eb3cb
+              - generic [ref=e179]:
+                - generic [ref=e180]: 🤖
+                - button "專案動作選單" [ref=e182]:
+                  - img [ref=e183]: more_vert
+              - generic [ref=e187]: Claude 與 AI 實戰教學：從基礎功到打造第二大腦
+              - generic [ref=e188]:
+                - text: 2026年6月14日·
+                - generic [ref=e189]: 34 個來源
+            - generic [ref=e191] [cursor=pointer]:
+              - link "[數位教學] 20260404｜中小學數位教學指引｜3.0版 🤖" [ref=e192]:
+                - /url: /notebook/a2a99304-e70f-492b-ba7d-ab08d3c533b0
+              - generic [ref=e193]:
+                - generic [ref=e194]: 🤖
+                - button "專案動作選單" [ref=e196]:
+                  - img [ref=e197]: more_vert
+              - generic [ref=e201]: "[數位教學] 20260404｜中小學數位教學指引｜3.0版"
+              - generic [ref=e202]:
+                - text: 2026年4月4日·
+                - generic [ref=e203]: 4 個來源
+            - generic [ref=e205] [cursor=pointer]:
+              - link "古人×SEL冒險遊戲（國中版）" [ref=e206]:
+                - /url: /notebook/2fdd796b-4ade-49b4-bbf1-42c1e2d734c0
+              - img [ref=e208]: public
+              - button "專案動作選單" [ref=e212]:
+                - img [ref=e213]: more_vert
+              - generic [ref=e217]: 古人×SEL冒險遊戲（國中版）
+              - generic [ref=e218]:
+                - text: 2026年6月10日·
+                - generic [ref=e219]: 33 個來源
+            - generic [ref=e221] [cursor=pointer]:
+              - link "台式蚵仔煎:秘方、傳統與指南 🍳" [ref=e222]:
+                - /url: /notebook/574e234b-a378-4086-a3d4-6b912c7070c8
+              - img [ref=e224]: group
+              - generic [ref=e225]:
+                - generic [ref=e226]: 🍳
+                - button "專案動作選單" [ref=e228]:
+                  - img [ref=e229]: more_vert
+              - generic [ref=e233]: 台式蚵仔煎:秘方、傳統與指南
+              - generic [ref=e234]:
+                - text: 2026年6月9日·
+                - generic [ref=e235]: 8 個來源
+            - generic [ref=e237] [cursor=pointer]:
+              - link "2026 台灣產業 AI 化現況與戰略布局 🚀" [ref=e238]:
+                - /url: /notebook/bc23305b-3219-4b17-84cd-33c344470cf8
+              - generic [ref=e239]:
+                - generic [ref=e240]: 🚀
+                - button "專案動作選單" [ref=e242]:
+                  - img [ref=e243]: more_vert
+              - generic [ref=e247]: 2026 台灣產業 AI 化現況與戰略布局
+              - generic [ref=e248]:
+                - text: 2026年6月9日·
+                - generic [ref=e249]: 11 個來源
+            - generic [ref=e251] [cursor=pointer]:
+              - link "[教育行政] 20260404｜中小學校長｜數位學習領導指引 🚀" [ref=e252]:
+                - /url: /notebook/bcfc7cdf-36dd-4d6f-9903-0326dfaf98cd
+              - generic [ref=e253]:
+                - generic [ref=e254]: 🚀
+                - button "專案動作選單" [ref=e256]:
+                  - img [ref=e257]: more_vert
+              - generic [ref=e261]: "[教育行政] 20260404｜中小學校長｜數位學習領導指引"
+              - generic [ref=e262]:
+                - text: 2026年4月4日·
+                - generic [ref=e263]: 5 個來源
+            - generic [ref=e265] [cursor=pointer]:
+              - link "[NotebookLM] 20260408｜AI入門新手村Lv2｜基本操作 🌿" [ref=e266]:
+                - /url: /notebook/24723871-9edc-4110-a9ed-dc1d6c18b970
+              - generic [ref=e267]:
+                - generic [ref=e268]: 🌿
+                - button "專案動作選單" [ref=e270]:
+                  - img [ref=e271]: more_vert
+              - generic [ref=e275]: "[NotebookLM] 20260408｜AI入門新手村Lv2｜基本操作"
+              - generic [ref=e276]:
+                - text: 2026年4月8日·
+                - generic [ref=e277]: 13 個來源
+            - generic [ref=e279] [cursor=pointer]:
+              - link "[料理食譜] 20260415｜威靈頓牛排｜大師食譜 🥩" [ref=e280]:
+                - /url: /notebook/862dc7f9-bf11-4b27-8fa4-29184a2dd76a
+              - generic [ref=e281]:
+                - generic [ref=e282]: 🥩
+                - button "專案動作選單" [ref=e284]:
+                  - img [ref=e285]: more_vert
+              - generic [ref=e289]: "[料理食譜] 20260415｜威靈頓牛排｜大師食譜"
+              - generic [ref=e290]:
+                - text: 2026年4月15日·
+                - generic [ref=e291]: 19 個來源
+            - generic [ref=e293] [cursor=pointer]:
+              - 'link "雨中的色彩交響曲: 表現主義水彩視覺詩篇的分鏡構圖與節奏 🎨" [ref=e294]':
+                - /url: /notebook/fe271531-86df-4bf2-909b-e9407b276f07
+              - generic [ref=e295]:
+                - generic [ref=e296]: 🎨
+                - button "專案動作選單" [ref=e298]:
+                  - img [ref=e299]: more_vert
+              - generic [ref=e303]: "雨中的色彩交響曲: 表現主義水彩視覺詩篇的分鏡構圖與節奏"
+              - generic [ref=e304]:
+                - text: 2026年6月7日·
+                - generic [ref=e305]: 10 個來源
+            - generic [ref=e307] [cursor=pointer]:
+              - link "提升每位學習者與 領導者的能力 AI 在教育領域的實際使用案例 📔" [ref=e308]:
+                - /url: /notebook/bbafc29d-700c-42b9-849d-56898155d489
+              - generic [ref=e309]:
+                - generic [ref=e310]: 📔
+                - button "專案動作選單" [ref=e312]:
+                  - img [ref=e313]: more_vert
+              - generic [ref=e317]: 提升每位學習者與 領導者的能力 AI 在教育領域的實際使用案例
+              - generic [ref=e318]:
+                - text: 2026年6月7日·
+                - generic [ref=e319]: 2 個來源
+            - generic [ref=e321] [cursor=pointer]:
+              - link "雨中的色彩交響曲：表現主義水彩視覺詩篇 🎨" [ref=e322]:
+                - /url: /notebook/51c64cc3-8d72-4f75-a5a9-5fa5703e7ef8
+              - generic [ref=e323]:
+                - generic [ref=e324]: 🎨
+                - button "專案動作選單" [ref=e326]:
+                  - img [ref=e327]: more_vert
+              - generic [ref=e331]: 雨中的色彩交響曲：表現主義水彩視覺詩篇
+              - generic [ref=e332]:
+                - text: 2026年6月7日·
+                - generic [ref=e333]: 1 個來源
+            - generic [ref=e335] [cursor=pointer]:
+              - link "[美感教育] 20260227｜色彩探險趣｜光影教學 🎨" [ref=e336]:
+                - /url: /notebook/c6f3f361-3cf5-4f07-b94e-b3579bb06ddd
+              - generic [ref=e337]:
+                - generic [ref=e338]: 🎨
+                - button "專案動作選單" [ref=e340]:
+                  - img [ref=e341]: more_vert
+              - generic [ref=e345]: "[美感教育] 20260227｜色彩探險趣｜光影教學"
+              - generic [ref=e346]:
+                - text: 2026年2月27日·
+                - generic [ref=e347]: 1 個來源
+            - generic [ref=e349] [cursor=pointer]:
+              - link "[NotebookLM] 20260404｜學習歷程與小論文｜育達長鴻教學 📺" [ref=e350]:
+                - /url: /notebook/fdedcf17-149d-4279-b5a6-c1e02b4c9740
+              - generic [ref=e351]:
+                - generic [ref=e352]: 📺
+                - button "專案動作選單" [ref=e354]:
+                  - img [ref=e355]: more_vert
+              - generic [ref=e359]: "[NotebookLM] 20260404｜學習歷程與小論文｜育達長鴻教學"
+              - generic [ref=e360]:
+                - text: 2026年4月5日·
+                - generic [ref=e361]: 1 個來源
+            - generic [ref=e363] [cursor=pointer]:
+              - link "[NotebookLM] 20260404｜新手村上｜育達長鴻教學 📺" [ref=e364]:
+                - /url: /notebook/9268e1b9-c372-480c-b71e-8cf4dc0c6589
+              - generic [ref=e365]:
+                - generic [ref=e366]: 📺
+                - button "專案動作選單" [ref=e368]:
+                  - img [ref=e369]: more_vert
+              - generic [ref=e373]: "[NotebookLM] 20260404｜新手村上｜育達長鴻教學"
+              - generic [ref=e374]:
+                - text: 2026年4月5日·
+                - generic [ref=e375]: 3 個來源
+            - generic [ref=e377] [cursor=pointer]:
+              - link "[SOIL教學] 20260405｜可視化與可識化｜李俊儀教授 🧠" [ref=e378]:
+                - /url: /notebook/cde047c2-7e36-4da0-86f7-4a6293ee3e6c
+              - generic [ref=e379]:
+                - generic [ref=e380]: 🧠
+                - button "專案動作選單" [ref=e382]:
+                  - img [ref=e383]: more_vert
+              - generic [ref=e387]: "[SOIL教學] 20260405｜可視化與可識化｜李俊儀教授"
+              - generic [ref=e388]:
+                - text: 2026年4月5日·
+                - generic [ref=e389]: 1 個來源
+            - generic [ref=e391] [cursor=pointer]:
+              - link "[英語教學] 20260405｜NotebookLM英文老師｜全英文教學應用 🧠" [ref=e392]:
+                - /url: /notebook/cf61d939-5480-4222-9b33-d9c7f9d15de5
+              - generic [ref=e393]:
+                - generic [ref=e394]: 🧠
+                - button "專案動作選單" [ref=e396]:
+                  - img [ref=e397]: more_vert
+              - generic [ref=e401]: "[英語教學] 20260405｜NotebookLM英文老師｜全英文教學應用"
+              - generic [ref=e402]:
+                - text: 2026年4月5日·
+                - generic [ref=e403]: 1 個來源
+            - generic [ref=e405] [cursor=pointer]:
+              - link "[健康醫療] 20260405｜心血管藥物｜服用時間與交互作用 💊" [ref=e406]:
+                - /url: /notebook/e110787e-f5db-42c9-92b3-c284094435fe
+              - generic [ref=e407]:
+                - generic [ref=e408]: 💊
+                - button "專案動作選單" [ref=e410]:
+                  - img [ref=e411]: more_vert
+              - generic [ref=e415]: "[健康醫療] 20260405｜心血管藥物｜服用時間與交互作用"
+              - generic [ref=e416]:
+                - text: 2026年4月5日·
+                - generic [ref=e417]: 80 個來源
+            - generic [ref=e419] [cursor=pointer]:
+              - link "[Claude] 20260405｜Claude全生態｜基本功EP01 📺" [ref=e420]:
+                - /url: /notebook/42c6c468-43c6-45c9-b81c-fd6db84bfbf0
+              - generic [ref=e421]:
+                - generic [ref=e422]: 📺
+                - button "專案動作選單" [ref=e424]:
+                  - img [ref=e425]: more_vert
+              - generic [ref=e429]: "[Claude] 20260405｜Claude全生態｜基本功EP01"
+              - generic [ref=e430]:
+                - text: 2026年4月5日·
+                - generic [ref=e431]: 6 個來源
+            - generic [ref=e433] [cursor=pointer]:
+              - link "[Claude] 20260406｜系統化開發｜十五項效能躍升指南 🚀" [ref=e434]:
+                - /url: /notebook/d93b77e7-ee54-4397-9ba4-30d4401af575
+              - generic [ref=e435]:
+                - generic [ref=e436]: 🚀
+                - button "專案動作選單" [ref=e438]:
+                  - img [ref=e439]: more_vert
+              - generic [ref=e443]: "[Claude] 20260406｜系統化開發｜十五項效能躍升指南"
+              - generic [ref=e444]:
+                - text: 2026年4月6日·
+                - generic [ref=e445]: 1 個來源
+            - generic [ref=e447] [cursor=pointer]:
+              - link "[知識管理] 20260406｜Wallabag與Obsidian｜個人知識庫實戰 🧠" [ref=e448]:
+                - /url: /notebook/daf9466e-74b5-4af1-9074-2ecb36cda4f6
+              - generic [ref=e449]:
+                - generic [ref=e450]: 🧠
+                - button "專案動作選單" [ref=e452]:
+                  - img [ref=e453]: more_vert
+              - generic [ref=e457]: "[知識管理] 20260406｜Wallabag與Obsidian｜個人知識庫實戰"
+              - generic [ref=e458]:
+                - text: 2026年4月6日·
+                - generic [ref=e459]: 1 個來源
+            - generic [ref=e461] [cursor=pointer]:
+              - link "[AI簡報] 20260406｜Claude Cowork交付成品｜教學影片B 📺" [ref=e462]:
+                - /url: /notebook/e2b6f950-af45-48e0-889c-bfab281b1d30
+              - generic [ref=e463]:
+                - generic [ref=e464]: 📺
+                - button "專案動作選單" [ref=e466]:
+                  - img [ref=e467]: more_vert
+              - generic [ref=e471]: "[AI簡報] 20260406｜Claude Cowork交付成品｜教學影片B"
+              - generic [ref=e472]:
+                - text: 2026年4月6日·
+                - generic [ref=e473]: 2 個來源
+            - generic [ref=e475] [cursor=pointer]:
+              - link "[AI簡報] 20260407｜Claude Cowork交付成品｜教學影片A 📺" [ref=e476]:
+                - /url: /notebook/46e11128-e168-4f56-a3c8-a012cb05bbbd
+              - generic [ref=e477]:
+                - generic [ref=e478]: 📺
+                - button "專案動作選單" [ref=e480]:
+                  - img [ref=e481]: more_vert
+              - generic [ref=e485]: "[AI簡報] 20260407｜Claude Cowork交付成品｜教學影片A"
+              - generic [ref=e486]:
+                - text: 2026年4月7日·
+                - generic [ref=e487]: 2 個來源
+            - generic [ref=e489] [cursor=pointer]:
+              - link "[白沙屯媽祖] 20260406｜丙午年北港進香｜深度研究 📔" [ref=e490]:
+                - /url: /notebook/6419e625-ad9b-4239-b320-b7a91f911d85
+              - generic [ref=e491]:
+                - generic [ref=e492]: 📔
+                - button "專案動作選單" [ref=e494]:
+                  - img [ref=e495]: more_vert
+              - generic [ref=e499]: "[白沙屯媽祖] 20260406｜丙午年北港進香｜深度研究"
+              - generic [ref=e500]:
+                - text: 2026年4月6日·
+                - generic [ref=e501]: 35 個來源
+            - generic [ref=e503] [cursor=pointer]:
+              - link "[大甲媽祖] 20260406｜2026遶境路線日程｜裝備指南 📔" [ref=e504]:
+                - /url: /notebook/9602901f-9d41-4f22-83db-44bb9aeaa55a
+              - generic [ref=e505]:
+                - generic [ref=e506]: 📔
+                - button "專案動作選單" [ref=e508]:
+                  - img [ref=e509]: more_vert
+              - generic [ref=e513]: "[大甲媽祖] 20260406｜2026遶境路線日程｜裝備指南"
+              - generic [ref=e514]:
+                - text: 2026年4月6日·
+                - generic [ref=e515]: 42 個來源
+            - generic [ref=e517] [cursor=pointer]:
+              - link "[AI工具] 20260407｜Pinokio安裝與顯卡環境｜設定指南 🪄" [ref=e518]:
+                - /url: /notebook/8a494171-9aa4-4f2b-9f0a-801e8a0be345
+              - generic [ref=e519]:
+                - generic [ref=e520]: 🪄
+                - button "專案動作選單" [ref=e522]:
+                  - img [ref=e523]: more_vert
+              - generic [ref=e527]: "[AI工具] 20260407｜Pinokio安裝與顯卡環境｜設定指南"
+              - generic [ref=e528]:
+                - text: 2026年4月7日·
+                - generic [ref=e529]: 25 個來源
+            - generic [ref=e531] [cursor=pointer]:
+              - link "[親職教育] 20260407｜三師爸Sense Bar｜資料彙整 👨‍🏫" [ref=e532]:
+                - /url: /notebook/a128dba5-58f0-4e4f-914f-4bfcbc9c2f6e
+              - generic [ref=e533]:
+                - generic [ref=e534]: 👨‍🏫
+                - button "專案動作選單" [ref=e536]:
+                  - img [ref=e537]: more_vert
+              - generic [ref=e541]: "[親職教育] 20260407｜三師爸Sense Bar｜資料彙整"
+              - generic [ref=e542]:
+                - text: 2026年4月7日·
+                - generic [ref=e543]: 175 個來源
+            - generic [ref=e545] [cursor=pointer]:
+              - link "[人物資料] 20260407｜葉中如｜資料筆記 🧠" [ref=e546]:
+                - /url: /notebook/d30ba76f-6f99-43ea-a517-ae3bd98977fe
+              - generic [ref=e547]:
+                - generic [ref=e548]: 🧠
+                - button "專案動作選單" [ref=e550]:
+                  - img [ref=e551]: more_vert
+              - generic [ref=e555]: "[人物資料] 20260407｜葉中如｜資料筆記"
+              - generic [ref=e556]:
+                - text: 2026年4月7日·
+                - generic [ref=e557]: 8 個來源
+            - generic [ref=e559] [cursor=pointer]:
+              - link "[Google認證] 20260407｜GCE Level 1｜重要技能大全集 🎓" [ref=e560]:
+                - /url: /notebook/c584443e-7b2a-4138-a2c0-7935d62f92a6
+              - generic [ref=e561]:
+                - generic [ref=e562]: 🎓
+                - button "專案動作選單" [ref=e564]:
+                  - img [ref=e565]: more_vert
+              - generic [ref=e569]: "[Google認證] 20260407｜GCE Level 1｜重要技能大全集"
+              - generic [ref=e570]:
+                - text: 2026年4月7日·
+                - generic [ref=e571]: 10 個來源
+            - generic [ref=e573] [cursor=pointer]:
+              - link "[SOIL教學] 20260408｜大腦認知｜系統化教育實踐 🌱" [ref=e574]:
+                - /url: /notebook/78d730e9-4139-4ebe-b90d-f22fc1fb0fc3
+              - generic [ref=e575]:
+                - generic [ref=e576]: 🌱
+                - button "專案動作選單" [ref=e578]:
+                  - img [ref=e579]: more_vert
+              - generic [ref=e583]: "[SOIL教學] 20260408｜大腦認知｜系統化教育實踐"
+              - generic [ref=e584]:
+                - text: 2026年4月7日·
+                - generic [ref=e585]: 6 個來源
+            - generic [ref=e587] [cursor=pointer]:
+              - link "[教育理念] 20260408｜四位一體｜學生中心落實方案 🌱" [ref=e588]:
+                - /url: /notebook/cbbeaa21-c56f-4691-8b96-257144303378
+              - generic [ref=e589]:
+                - generic [ref=e590]: 🌱
+                - button "專案動作選單" [ref=e592]:
+                  - img [ref=e593]: more_vert
+              - generic [ref=e597]: "[教育理念] 20260408｜四位一體｜學生中心落實方案"
+              - generic [ref=e598]:
+                - text: 2026年4月8日·
+                - generic [ref=e599]: 1 個來源
+            - generic [ref=e601] [cursor=pointer]:
+              - link "[英語教學] 20260407｜AI驅動英語教學｜實戰指南 🦷" [ref=e602]:
+                - /url: /notebook/f315a43a-b6d7-4201-be1a-53df91664257
+              - generic [ref=e603]:
+                - generic [ref=e604]: 🦷
+                - button "專案動作選單" [ref=e606]:
+                  - img [ref=e607]: more_vert
+              - generic [ref=e611]: "[英語教學] 20260407｜AI驅動英語教學｜實戰指南"
+              - generic [ref=e612]:
+                - text: 2026年4月7日·
+                - generic [ref=e613]: 2 個來源
+            - generic [ref=e615] [cursor=pointer]:
+              - link "[閱讀寫作] 20260407｜新北公益閱讀寫作班｜思考力培養 ✍️" [ref=e616]:
+                - /url: /notebook/cb05a4e2-0898-46e1-a07d-457ed67f0d4f
+              - generic [ref=e617]:
+                - generic [ref=e618]: ✍️
+                - button "專案動作選單" [ref=e620]:
+                  - img [ref=e621]: more_vert
+              - generic [ref=e625]: "[閱讀寫作] 20260407｜新北公益閱讀寫作班｜思考力培養"
+              - generic [ref=e626]:
+                - text: 2026年4月7日·
+                - generic [ref=e627]: 1 個來源
+            - generic [ref=e629] [cursor=pointer]:
+              - link "[AI工具] 20260410｜AI時代PM稀缺｜待補來源 📔" [ref=e630]:
+                - /url: /notebook/a3f80775-6257-4f44-b22b-c493df9043b9
+              - generic [ref=e631]:
+                - generic [ref=e632]: 📔
+                - button "專案動作選單" [ref=e634]:
+                  - img [ref=e635]: more_vert
+              - generic [ref=e639]: "[AI工具] 20260410｜AI時代PM稀缺｜待補來源"
+              - generic [ref=e640]:
+                - text: 2026年4月9日·
+                - generic [ref=e641]: 0 個來源
+            - generic [ref=e643] [cursor=pointer]:
+              - link "[NotebookLM] 20260409｜Gemini Notebooks串接NotebookLM｜文章資料 📔" [ref=e644]:
+                - /url: /notebook/3d96ad9e-dcd0-4ca8-b90a-f8410eac5e69
+              - generic [ref=e645]:
+                - generic [ref=e646]: 📔
+                - button "專案動作選單" [ref=e648]:
+                  - img [ref=e649]: more_vert
+              - generic [ref=e653]: "[NotebookLM] 20260409｜Gemini Notebooks串接NotebookLM｜文章資料"
+              - generic [ref=e654]:
+                - text: 2026年4月9日·
+                - generic [ref=e655]: 11 個來源
+            - generic [ref=e657] [cursor=pointer]:
+              - link "[交通安全] 20260411｜國小交通安全教育｜模組手冊 🚦" [ref=e658]:
+                - /url: /notebook/8c392515-9d16-4d4a-8c93-920ea67b95e1
+              - generic [ref=e659]:
+                - generic [ref=e660]: 🚦
+                - button "專案動作選單" [ref=e662]:
+                  - img [ref=e663]: more_vert
+              - generic [ref=e667]: "[交通安全] 20260411｜國小交通安全教育｜模組手冊"
+              - generic [ref=e668]:
+                - text: 2026年4月10日·
+                - generic [ref=e669]: 8 個來源
+            - generic [ref=e671] [cursor=pointer]:
+              - link "[NotebookLM] 20260410｜Gemini Notebooks功能｜上手指南 📓" [ref=e672]:
+                - /url: /notebook/d425bb72-e4a5-411a-a6fa-2308608830ef
+              - generic [ref=e673]:
+                - generic [ref=e674]: 📓
+                - button "專案動作選單" [ref=e676]:
+                  - img [ref=e677]: more_vert
+              - generic [ref=e681]: "[NotebookLM] 20260410｜Gemini Notebooks功能｜上手指南"
+              - generic [ref=e682]:
+                - text: 2026年4月10日·
+                - generic [ref=e683]: 19 個來源
+            - generic [ref=e685] [cursor=pointer]:
+              - link "[數學教學] 20260412｜比與比例式｜概念應用指南 ⚖️" [ref=e686]:
+                - /url: /notebook/84b61463-b718-4dd6-81ca-f54076a99eff
+              - generic [ref=e687]:
+                - generic [ref=e688]: ⚖️
+                - button "專案動作選單" [ref=e690]:
+                  - img [ref=e691]: more_vert
+              - generic [ref=e695]: "[數學教學] 20260412｜比與比例式｜概念應用指南"
+              - generic [ref=e696]:
+                - text: 2026年4月12日·
+                - generic [ref=e697]: 4 個來源
+            - generic [ref=e699] [cursor=pointer]:
+              - link "[社群研究] 20260413｜台灣通訊行為｜世代差異 📱" [ref=e700]:
+                - /url: /notebook/e8588f77-aab9-4205-b4f8-e3ed015c182e
+              - generic [ref=e701]:
+                - generic [ref=e702]: 📱
+                - button "專案動作選單" [ref=e704]:
+                  - img [ref=e705]: more_vert
+              - generic [ref=e709]: "[社群研究] 20260413｜台灣通訊行為｜世代差異"
+              - generic [ref=e710]:
+                - text: 2025年12月14日·
+                - generic [ref=e711]: 1 個來源
+            - generic [ref=e713] [cursor=pointer]:
+              - link "[待清理] 20260413｜空白筆記本｜0來源 📔" [ref=e714]:
+                - /url: /notebook/7c51334f-09aa-4eb8-9b58-467aec960df8
+              - generic [ref=e715]:
+                - generic [ref=e716]: 📔
+                - button "專案動作選單" [ref=e718]:
+                  - img [ref=e719]: more_vert
+              - generic [ref=e723]: "[待清理] 20260413｜空白筆記本｜0來源"
+              - generic [ref=e724]:
+                - text: 2026年4月13日·
+                - generic [ref=e725]: 0 個來源
+            - generic [ref=e727] [cursor=pointer]:
+              - link "[AI共學] 20260413｜從起點到精進｜微課指南 🌱" [ref=e728]:
+                - /url: /notebook/74519f95-7230-4b3f-bb00-5eb1ed78b7e9
+              - generic [ref=e729]:
+                - generic [ref=e730]: 🌱
+                - button "專案動作選單" [ref=e732]:
+                  - img [ref=e733]: more_vert
+              - generic [ref=e737]: "[AI共學] 20260413｜從起點到精進｜微課指南"
+              - generic [ref=e738]:
+                - text: 2026年4月13日·
+                - generic [ref=e739]: 1 個來源
+            - generic [ref=e741] [cursor=pointer]:
+              - link "[AI倫理] 20260413｜AI崛起與資訊倫理｜課程資料 🤖" [ref=e742]:
+                - /url: /notebook/c01f6e5d-f7de-48c8-aab5-7449bad7ced4
+              - generic [ref=e743]:
+                - generic [ref=e744]: 🤖
+                - button "專案動作選單" [ref=e746]:
+                  - img [ref=e747]: more_vert
+              - generic [ref=e751]: "[AI倫理] 20260413｜AI崛起與資訊倫理｜課程資料"
+              - generic [ref=e752]:
+                - text: 2026年4月13日·
+                - generic [ref=e753]: 8 個來源
+            - generic [ref=e755] [cursor=pointer]:
+              - link "[AI教育] 20260413｜生成式人工智慧導論｜課程資料 🤖" [ref=e756]:
+                - /url: /notebook/8bc48aaf-c501-4df8-a735-f81af39e59e7
+              - generic [ref=e757]:
+                - generic [ref=e758]: 🤖
+                - button "專案動作選單" [ref=e760]:
+                  - img [ref=e761]: more_vert
+              - generic [ref=e765]: "[AI教育] 20260413｜生成式人工智慧導論｜課程資料"
+              - generic [ref=e766]:
+                - text: 2026年4月13日·
+                - generic [ref=e767]: 3 個來源
+            - generic [ref=e769] [cursor=pointer]:
+              - link "Puti-AI【若普克】作業系統v1.0" [ref=e770]:
+                - /url: /notebook/a637108a-690b-4c3e-a7ae-2a0d94950a03
+              - img [ref=e772]: public
+              - button "專案動作選單" [ref=e776]:
+                - img [ref=e777]: more_vert
+              - generic [ref=e781]: Puti-AI【若普克】作業系統v1.0
+              - generic [ref=e782]:
+                - text: 2026年4月14日·
+                - generic [ref=e783]: 10 個來源
+            - generic [ref=e785] [cursor=pointer]:
+              - link "[Claude] 20260414｜Firebase資料庫串接｜教學筆記 🔥" [ref=e786]:
+                - /url: /notebook/54f063c5-265a-4c84-8d89-d2cae15f8f2d
+              - generic [ref=e787]:
+                - generic [ref=e788]: 🔥
+                - button "專案動作選單" [ref=e790]:
+                  - img [ref=e791]: more_vert
+              - generic [ref=e795]: "[Claude] 20260414｜Firebase資料庫串接｜教學筆記"
+              - generic [ref=e796]:
+                - text: 2026年4月15日·
+                - generic [ref=e797]: 1 個來源
+            - generic [ref=e799] [cursor=pointer]:
+              - link "[國語教學] 20260414｜一年級注音符號｜趣味教學手冊 🇹🇼" [ref=e800]:
+                - /url: /notebook/1a7427e6-388c-400b-ace7-97de67e5ca91
+              - generic [ref=e801]:
+                - generic [ref=e802]: 🇹🇼
+                - button "專案動作選單" [ref=e804]:
+                  - img [ref=e805]: more_vert
+              - generic [ref=e809]: "[國語教學] 20260414｜一年級注音符號｜趣味教學手冊"
+              - generic [ref=e810]:
+                - text: 2026年4月15日·
+                - generic [ref=e811]: 1 個來源
+            - generic [ref=e813] [cursor=pointer]:
+              - link "[白沙屯媽祖] 20260415｜2026進香攻略｜行腳指南 🙏" [ref=e814]:
+                - /url: /notebook/71897e46-77fe-42b9-a661-953e89b4ea65
+              - generic [ref=e815]:
+                - generic [ref=e816]: 🙏
+                - button "專案動作選單" [ref=e818]:
+                  - img [ref=e819]: more_vert
+              - generic [ref=e823]: "[白沙屯媽祖] 20260415｜2026進香攻略｜行腳指南"
+              - generic [ref=e824]:
+                - text: 2026年4月15日·
+                - generic [ref=e825]: 28 個來源
+            - generic [ref=e827] [cursor=pointer]:
+              - link "113-3 模考閱測 📝" [ref=e828]:
+                - /url: /notebook/e7674882-2de7-43e0-8cec-b946643e2a9d
+              - img [ref=e830]: public
+              - generic [ref=e831]:
+                - generic [ref=e832]: 📝
+                - button "專案動作選單" [ref=e834]:
+                  - img [ref=e835]: more_vert
+              - generic [ref=e839]: 113-3 模考閱測
+              - generic [ref=e840]:
+                - text: 2026年3月18日·
+                - generic [ref=e841]: 4 個來源
+            - generic [ref=e843] [cursor=pointer]:
+              - link "[英語教學] 20260415｜CoolEnglish與AI新聞製播｜課程 🎙️" [ref=e844]:
+                - /url: /notebook/3afb6585-a2fa-4a49-847c-563fc621e185
+              - generic [ref=e845]:
+                - generic [ref=e846]: 🎙️
+                - button "專案動作選單" [ref=e848]:
+                  - img [ref=e849]: more_vert
+              - generic [ref=e853]: "[英語教學] 20260415｜CoolEnglish與AI新聞製播｜課程"
+              - generic [ref=e854]:
+                - text: 2026年4月15日·
+                - generic [ref=e855]: 6 個來源
+            - generic [ref=e857] [cursor=pointer]:
+              - link "Live 202604文章 🦷" [ref=e858]:
+                - /url: /notebook/bae79aae-383b-4f11-828b-3002f2942afe
+              - img [ref=e860]: public
+              - generic [ref=e861]:
+                - generic [ref=e862]: 🦷
+                - button "專案動作選單" [ref=e864]:
+                  - img [ref=e865]: more_vert
+              - generic [ref=e869]: Live 202604文章
+              - generic [ref=e870]:
+                - text: 2026年3月30日·
+                - generic [ref=e871]: 2 個來源
+            - generic [ref=e873] [cursor=pointer]:
+              - link "[心理覺察] 20260417｜黑滴效應｜認知覺察 🧠" [ref=e874]:
+                - /url: /notebook/43729bce-72e7-40d6-8408-54b717e09511
+              - generic [ref=e875]:
+                - generic [ref=e876]: 🧠
+                - button "專案動作選單" [ref=e878]:
+                  - img [ref=e879]: more_vert
+              - generic [ref=e883]: "[心理覺察] 20260417｜黑滴效應｜認知覺察"
+              - generic [ref=e884]:
+                - text: 2026年4月17日·
+                - generic [ref=e885]: 2 個來源
+            - generic [ref=e887] [cursor=pointer]:
+              - link "[產業研究] 20260417｜精品產業數位轉型｜供應鏈溯源 💎" [ref=e888]:
+                - /url: /notebook/193fff79-6018-4b9b-a66f-969609a0db7f
+              - generic [ref=e889]:
+                - generic [ref=e890]: 💎
+                - button "專案動作選單" [ref=e892]:
+                  - img [ref=e893]: more_vert
+              - generic [ref=e897]: "[產業研究] 20260417｜精品產業數位轉型｜供應鏈溯源"
+              - generic [ref=e898]:
+                - text: 2026年4月17日·
+                - generic [ref=e899]: 31 個來源
+            - generic [ref=e901] [cursor=pointer]:
+              - link "[媽祖研究] 20260415｜臺灣媽祖進香文化｜現代變遷 🙏" [ref=e902]:
+                - /url: /notebook/961ae639-e39e-4189-9bf0-937f611f762b
+              - generic [ref=e903]:
+                - generic [ref=e904]: 🙏
+                - button "專案動作選單" [ref=e906]:
+                  - img [ref=e907]: more_vert
+              - generic [ref=e911]: "[媽祖研究] 20260415｜臺灣媽祖進香文化｜現代變遷"
+              - generic [ref=e912]:
+                - text: 2026年4月15日·
+                - generic [ref=e913]: 22 個來源
+            - generic [ref=e915] [cursor=pointer]:
+              - link "[媽祖進香] 20260418｜2026媽祖遶境進香｜路線導航總覽" [ref=e916]:
+                - /url: /notebook/0e2b7f08-d1aa-43eb-9dda-e510ca75acde
+              - button "專案動作選單" [ref=e920]:
+                - img [ref=e921]: more_vert
+              - generic [ref=e925]: "[媽祖進香] 20260418｜2026媽祖遶境進香｜路線導航總覽"
+              - generic [ref=e926]:
+                - text: 2026年4月18日·
+                - generic [ref=e927]: 72 個來源
+            - generic [ref=e929] [cursor=pointer]:
+              - link "[地方踏查] 20260416｜安平古堡｜參觀記 🏰" [ref=e930]:
+                - /url: /notebook/10d6ae00-f35f-4331-8277-7c1added5b41
+              - generic [ref=e931]:
+                - generic [ref=e932]: 🏰
+                - button "專案動作選單" [ref=e934]:
+                  - img [ref=e935]: more_vert
+              - generic [ref=e939]: "[地方踏查] 20260416｜安平古堡｜參觀記"
+              - generic [ref=e940]:
+                - text: 2026年4月13日·
+                - generic [ref=e941]: 1 個來源
+            - generic [ref=e943] [cursor=pointer]:
+              - link "[料理食譜] 20260418｜日式蒜味牛肉滑蛋烏龍麵｜食譜" [ref=e944]:
+                - /url: /notebook/9eb8aee8-647c-4177-a141-207768858960
+              - button "專案動作選單" [ref=e948]:
+                - img [ref=e949]: more_vert
+              - generic [ref=e953]: "[料理食譜] 20260418｜日式蒜味牛肉滑蛋烏龍麵｜食譜"
+              - generic [ref=e954]:
+                - text: 2026年4月18日·
+                - generic [ref=e955]: 9 個來源
+            - generic [ref=e957] [cursor=pointer]:
+              - link "[媽祖文化] 20260418｜白沙屯進香群眾協作｜社會觀察 🙏" [ref=e958]:
+                - /url: /notebook/ea73da3d-51a5-4480-82ed-416fbf3e190f
+              - generic [ref=e959]:
+                - generic [ref=e960]: 🙏
+                - button "專案動作選單" [ref=e962]:
+                  - img [ref=e963]: more_vert
+              - generic [ref=e967]: "[媽祖文化] 20260418｜白沙屯進香群眾協作｜社會觀察"
+              - generic [ref=e968]:
+                - text: 2026年4月18日·
+                - generic [ref=e969]: 20 個來源
+            - generic [ref=e971] [cursor=pointer]:
+              - link "[SOIL教學] 20260419｜大腦科學與4加1原則｜教學心法 🌱" [ref=e972]:
+                - /url: /notebook/7fc47760-321b-42b2-88c9-1d1e33319ace
+              - generic [ref=e973]:
+                - generic [ref=e974]: 🌱
+                - button "專案動作選單" [ref=e976]:
+                  - img [ref=e977]: more_vert
+              - generic [ref=e981]: "[SOIL教學] 20260419｜大腦科學與4加1原則｜教學心法"
+              - generic [ref=e982]:
+                - text: 2026年4月19日·
+                - generic [ref=e983]: 9 個來源
+            - generic [ref=e985] [cursor=pointer]:
+              - link "國小學力檢測【數學】題庫(111-114) 📐" [ref=e986]:
+                - /url: /notebook/8658e99a-3087-4575-8e67-6054bf764723
+              - img [ref=e988]: public
+              - generic [ref=e989]:
+                - generic [ref=e990]: 📐
+                - button "專案動作選單" [ref=e992]:
+                  - img [ref=e993]: more_vert
+              - generic [ref=e997]: 國小學力檢測【數學】題庫(111-114)
+              - generic [ref=e998]: 2026年3月20日
+            - generic [ref=e1000] [cursor=pointer]:
+              - link "[學習科學] 20260415｜大腦學習機制與AI變現｜論壇資料 🧠" [ref=e1001]:
+                - /url: /notebook/bfd9a02d-9c4a-4070-8d84-94ee154bd65b
+              - generic [ref=e1002]:
+                - generic [ref=e1003]: 🧠
+                - button "專案動作選單" [ref=e1005]:
+                  - img [ref=e1006]: more_vert
+              - generic [ref=e1010]: "[學習科學] 20260415｜大腦學習機制與AI變現｜論壇資料"
+              - generic [ref=e1011]:
+                - text: 2026年4月15日·
+                - generic [ref=e1012]: 6 個來源
+            - generic [ref=e1014] [cursor=pointer]:
+              - link "[學習科學] 20260421｜大腦精準學習｜文章筆記 📔" [ref=e1015]:
+                - /url: /notebook/53378e79-8484-41bb-a458-18da5118bc4d
+              - generic [ref=e1016]:
+                - generic [ref=e1017]: 📔
+                - button "專案動作選單" [ref=e1019]:
+                  - img [ref=e1020]: more_vert
+              - generic [ref=e1024]: "[學習科學] 20260421｜大腦精準學習｜文章筆記"
+              - generic [ref=e1025]:
+                - text: 2026年4月21日·
+                - generic [ref=e1026]: 1 個來源
+            - generic [ref=e1028] [cursor=pointer]:
+              - link "[健康防疫] 20260421｜屈公病與登革熱｜防疫指南 🦟" [ref=e1029]:
+                - /url: /notebook/fb58bfac-4dfe-4fcf-803d-79ec2e780d77
+              - generic [ref=e1030]:
+                - generic [ref=e1031]: 🦟
+                - button "專案動作選單" [ref=e1033]:
+                  - img [ref=e1034]: more_vert
+              - generic [ref=e1038]: "[健康防疫] 20260421｜屈公病與登革熱｜防疫指南"
+              - generic [ref=e1039]:
+                - text: 2026年4月21日·
+                - generic [ref=e1040]: 38 個來源
+            - generic [ref=e1042] [cursor=pointer]:
+              - link "國中小國語專業命題審核系統 📝" [ref=e1043]:
+                - /url: /notebook/25b75652-a0fc-4877-be85-d8c3461ef155
+              - img [ref=e1045]: public
+              - generic [ref=e1046]:
+                - generic [ref=e1047]: 📝
+                - button "專案動作選單" [ref=e1049]:
+                  - img [ref=e1050]: more_vert
+              - generic [ref=e1054]: 國中小國語專業命題審核系統
+              - generic [ref=e1055]:
+                - text: 2026年1月17日·
+                - generic [ref=e1056]: 9 個來源
+            - generic [ref=e1058] [cursor=pointer]:
+              - link "[視覺設計] 20260421｜風格架構｜設計資料庫 🌊" [ref=e1059]:
+                - /url: /notebook/44608835-72d2-4bba-a5db-8460375ee773
+              - generic [ref=e1060]:
+                - generic [ref=e1061]: 🌊
+                - button "專案動作選單" [ref=e1063]:
+                  - img [ref=e1064]: more_vert
+              - generic [ref=e1068]: "[視覺設計] 20260421｜風格架構｜設計資料庫"
+              - generic [ref=e1069]:
+                - text: 2026年4月21日·
+                - generic [ref=e1070]: 24 個來源
+            - generic [ref=e1072] [cursor=pointer]:
+              - link "[AI圖像] 20260422｜ChatGPT Images 2.0｜提示詞教學 📔" [ref=e1073]:
+                - /url: /notebook/1f5cc5b5-422a-4bac-a9c4-819fb94533cd
+              - generic [ref=e1074]:
+                - generic [ref=e1075]: 📔
+                - button "專案動作選單" [ref=e1077]:
+                  - img [ref=e1078]: more_vert
+              - generic [ref=e1082]: "[AI圖像] 20260422｜ChatGPT Images 2.0｜提示詞教學"
+              - generic [ref=e1083]:
+                - text: 2026年4月23日·
+                - generic [ref=e1084]: 2 個來源
+            - generic [ref=e1086] [cursor=pointer]:
+              - link "[待清理] 20260425｜空白筆記本｜0來源 📔" [ref=e1087]:
+                - /url: /notebook/0c08347f-f94b-4be7-9c60-ded74c1a2d39
+              - generic [ref=e1088]:
+                - generic [ref=e1089]: 📔
+                - button "專案動作選單" [ref=e1091]:
+                  - img [ref=e1092]: more_vert
+              - generic [ref=e1096]: "[待清理] 20260425｜空白筆記本｜0來源"
+              - generic [ref=e1097]:
+                - text: 2026年4月25日·
+                - generic [ref=e1098]: 0 個來源
+            - generic [ref=e1100] [cursor=pointer]:
+              - link "[產業研究] 20260427｜台灣飲品市場｜消費洞察報告 🧋" [ref=e1101]:
+                - /url: /notebook/bb148caf-a170-4183-a83d-18ce369e2a83
+              - generic [ref=e1102]:
+                - generic [ref=e1103]: 🧋
+                - button "專案動作選單" [ref=e1105]:
+                  - img [ref=e1106]: more_vert
+              - generic [ref=e1110]: "[產業研究] 20260427｜台灣飲品市場｜消費洞察報告"
+              - generic [ref=e1111]:
+                - text: 2026年4月27日·
+                - generic [ref=e1112]: 24 個來源
+            - generic [ref=e1114] [cursor=pointer]:
+              - link "[教育評量] 20260427｜國中小作文評量｜批改實務指南 ✍️" [ref=e1115]:
+                - /url: /notebook/4a61118b-c6dd-41db-8701-09ce74000ba6
+              - generic [ref=e1116]:
+                - generic [ref=e1117]: ✍️
+                - button "專案動作選單" [ref=e1119]:
+                  - img [ref=e1120]: more_vert
+              - generic [ref=e1124]: "[教育評量] 20260427｜國中小作文評量｜批改實務指南"
+              - generic [ref=e1125]:
+                - text: 2026年4月27日·
+                - generic [ref=e1126]: 11 個來源
+            - generic [ref=e1128] [cursor=pointer]:
+              - link "[生活法律] 20260430｜車禍處理與自保｜律師解析 📺" [ref=e1129]:
+                - /url: /notebook/ef39c3d4-7063-46b0-bfcc-c9be18223e9d
+              - generic [ref=e1130]:
+                - generic [ref=e1131]: 📺
+                - button "專案動作選單" [ref=e1133]:
+                  - img [ref=e1134]: more_vert
+              - generic [ref=e1138]: "[生活法律] 20260430｜車禍處理與自保｜律師解析"
+              - generic [ref=e1139]:
+                - text: 2026年4月30日·
+                - generic [ref=e1140]: 29 個來源
+            - generic [ref=e1142] [cursor=pointer]:
+              - link "[AI工具] 20260501｜Gemini多格式輸出｜重複暫存版 📔" [ref=e1143]:
+                - /url: /notebook/b8644be3-1f93-4292-b6ed-0bc58826b792
+              - generic [ref=e1144]:
+                - generic [ref=e1145]: 📔
+                - button "專案動作選單" [ref=e1147]:
+                  - img [ref=e1148]: more_vert
+              - generic [ref=e1152]: "[AI工具] 20260501｜Gemini多格式輸出｜重複暫存版"
+              - generic [ref=e1153]:
+                - text: 2026年5月1日·
+                - generic [ref=e1154]: 1 個來源
+            - generic [ref=e1156] [cursor=pointer]:
+              - link "[AI工具] 20260414｜Google Gemini全系列應用｜教學上集 🚀" [ref=e1157]:
+                - /url: /notebook/4d2a56c8-3a0d-4d42-b375-f110fa2bfe46
+              - generic [ref=e1158]:
+                - generic [ref=e1159]: 🚀
+                - button "專案動作選單" [ref=e1161]:
+                  - img [ref=e1162]: more_vert
+              - generic [ref=e1166]: "[AI工具] 20260414｜Google Gemini全系列應用｜教學上集"
+              - generic [ref=e1167]:
+                - text: 2026年4月14日·
+                - generic [ref=e1168]: 2 個來源
+            - generic [ref=e1170] [cursor=pointer]:
+              - link "[AI簡報] 20260501｜AI簡報工具與視覺知識管理｜指南 📊" [ref=e1171]:
+                - /url: /notebook/a7d35a53-b723-4b28-9899-f5e52950c292
+              - generic [ref=e1172]:
+                - generic [ref=e1173]: 📊
+                - button "專案動作選單" [ref=e1175]:
+                  - img [ref=e1176]: more_vert
+              - generic [ref=e1180]: "[AI簡報] 20260501｜AI簡報工具與視覺知識管理｜指南"
+              - generic [ref=e1181]:
+                - text: 2026年5月1日·
+                - generic [ref=e1182]: 28 個來源
+            - generic [ref=e1184] [cursor=pointer]:
+              - link "[AI工作流] 20260501｜Gemini多格式輸出｜完整資料版 📔" [ref=e1185]:
+                - /url: /notebook/5d6adc0a-e131-4163-815b-b28c004c2864
+              - generic [ref=e1186]:
+                - generic [ref=e1187]: 📔
+                - button "專案動作選單" [ref=e1189]:
+                  - img [ref=e1190]: more_vert
+              - generic [ref=e1194]: "[AI工作流] 20260501｜Gemini多格式輸出｜完整資料版"
+              - generic [ref=e1195]:
+                - text: 2026年5月1日·
+                - generic [ref=e1196]: 23 個來源
+            - generic [ref=e1198] [cursor=pointer]:
+              - link "[民俗文化] 20260502｜台灣媽祖信仰｜文化全覽 🏮" [ref=e1199]:
+                - /url: /notebook/d3c92a28-74c1-45da-85f2-fc98c738afca
+              - generic [ref=e1200]:
+                - generic [ref=e1201]: 🏮
+                - button "專案動作選單" [ref=e1203]:
+                  - img [ref=e1204]: more_vert
+              - generic [ref=e1208]: "[民俗文化] 20260502｜台灣媽祖信仰｜文化全覽"
+              - generic [ref=e1209]:
+                - text: 2026年5月2日·
+                - generic [ref=e1210]: 12 個來源
+            - generic [ref=e1212] [cursor=pointer]:
+              - link "[教育行政] 20260504｜偏遠地區久任獎金｜疑義問答 👩‍🏫" [ref=e1213]:
+                - /url: /notebook/87f2942a-0cdf-4a5f-9edc-c4f7fb8110e9
+              - generic [ref=e1214]:
+                - generic [ref=e1215]: 👩‍🏫
+                - button "專案動作選單" [ref=e1217]:
+                  - img [ref=e1218]: more_vert
+              - generic [ref=e1222]: "[教育行政] 20260504｜偏遠地區久任獎金｜疑義問答"
+              - generic [ref=e1223]:
+                - text: 2026年5月4日·
+                - generic [ref=e1224]: 2 個來源
+            - generic [ref=e1226] [cursor=pointer]:
+              - link "[心理成長] 20260506｜你的特殊洞察 🧠" [ref=e1227]:
+                - /url: /notebook/038d4b7b-e686-4030-aec6-43f6e08a364b
+              - generic [ref=e1228]:
+                - generic [ref=e1229]: 🧠
+                - button "專案動作選單" [ref=e1231]:
+                  - img [ref=e1232]: more_vert
+              - generic [ref=e1236]: "[心理成長] 20260506｜你的特殊洞察"
+              - generic [ref=e1237]:
+                - text: 2026年5月6日·
+                - generic [ref=e1238]: 14 個來源
+            - generic [ref=e1240] [cursor=pointer]:
+              - link "[社會研究] 20260508｜荷姆茲海峽封鎖｜貿易依存度與航運中斷分析 ⚓" [ref=e1241]:
+                - /url: /notebook/556b9bd2-08a1-4614-91a4-82527a6348a8
+              - generic [ref=e1242]:
+                - generic [ref=e1243]: ⚓
+                - button "專案動作選單" [ref=e1245]:
+                  - img [ref=e1246]: more_vert
+              - generic [ref=e1250]: "[社會研究] 20260508｜荷姆茲海峽封鎖｜貿易依存度與航運中斷分析"
+              - generic [ref=e1251]:
+                - text: 2026年5月8日·
+                - generic [ref=e1252]: 13 個來源
+            - generic [ref=e1254] [cursor=pointer]:
+              - link "[料理食譜] 20260504｜燕麥香蕉蛋糕｜烘焙指南 🍌" [ref=e1255]:
+                - /url: /notebook/60acd666-fb6d-40a8-a981-f2caead5d9b5
+              - generic [ref=e1256]:
+                - generic [ref=e1257]: 🍌
+                - button "專案動作選單" [ref=e1259]:
+                  - img [ref=e1260]: more_vert
+              - generic [ref=e1264]: "[料理食譜] 20260504｜燕麥香蕉蛋糕｜烘焙指南"
+              - generic [ref=e1265]:
+                - text: 2026年5月4日·
+                - generic [ref=e1266]: 53 個來源
+            - generic [ref=e1268] [cursor=pointer]:
+              - link "國小數學六年級：怎樣解題 🇦🇺" [ref=e1269]:
+                - /url: /notebook/4d687afb-e15f-493e-ba19-da55cf2378a2
+              - img [ref=e1271]: public
+              - generic [ref=e1272]:
+                - generic [ref=e1273]: 🇦🇺
+                - button "專案動作選單" [ref=e1275]:
+                  - img [ref=e1276]: more_vert
+              - generic [ref=e1280]: 國小數學六年級：怎樣解題
+              - generic [ref=e1281]:
+                - text: 2026年3月14日·
+                - generic [ref=e1282]: 6 個來源
+            - generic [ref=e1284] [cursor=pointer]:
+              - link "[教育轉型] 20260514｜第二座山｜校長轉型與AI指令設計之道 ⛰️" [ref=e1285]:
+                - /url: /notebook/8297863b-c8e5-417c-b020-6c47b0b216d9
+              - generic [ref=e1286]:
+                - generic [ref=e1287]: ⛰️
+                - button "專案動作選單" [ref=e1289]:
+                  - img [ref=e1290]: more_vert
+              - generic [ref=e1294]: "[教育轉型] 20260514｜第二座山｜校長轉型與AI指令設計之道"
+              - generic [ref=e1295]:
+                - text: 2026年5月14日·
+                - generic [ref=e1296]: 18 個來源
+            - generic [ref=e1298] [cursor=pointer]:
+              - link "[教育轉型] 20260514｜第二座山｜校長轉型與AI詠唱關鍵詞 ⛰️" [ref=e1299]:
+                - /url: /notebook/cd58b4ad-ca29-48ef-ae18-cf15b4780fc1
+              - generic [ref=e1300]:
+                - generic [ref=e1301]: ⛰️
+                - button "專案動作選單" [ref=e1303]:
+                  - img [ref=e1304]: more_vert
+              - generic [ref=e1308]: "[教育轉型] 20260514｜第二座山｜校長轉型與AI詠唱關鍵詞"
+              - generic [ref=e1309]:
+                - text: 2026年5月14日·
+                - generic [ref=e1310]: 20 個來源
+            - generic [ref=e1312] [cursor=pointer]:
+              - link "[自然科學] 20260514｜臺灣穿山甲｜從獵捕浩劫到保育與神話 🫔" [ref=e1313]:
+                - /url: /notebook/dacb5c50-289d-41fb-823e-ae9c67364522
+              - generic [ref=e1314]:
+                - generic [ref=e1315]: 🫔
+                - button "專案動作選單" [ref=e1317]:
+                  - img [ref=e1318]: more_vert
+              - generic [ref=e1322]: "[自然科學] 20260514｜臺灣穿山甲｜從獵捕浩劫到保育與神話"
+              - generic [ref=e1323]:
+                - text: 2026年5月14日·
+                - generic [ref=e1324]: 23 個來源
+            - generic [ref=e1326] [cursor=pointer]:
+              - link "[AI工具] 20260515｜Codex零基礎入門｜非工程師也能快速上手 🤖" [ref=e1327]:
+                - /url: /notebook/5f0f1ac2-a73e-423e-9bd9-84142b9ef829
+              - generic [ref=e1328]:
+                - generic [ref=e1329]: 🤖
+                - button "專案動作選單" [ref=e1331]:
+                  - img [ref=e1332]: more_vert
+              - generic [ref=e1336]: "[AI工具] 20260515｜Codex零基礎入門｜非工程師也能快速上手"
+              - generic [ref=e1337]:
+                - text: 2026年5月15日·
+                - generic [ref=e1338]: 30 個來源
+            - generic [ref=e1340] [cursor=pointer]:
+              - link "[媒體識讀] 20260515｜內容農場辨識與事實查核指南 🔍" [ref=e1341]:
+                - /url: /notebook/84446f8d-67a8-4db5-a1aa-ad886178a864
+              - generic [ref=e1342]:
+                - generic [ref=e1343]: 🔍
+                - button "專案動作選單" [ref=e1345]:
+                  - img [ref=e1346]: more_vert
+              - generic [ref=e1350]: "[媒體識讀] 20260515｜內容農場辨識與事實查核指南"
+              - generic [ref=e1351]:
+                - text: 2026年5月15日·
+                - generic [ref=e1352]: 26 個來源
+            - generic [ref=e1354] [cursor=pointer]:
+              - link "[媒體識讀] 20260516｜網購詐騙遊戲設計指引 🛡️" [ref=e1355]:
+                - /url: /notebook/c9095ee5-be4c-4c79-862a-9de213aaf38d
+              - generic [ref=e1356]:
+                - generic [ref=e1357]: 🛡️
+                - button "專案動作選單" [ref=e1359]:
+                  - img [ref=e1360]: more_vert
+              - generic [ref=e1364]: "[媒體識讀] 20260516｜網購詐騙遊戲設計指引"
+              - generic [ref=e1365]:
+                - text: 2026年5月16日·
+                - generic [ref=e1366]: 35 個來源
+            - generic [ref=e1368] [cursor=pointer]:
+              - link "BananaXにチャットする 🍌" [ref=e1369]:
+                - /url: /notebook/256bf818-9afb-447b-81d4-0086d6684504
+              - img [ref=e1371]: public
+              - generic [ref=e1372]:
+                - generic [ref=e1373]: 🍌
+                - button "專案動作選單" [ref=e1375]:
+                  - img [ref=e1376]: more_vert
+              - generic [ref=e1380]: BananaXにチャットする
+              - generic [ref=e1381]:
+                - text: 2026年1月5日·
+                - generic [ref=e1382]: 19 個來源
+            - generic [ref=e1384] [cursor=pointer]:
+              - link "[待整理] 20260517｜空白筆記本｜0來源 📔" [ref=e1385]:
+                - /url: /notebook/95eead3a-15b0-4135-9d12-1f3640e2efc6
+              - generic [ref=e1386]:
+                - generic [ref=e1387]: 📔
+                - button "專案動作選單" [ref=e1389]:
+                  - img [ref=e1390]: more_vert
+              - generic [ref=e1394]: "[待整理] 20260517｜空白筆記本｜0來源"
+              - generic [ref=e1395]:
+                - text: 2026年5月17日·
+                - generic [ref=e1396]: 0 個來源
+            - generic [ref=e1398] [cursor=pointer]:
+              - link "現代數位設計規範指南" [ref=e1399]:
+                - /url: /notebook/051b2808-4263-4403-b0e7-383d9faf7d59
+              - img [ref=e1401]: public
+              - button "專案動作選單" [ref=e1405]:
+                - img [ref=e1406]: more_vert
+              - generic [ref=e1410]: 現代數位設計規範指南
+              - generic [ref=e1411]:
+                - text: 2026年5月12日·
+                - generic [ref=e1412]: 203 個來源
+            - generic [ref=e1414] [cursor=pointer]:
+              - link "二二八事件教學文本 🇹🇼" [ref=e1415]:
+                - /url: /notebook/10d05941-e909-49cc-8de1-577417e7caa6
+              - img [ref=e1417]: public
+              - generic [ref=e1418]:
+                - generic [ref=e1419]: 🇹🇼
+                - button "專案動作選單" [ref=e1421]:
+                  - img [ref=e1422]: more_vert
+              - generic [ref=e1426]: 二二八事件教學文本
+              - generic [ref=e1427]:
+                - text: 2025年7月22日·
+                - generic [ref=e1428]: 18 個來源
+            - generic [ref=e1430] [cursor=pointer]:
+              - link "[料理食譜] 20260519｜蚵仔煎指南｜起源比例與名店攻略 🦪" [ref=e1431]:
+                - /url: /notebook/a6c0063b-6f70-4f57-8a86-d3294c412158
+              - generic [ref=e1432]:
+                - generic [ref=e1433]: 🦪
+                - button "專案動作選單" [ref=e1435]:
+                  - img [ref=e1436]: more_vert
+              - generic [ref=e1440]: "[料理食譜] 20260519｜蚵仔煎指南｜起源比例與名店攻略"
+              - generic [ref=e1441]:
+                - text: 2026年5月15日·
+                - generic [ref=e1442]: 24 個來源
+            - generic [ref=e1444] [cursor=pointer]:
+              - link "[地方踏查] 20260519｜高雄港灣都市｜河岸地景模型 🏙️" [ref=e1445]:
+                - /url: /notebook/deca5333-c3d0-4ee3-a57e-4979a7f6ad7a
+              - generic [ref=e1446]:
+                - generic [ref=e1447]: 🏙️
+                - button "專案動作選單" [ref=e1449]:
+                  - img [ref=e1450]: more_vert
+              - generic [ref=e1454]: "[地方踏查] 20260519｜高雄港灣都市｜河岸地景模型"
+              - generic [ref=e1455]:
+                - text: 2026年5月19日·
+                - generic [ref=e1456]: 1 個來源
+            - generic [ref=e1458] [cursor=pointer]:
+              - link "[數位教學] 20260519｜晶盛縣數位學習｜ChromeOS與AI備課工作坊 💻" [ref=e1459]:
+                - /url: /notebook/0c3fa0d9-d10d-4e25-8681-f3bd4286b229
+              - generic [ref=e1460]:
+                - generic [ref=e1461]: 💻
+                - button "專案動作選單" [ref=e1463]:
+                  - img [ref=e1464]: more_vert
+              - generic [ref=e1468]: "[數位教學] 20260519｜晶盛縣數位學習｜ChromeOS與AI備課工作坊"
+              - generic [ref=e1469]:
+                - text: 2026年5月19日·
+                - generic [ref=e1470]: 5 個來源
+            - generic [ref=e1472] [cursor=pointer]:
+              - link "[閱讀書摘] 20260519｜原子習慣｜系統化行為轉變與環境設計策略 ⚛️" [ref=e1473]:
+                - /url: /notebook/e4deb7a5-31e6-4fb2-8feb-4de8efa37aa6
+              - generic [ref=e1474]:
+                - generic [ref=e1475]: ⚛️
+                - button "專案動作選單" [ref=e1477]:
+                  - img [ref=e1478]: more_vert
+              - generic [ref=e1482]: "[閱讀書摘] 20260519｜原子習慣｜系統化行為轉變與環境設計策略"
+              - generic [ref=e1483]:
+                - text: 2026年5月19日·
+                - generic [ref=e1484]: 48 個來源
+            - generic [ref=e1486] [cursor=pointer]:
+              - link "[閱讀書摘] 20260519｜納瓦爾寶典｜財富與幸福的智慧指南 🚀" [ref=e1487]:
+                - /url: /notebook/05c308c2-e51a-48e1-b85e-4f4e9d1bb3f3
+              - generic [ref=e1488]:
+                - generic [ref=e1489]: 🚀
+                - button "專案動作選單" [ref=e1491]:
+                  - img [ref=e1492]: more_vert
+              - generic [ref=e1496]: "[閱讀書摘] 20260519｜納瓦爾寶典｜財富與幸福的智慧指南"
+              - generic [ref=e1497]:
+                - text: 2026年5月19日·
+                - generic [ref=e1498]: 25 個來源
+            - generic [ref=e1500] [cursor=pointer]:
+              - link "[NotebookLM] 20260520｜NotebookLM基礎筆記 📔" [ref=e1501]:
+                - /url: /notebook/b606ea50-5ceb-4a6b-aabb-619decc32ef1
+              - generic [ref=e1502]:
+                - generic [ref=e1503]: 📔
+                - button "專案動作選單" [ref=e1505]:
+                  - img [ref=e1506]: more_vert
+              - generic [ref=e1510]: "[NotebookLM] 20260520｜NotebookLM基礎筆記"
+              - generic [ref=e1511]:
+                - text: 2026年5月20日·
+                - generic [ref=e1512]: 1 個來源
+            - generic [ref=e1514] [cursor=pointer]:
+              - link "[AI工具] 20260520｜Gemini使用限制調整｜電腦王阿達 📔" [ref=e1515]:
+                - /url: /notebook/d60a4f88-1e92-467e-bc6a-79c396ef045c
+              - generic [ref=e1516]:
+                - generic [ref=e1517]: 📔
+                - button "專案動作選單" [ref=e1519]:
+                  - img [ref=e1520]: more_vert
+              - generic [ref=e1524]: "[AI工具] 20260520｜Gemini使用限制調整｜電腦王阿達"
+              - generic [ref=e1525]:
+                - text: 2026年5月20日·
+                - generic [ref=e1526]: 48 個來源
+            - generic [ref=e1528] [cursor=pointer]:
+              - link "[教育評量] 20260523｜國中小作文評量建議與指導準則 ✍️" [ref=e1529]:
+                - /url: /notebook/b15fcbe7-cd20-440e-971d-7a8df19f239e
+              - generic [ref=e1530]:
+                - generic [ref=e1531]: ✍️
+                - button "專案動作選單" [ref=e1533]:
+                  - img [ref=e1534]: more_vert
+              - generic [ref=e1538]: "[教育評量] 20260523｜國中小作文評量建議與指導準則"
+              - generic [ref=e1539]:
+                - text: 2026年5月21日·
+                - generic [ref=e1540]: 11 個來源
+            - generic [ref=e1542] [cursor=pointer]:
+              - link "[待整理] 20260523｜空白筆記本｜0來源 📔" [ref=e1543]:
+                - /url: /notebook/73c81fb7-1f9c-4618-9b44-a6ed4b65642d
+              - generic [ref=e1544]:
+                - generic [ref=e1545]: 📔
+                - button "專案動作選單" [ref=e1547]:
+                  - img [ref=e1548]: more_vert
+              - generic [ref=e1552]: "[待整理] 20260523｜空白筆記本｜0來源"
+              - generic [ref=e1553]:
+                - text: 2026年5月22日·
+                - generic [ref=e1554]: 0 個來源
+            - generic [ref=e1556] [cursor=pointer]:
+              - link "[教育行政] 20260526｜國小定期評量命審題規範與爭議 📝" [ref=e1557]:
+                - /url: /notebook/4855ac4c-1932-4f84-ab12-4babf47cd1d1
+              - generic [ref=e1558]:
+                - generic [ref=e1559]: 📝
+                - button "專案動作選單" [ref=e1561]:
+                  - img [ref=e1562]: more_vert
+              - generic [ref=e1566]: "[教育行政] 20260526｜國小定期評量命審題規範與爭議"
+              - generic [ref=e1567]:
+                - text: 2026年5月26日·
+                - generic [ref=e1568]: 15 個來源
+            - generic [ref=e1570] [cursor=pointer]:
+              - link "國中小英文科 NBLM 命題與審題機器人 (GEM Pro-Eng V2) 📝" [ref=e1571]:
+                - /url: /notebook/9f1103ad-2a64-42b4-b7e5-19285bd03da7
+              - img [ref=e1573]: public
+              - generic [ref=e1574]:
+                - generic [ref=e1575]: 📝
+                - button "專案動作選單" [ref=e1577]:
+                  - img [ref=e1578]: more_vert
+              - generic [ref=e1582]: 國中小英文科 NBLM 命題與審題機器人 (GEM Pro-Eng V2)
+              - generic [ref=e1583]: 2026年1月28日
+            - generic [ref=e1585] [cursor=pointer]:
+              - link "108課綱全科學力測驗評量機器人 ✍️" [ref=e1586]:
+                - /url: /notebook/5d67be15-8b3d-40c9-ab43-6a5b190b253e
+              - img [ref=e1588]: public
+              - generic [ref=e1589]:
+                - generic [ref=e1590]: ✍️
+                - button "專案動作選單" [ref=e1592]:
+                  - img [ref=e1593]: more_vert
+              - generic [ref=e1597]: 108課綱全科學力測驗評量機器人
+              - generic [ref=e1598]: 2025年12月15日
+            - generic [ref=e1600] [cursor=pointer]:
+              - link "AI輔助教師出題改題解題 ⚖️" [ref=e1601]:
+                - /url: /notebook/d3121f5d-3ff3-4b94-8d7b-ea46ff1c09fb
+              - img [ref=e1603]: public
+              - generic [ref=e1604]:
+                - generic [ref=e1605]: ⚖️
+                - button "專案動作選單" [ref=e1607]:
+                  - img [ref=e1608]: more_vert
+              - generic [ref=e1612]: AI輔助教師出題改題解題
+              - generic [ref=e1613]: 2025年12月1日
+            - generic [ref=e1615] [cursor=pointer]:
+              - link "[AI趨勢] 20260523｜黃仁勳演講｜懂AI的人會取代你 📺" [ref=e1616]:
+                - /url: /notebook/e0c078f8-7715-4894-adca-5b74a4a0837e
+              - generic [ref=e1617]:
+                - generic [ref=e1618]: 📺
+                - button "專案動作選單" [ref=e1620]:
+                  - img [ref=e1621]: more_vert
+              - generic [ref=e1625]: "[AI趨勢] 20260523｜黃仁勳演講｜懂AI的人會取代你"
+              - generic [ref=e1626]:
+                - text: 2026年5月23日·
+                - generic [ref=e1627]: 5 個來源
+            - generic [ref=e1629] [cursor=pointer]:
+              - link "稻盛和夫阿米巴經營與核算實務 🦠" [ref=e1630]:
+                - /url: /notebook/11d8bfed-6bde-4553-9fb7-8de5a28e3e91
+              - generic [ref=e1631]:
+                - generic [ref=e1632]: 🦠
+                - button "專案動作選單" [ref=e1634]:
+                  - img [ref=e1635]: more_vert
+              - generic [ref=e1639]: 稻盛和夫阿米巴經營與核算實務
+              - generic [ref=e1640]:
+                - text: 2026年5月31日·
+                - generic [ref=e1641]: 9 個來源
+            - generic [ref=e1643] [cursor=pointer]:
+              - link "20260602 臺灣國中會考素養導向評量資料庫 🎓" [ref=e1644]:
+                - /url: /notebook/8e3b87e8-1533-45c1-b111-49783cce1c9e
+              - generic [ref=e1645]:
+                - generic [ref=e1646]: 🎓
+                - button "專案動作選單" [ref=e1648]:
+                  - img [ref=e1649]: more_vert
+              - generic [ref=e1653]: 20260602 臺灣國中會考素養導向評量資料庫
+              - generic [ref=e1654]:
+                - text: 2026年6月2日·
+                - generic [ref=e1655]: 5 個來源
+            - generic [ref=e1657] [cursor=pointer]:
+              - link "玉山銀行簽帳金融卡約定條款 💳" [ref=e1658]:
+                - /url: /notebook/266c4839-3616-46b2-9b3a-4bb85f4851ee
+              - generic [ref=e1659]:
+                - generic [ref=e1660]: 💳
+                - button "專案動作選單" [ref=e1662]:
+                  - img [ref=e1663]: more_vert
+              - generic [ref=e1667]: 玉山銀行簽帳金融卡約定條款
+              - generic [ref=e1668]:
+                - text: 2026年6月3日·
+                - generic [ref=e1669]: 4 個來源
+            - generic [ref=e1671] [cursor=pointer]:
+              - link "寰宇永續護地球：小小守護者的家園課 🌍" [ref=e1672]:
+                - /url: /notebook/6ab69875-f7b9-44d8-ad8a-b4c67405c724
+              - generic [ref=e1673]:
+                - generic [ref=e1674]: 🌍
+                - button "專案動作選單" [ref=e1676]:
+                  - img [ref=e1677]: more_vert
+              - generic [ref=e1681]: 寰宇永續護地球：小小守護者的家園課
+              - generic [ref=e1682]:
+                - text: 2026年6月6日·
+                - generic [ref=e1683]: 1 個來源
+            - generic [ref=e1685] [cursor=pointer]:
+              - link "坦尚尼亞牧童逆襲：珍古德啟發的台大博士之路 🎓" [ref=e1686]:
+                - /url: /notebook/1ac86fd0-8a1b-4f5b-be74-6f415cd5e66f
+              - generic [ref=e1687]:
+                - generic [ref=e1688]: 🎓
+                - button "專案動作選單" [ref=e1690]:
+                  - img [ref=e1691]: more_vert
+              - generic [ref=e1695]: 坦尚尼亞牧童逆襲：珍古德啟發的台大博士之路
+              - generic [ref=e1696]:
+                - text: 2026年6月1日·
+                - generic [ref=e1697]: 10 個來源
+            - generic [ref=e1699] [cursor=pointer]:
+              - link "[媒體識讀] 20260404｜AI詐騙防禦｜教育指南 🛡️" [ref=e1700]:
+                - /url: /notebook/3faf6e34-13da-4b4b-806c-9aae6759fb76
+              - generic [ref=e1701]:
+                - generic [ref=e1702]: 🛡️
+                - button "專案動作選單" [ref=e1704]:
+                  - img [ref=e1705]: more_vert
+              - generic [ref=e1709]: "[媒體識讀] 20260404｜AI詐騙防禦｜教育指南"
+              - generic [ref=e1710]:
+                - text: 2026年4月1日·
+                - generic [ref=e1711]: 22 個來源
+            - generic [ref=e1713] [cursor=pointer]:
+              - link "0.公文撰寫給點建議議議議議議🤩 📔" [ref=e1714]:
+                - /url: /notebook/0c0cf289-5cf3-488e-80e0-87912429da17
+              - img [ref=e1716]: public
+              - generic [ref=e1717]:
+                - generic [ref=e1718]: 📔
+                - button "專案動作選單" [ref=e1720]:
+                  - img [ref=e1721]: more_vert
+              - generic [ref=e1725]: 0.公文撰寫給點建議議議議議議🤩
+              - generic [ref=e1726]: 2024年7月17日
+            - generic [ref=e1728] [cursor=pointer]:
+              - link "[Claude] 20260402｜AskUserQuestion防呆指令｜簡報精準度 📔" [ref=e1729]:
+                - /url: /notebook/ce2ba006-7eb1-49c8-b11e-ab4ce87afa5a
+              - generic [ref=e1730]:
+                - generic [ref=e1731]: 📔
+                - button "專案動作選單" [ref=e1733]:
+                  - img [ref=e1734]: more_vert
+              - generic [ref=e1738]: "[Claude] 20260402｜AskUserQuestion防呆指令｜簡報精準度"
+              - generic [ref=e1739]:
+                - text: 2026年4月2日·
+                - generic [ref=e1740]: 2 個來源
+            - generic [ref=e1742] [cursor=pointer]:
+              - link "[Claude] 20260402｜Cowork簡報教學｜6步驟3進階用法 📔" [ref=e1743]:
+                - /url: /notebook/95fc71ee-802c-4b1b-9026-d7ab0b042bbe
+              - generic [ref=e1744]:
+                - generic [ref=e1745]: 📔
+                - button "專案動作選單" [ref=e1747]:
+                  - img [ref=e1748]: more_vert
+              - generic [ref=e1752]: "[Claude] 20260402｜Cowork簡報教學｜6步驟3進階用法"
+              - generic [ref=e1753]:
+                - text: 2026年4月2日·
+                - generic [ref=e1754]: 5 個來源
+            - generic [ref=e1756] [cursor=pointer]:
+              - link "[Claude] 20260402｜Cowork實測｜20分鐘產出100頁PPT 📔" [ref=e1757]:
+                - /url: /notebook/a09698b8-041d-425b-9ec5-b0fb4e54d8df
+              - generic [ref=e1758]:
+                - generic [ref=e1759]: 📔
+                - button "專案動作選單" [ref=e1761]:
+                  - img [ref=e1762]: more_vert
+              - generic [ref=e1766]: "[Claude] 20260402｜Cowork實測｜20分鐘產出100頁PPT"
+              - generic [ref=e1767]:
+                - text: 2026年4月2日·
+                - generic [ref=e1768]: 1 個來源
+            - generic [ref=e1770] [cursor=pointer]:
+              - link "[資安防詐] 20260401｜AI時代防詐騙求生指南 🛡️" [ref=e1771]:
+                - /url: /notebook/24883871-f3b3-4945-b475-b47dcbb8c223
+              - generic [ref=e1772]:
+                - generic [ref=e1773]: 🛡️
+                - button "專案動作選單" [ref=e1775]:
+                  - img [ref=e1776]: more_vert
+              - generic [ref=e1780]: "[資安防詐] 20260401｜AI時代防詐騙求生指南"
+              - generic [ref=e1781]:
+                - text: 2026年4月1日·
+                - generic [ref=e1782]: 1 個來源
+            - generic [ref=e1784] [cursor=pointer]:
+              - link "[閱讀寫作] 20260331｜新北公益閱讀寫作班｜思考力培養 ✍️" [ref=e1785]:
+                - /url: /notebook/0084f641-8dfc-4787-b411-904e89bb3678
+              - generic [ref=e1786]:
+                - generic [ref=e1787]: ✍️
+                - button "專案動作選單" [ref=e1789]:
+                  - img [ref=e1790]: more_vert
+              - generic [ref=e1794]: "[閱讀寫作] 20260331｜新北公益閱讀寫作班｜思考力培養"
+              - generic [ref=e1795]:
+                - text: 2026年3月31日·
+                - generic [ref=e1796]: 1 個來源
+            - generic [ref=e1798] [cursor=pointer]:
+              - link "[生活資訊] 20260331｜4G與5G資費比較｜完整資料版 📔" [ref=e1799]:
+                - /url: /notebook/9f9295af-f4b9-4ac2-ac75-37d5b39b68dd
+              - generic [ref=e1800]:
+                - generic [ref=e1801]: 📔
+                - button "專案動作選單" [ref=e1803]:
+                  - img [ref=e1804]: more_vert
+              - generic [ref=e1808]: "[生活資訊] 20260331｜4G與5G資費比較｜完整資料版"
+              - generic [ref=e1809]:
+                - text: 2026年3月31日·
+                - generic [ref=e1810]: 13 個來源
+            - generic [ref=e1812] [cursor=pointer]:
+              - link "[待清理] 20260331｜空白筆記本A｜0來源 📔" [ref=e1813]:
+                - /url: /notebook/118dbc82-a387-41ea-9c31-b8bfc642fe13
+              - generic [ref=e1814]:
+                - generic [ref=e1815]: 📔
+                - button "專案動作選單" [ref=e1817]:
+                  - img [ref=e1818]: more_vert
+              - generic [ref=e1822]: "[待清理] 20260331｜空白筆記本A｜0來源"
+              - generic [ref=e1823]:
+                - text: 2026年3月31日·
+                - generic [ref=e1824]: 0 個來源
+            - generic [ref=e1826] [cursor=pointer]:
+              - link "[待清理] 20260331｜空白筆記本B｜0來源 📔" [ref=e1827]:
+                - /url: /notebook/9a44de23-56fc-492c-9ffc-2a2b456db10e
+              - generic [ref=e1828]:
+                - generic [ref=e1829]: 📔
+                - button "專案動作選單" [ref=e1831]:
+                  - img [ref=e1832]: more_vert
+              - generic [ref=e1836]: "[待清理] 20260331｜空白筆記本B｜0來源"
+              - generic [ref=e1837]:
+                - text: 2026年3月31日·
+                - generic [ref=e1838]: 0 個來源
+            - generic [ref=e1840] [cursor=pointer]:
+              - link "[生活資訊] 20260331｜4G與5G資費比較｜重複暫存版 📔" [ref=e1841]:
+                - /url: /notebook/8e36f956-a5fc-42a8-9db6-c4658caba341
+              - generic [ref=e1842]:
+                - generic [ref=e1843]: 📔
+                - button "專案動作選單" [ref=e1845]:
+                  - img [ref=e1846]: more_vert
+              - generic [ref=e1850]: "[生活資訊] 20260331｜4G與5G資費比較｜重複暫存版"
+              - generic [ref=e1851]:
+                - text: 2026年3月31日·
+                - generic [ref=e1852]: 1 個來源
+            - generic [ref=e1854] [cursor=pointer]:
+              - link "[AI工具] 20260330｜API CLI MCP與瀏覽器控制｜入門說明 📔" [ref=e1855]:
+                - /url: /notebook/f703fddb-6e5d-48e9-b308-fef2c4691f4e
+              - generic [ref=e1856]:
+                - generic [ref=e1857]: 📔
+                - button "專案動作選單" [ref=e1859]:
+                  - img [ref=e1860]: more_vert
+              - generic [ref=e1864]: "[AI工具] 20260330｜API CLI MCP與瀏覽器控制｜入門說明"
+              - generic [ref=e1865]:
+                - text: 2026年3月30日·
+                - generic [ref=e1866]: 1 個來源
+            - generic [ref=e1868] [cursor=pointer]:
+              - link "[AI研究] 20260330｜PRISM專家角色引導｜LLM對齊 🎭" [ref=e1869]:
+                - /url: /notebook/29fe07bc-813b-4853-8093-b1cd4a7fe59e
+              - generic [ref=e1870]:
+                - generic [ref=e1871]: 🎭
+                - button "專案動作選單" [ref=e1873]:
+                  - img [ref=e1874]: more_vert
+              - generic [ref=e1878]: "[AI研究] 20260330｜PRISM專家角色引導｜LLM對齊"
+              - generic [ref=e1879]:
+                - text: 2026年3月30日·
+                - generic [ref=e1880]: 1 個來源
+            - generic [ref=e1882] [cursor=pointer]:
+              - link "2026 台中手搖飲指南：必喝店家與優惠全攻略 🧋" [ref=e1883]:
+                - /url: /notebook/a1f3d2c8-84c4-4bb1-a972-f7219dd8685f
+              - img [ref=e1885]: public
+              - generic [ref=e1886]:
+                - generic [ref=e1887]: 🧋
+                - button "專案動作選單" [ref=e1889]:
+                  - img [ref=e1890]: more_vert
+              - generic [ref=e1894]: 2026 台中手搖飲指南：必喝店家與優惠全攻略
+              - generic [ref=e1895]:
+                - text: 2026年3月26日·
+                - generic [ref=e1896]: 28 個來源
+            - generic [ref=e1898] [cursor=pointer]:
+              - link "[待清理] 20260330｜空白筆記本｜0來源 📔" [ref=e1899]:
+                - /url: /notebook/6046fc34-4e8f-4b41-acb6-e10950115568
+              - generic [ref=e1900]:
+                - generic [ref=e1901]: 📔
+                - button "專案動作選單" [ref=e1903]:
+                  - img [ref=e1904]: more_vert
+              - generic [ref=e1908]: "[待清理] 20260330｜空白筆記本｜0來源"
+              - generic [ref=e1909]:
+                - text: 2026年3月30日·
+                - generic [ref=e1910]: 0 個來源
+            - generic [ref=e1912] [cursor=pointer]:
+              - link "[健康衛教] 20260330｜口腔保健迷思｜衛教整理 🦷" [ref=e1913]:
+                - /url: /notebook/ab73b5fb-e1bf-4acd-89ff-0184da16c46b
+              - generic [ref=e1914]:
+                - generic [ref=e1915]: 🦷
+                - button "專案動作選單" [ref=e1917]:
+                  - img [ref=e1918]: more_vert
+              - generic [ref=e1922]: "[健康衛教] 20260330｜口腔保健迷思｜衛教整理"
+              - generic [ref=e1923]:
+                - text: 2026年3月30日·
+                - generic [ref=e1924]: 15 個來源
+            - generic [ref=e1926] [cursor=pointer]:
+              - link "[AI論文] 20260329｜Expert Personas與PRISM｜對齊研究 📔" [ref=e1927]:
+                - /url: /notebook/c09603b0-cc94-4601-95cc-f95d9231bf12
+              - generic [ref=e1928]:
+                - generic [ref=e1929]: 📔
+                - button "專案動作選單" [ref=e1931]:
+                  - img [ref=e1932]: more_vert
+              - generic [ref=e1936]: "[AI論文] 20260329｜Expert Personas與PRISM｜對齊研究"
+              - generic [ref=e1937]:
+                - text: 2026年3月29日·
+                - generic [ref=e1938]: 1 個來源
+            - generic [ref=e1940] [cursor=pointer]:
+              - link "[旅遊行程] 20260329｜東京五天四夜｜自由行攻略 🗼" [ref=e1941]:
+                - /url: /notebook/ebec9902-8858-47c3-bbf1-817bbb8a0af9
+              - generic [ref=e1942]:
+                - generic [ref=e1943]: 🗼
+                - button "專案動作選單" [ref=e1945]:
+                  - img [ref=e1946]: more_vert
+              - generic [ref=e1950]: "[旅遊行程] 20260329｜東京五天四夜｜自由行攻略"
+              - generic [ref=e1951]:
+                - text: 2025年12月21日·
+                - generic [ref=e1952]: 1 個來源
+            - generic [ref=e1954] [cursor=pointer]:
+              - link "[AI教育] 20260329｜AI教學迷思｜教育本質反思 🎭" [ref=e1955]:
+                - /url: /notebook/303e59f3-8adc-44f4-b60e-8cc508582125
+              - generic [ref=e1956]:
+                - generic [ref=e1957]: 🎭
+                - button "專案動作選單" [ref=e1959]:
+                  - img [ref=e1960]: more_vert
+              - generic [ref=e1964]: "[AI教育] 20260329｜AI教學迷思｜教育本質反思"
+              - generic [ref=e1965]:
+                - text: 2026年3月29日·
+                - generic [ref=e1966]: 1 個來源
+            - generic [ref=e1968] [cursor=pointer]:
+              - link "[NotebookLM] 20260327｜語音摘要提示詞｜生成器指南 🎙️" [ref=e1969]:
+                - /url: /notebook/1f24554d-2c0b-4c43-a154-9c5c518baaa9
+              - generic [ref=e1970]:
+                - generic [ref=e1971]: 🎙️
+                - button "專案動作選單" [ref=e1973]:
+                  - img [ref=e1974]: more_vert
+              - generic [ref=e1978]: "[NotebookLM] 20260327｜語音摘要提示詞｜生成器指南"
+              - generic [ref=e1979]:
+                - text: 2026年3月28日·
+                - generic [ref=e1980]: 1 個來源
+            - generic [ref=e1982] [cursor=pointer]:
+              - link "[待清理] 20260326｜空白筆記本｜0來源 📔" [ref=e1983]:
+                - /url: /notebook/859715e8-6b87-4097-9b39-080f425d8e98
+              - generic [ref=e1984]:
+                - generic [ref=e1985]: 📔
+                - button "專案動作選單" [ref=e1987]:
+                  - img [ref=e1988]: more_vert
+              - generic [ref=e1992]: "[待清理] 20260326｜空白筆記本｜0來源"
+              - generic [ref=e1993]:
+                - text: 2026年3月27日·
+                - generic [ref=e1994]: 0 個來源
+            - generic [ref=e1996] [cursor=pointer]:
+              - link "[校務簡報] 20260326｜114學年度第二學期｜成果簡報綱要 📊" [ref=e1997]:
+                - /url: /notebook/aaae4707-4fa5-4b5d-ab3e-176faaf0454a
+              - generic [ref=e1998]:
+                - generic [ref=e1999]: 📊
+                - button "專案動作選單" [ref=e2001]:
+                  - img [ref=e2002]: more_vert
+              - generic [ref=e2006]: "[校務簡報] 20260326｜114學年度第二學期｜成果簡報綱要"
+              - generic [ref=e2007]:
+                - text: 2026年3月26日·
+                - generic [ref=e2008]: 3 個來源
+            - generic [ref=e2010] [cursor=pointer]:
+              - link "[AI工具] 20260326｜API CLI MCP與瀏覽器控制｜完整資料版 📔" [ref=e2011]:
+                - /url: /notebook/9e9c663e-be74-4f2b-ba9d-018fdff01d17
+              - generic [ref=e2012]:
+                - generic [ref=e2013]: 📔
+                - button "專案動作選單" [ref=e2015]:
+                  - img [ref=e2016]: more_vert
+              - generic [ref=e2020]: "[AI工具] 20260326｜API CLI MCP與瀏覽器控制｜完整資料版"
+              - generic [ref=e2021]:
+                - text: 2026年3月26日·
+                - generic [ref=e2022]: 28 個來源
+            - generic [ref=e2024] [cursor=pointer]:
+              - link "[AI工具] 20260326｜API CLI MCP與瀏覽器控制｜重複暫存版 📔" [ref=e2025]:
+                - /url: /notebook/bef7b3b8-9e51-4722-be52-f8e66ac5eef8
+              - generic [ref=e2026]:
+                - generic [ref=e2027]: 📔
+                - button "專案動作選單" [ref=e2029]:
+                  - img [ref=e2030]: more_vert
+              - generic [ref=e2034]: "[AI工具] 20260326｜API CLI MCP與瀏覽器控制｜重複暫存版"
+              - generic [ref=e2035]:
+                - text: 2026年3月26日·
+                - generic [ref=e2036]: 1 個來源
+            - generic [ref=e2038] [cursor=pointer]:
+              - link "[人文修行] 20260326｜圓桌修行｜歡喜做甘願受 ♻️" [ref=e2039]:
+                - /url: /notebook/b4386df5-207e-45a5-9645-5944fb2aa776
+              - generic [ref=e2040]:
+                - generic [ref=e2041]: ♻️
+                - button "專案動作選單" [ref=e2043]:
+                  - img [ref=e2044]: more_vert
+              - generic [ref=e2048]: "[人文修行] 20260326｜圓桌修行｜歡喜做甘願受"
+              - generic [ref=e2049]:
+                - text: 2026年3月26日·
+                - generic [ref=e2050]: 1 個來源
+            - generic [ref=e2052] [cursor=pointer]:
+              - link "[旅遊行程] 20260323｜福岡地鐵景點地圖｜自由行攻略 📔" [ref=e2053]:
+                - /url: /notebook/d55641a3-5d52-408d-9a21-b02a2ebddc5c
+              - generic [ref=e2054]:
+                - generic [ref=e2055]: 📔
+                - button "專案動作選單" [ref=e2057]:
+                  - img [ref=e2058]: more_vert
+              - generic [ref=e2062]: "[旅遊行程] 20260323｜福岡地鐵景點地圖｜自由行攻略"
+              - generic [ref=e2063]:
+                - text: 2026年3月23日·
+                - generic [ref=e2064]: 47 個來源
+            - generic [ref=e2066] [cursor=pointer]:
+              - link "[視覺指令] 20260323｜一頁式漫畫｜對話與影像規範 🤖" [ref=e2067]:
+                - /url: /notebook/8e2959b4-5e3f-4105-af1c-a6dfab6aff28
+              - generic [ref=e2068]:
+                - generic [ref=e2069]: 🤖
+                - button "專案動作選單" [ref=e2071]:
+                  - img [ref=e2072]: more_vert
+              - generic [ref=e2076]: "[視覺指令] 20260323｜一頁式漫畫｜對話與影像規範"
+              - generic [ref=e2077]:
+                - text: 2026年3月23日·
+                - generic [ref=e2078]: 50 個來源
+            - generic [ref=e2080] [cursor=pointer]:
+              - link "[指令架構] 20260323｜YAML行為準則｜v1.1 🏗️" [ref=e2081]:
+                - /url: /notebook/96fd7736-09ca-4180-9504-402b773110d1
+              - generic [ref=e2082]:
+                - generic [ref=e2083]: 🏗️
+                - button "專案動作選單" [ref=e2085]:
+                  - img [ref=e2086]: more_vert
+              - generic [ref=e2090]: "[指令架構] 20260323｜YAML行為準則｜v1.1"
+              - generic [ref=e2091]:
+                - text: 2026年3月19日·
+                - generic [ref=e2092]: 8 個來源
+            - generic [ref=e2094] [cursor=pointer]:
+              - link "國小學力檢測【英語】題庫(111-114) 👂" [ref=e2095]:
+                - /url: /notebook/304ac30f-6c9b-41d8-9deb-2c42569678f5
+              - img [ref=e2097]: public
+              - generic [ref=e2098]:
+                - generic [ref=e2099]: 👂
+                - button "專案動作選單" [ref=e2101]:
+                  - img [ref=e2102]: more_vert
+              - generic [ref=e2106]: 國小學力檢測【英語】題庫(111-114)
+              - generic [ref=e2107]: 2026年3月21日
+            - generic [ref=e2109] [cursor=pointer]:
+              - link "[AI教育] 20260322｜臺北市資科與AI教學｜綱要 🤖" [ref=e2110]:
+                - /url: /notebook/cf030719-bcbb-4288-a97b-c0784a7a02cb
+              - generic [ref=e2111]:
+                - generic [ref=e2112]: 🤖
+                - button "專案動作選單" [ref=e2114]:
+                  - img [ref=e2115]: more_vert
+              - generic [ref=e2119]: "[AI教育] 20260322｜臺北市資科與AI教學｜綱要"
+              - generic [ref=e2120]:
+                - text: 2026年3月22日·
+                - generic [ref=e2121]: 1 個來源
+            - generic [ref=e2123] [cursor=pointer]:
+              - link "[AI工具] 20260322｜12款生產力工具｜懶人包 📔" [ref=e2124]:
+                - /url: /notebook/c73872a2-3d86-40de-9d4b-f8927699bdcf
+              - generic [ref=e2125]:
+                - generic [ref=e2126]: 📔
+                - button "專案動作選單" [ref=e2128]:
+                  - img [ref=e2129]: more_vert
+              - generic [ref=e2133]: "[AI工具] 20260322｜12款生產力工具｜懶人包"
+              - generic [ref=e2134]:
+                - text: 2026年3月22日·
+                - generic [ref=e2135]: 42 個來源
+            - generic [ref=e2137] [cursor=pointer]:
+              - link "[NotebookLM] 20260322｜AI自動生成動畫影片｜功能介紹 📔" [ref=e2138]:
+                - /url: /notebook/85011153-81bb-4659-858a-8e3ee2292d99
+              - generic [ref=e2139]:
+                - generic [ref=e2140]: 📔
+                - button "專案動作選單" [ref=e2142]:
+                  - img [ref=e2143]: more_vert
+              - generic [ref=e2147]: "[NotebookLM] 20260322｜AI自動生成動畫影片｜功能介紹"
+              - generic [ref=e2148]:
+                - text: 2026年3月22日·
+                - generic [ref=e2149]: 1 個來源
+            - generic [ref=e2151] [cursor=pointer]:
+              - link "[NotebookLM] 20260322｜圖表自訂風格｜模板教學 📔" [ref=e2152]:
+                - /url: /notebook/c7c8203c-5fd0-4d22-955b-4b717c9de72d
+              - generic [ref=e2153]:
+                - generic [ref=e2154]: 📔
+                - button "專案動作選單" [ref=e2156]:
+                  - img [ref=e2157]: more_vert
+              - generic [ref=e2161]: "[NotebookLM] 20260322｜圖表自訂風格｜模板教學"
+              - generic [ref=e2162]:
+                - text: 2026年3月22日·
+                - generic [ref=e2163]: 1 個來源
+            - generic [ref=e2165] [cursor=pointer]:
+              - link "[NotebookLM] 20260322｜ePub電子書匯入｜新功能 📔" [ref=e2166]:
+                - /url: /notebook/834286ca-a3c0-4ac6-b7d9-bed09965dad6
+              - generic [ref=e2167]:
+                - generic [ref=e2168]: 📔
+                - button "專案動作選單" [ref=e2170]:
+                  - img [ref=e2171]: more_vert
+              - generic [ref=e2175]: "[NotebookLM] 20260322｜ePub電子書匯入｜新功能"
+              - generic [ref=e2176]:
+                - text: 2026年3月22日·
+                - generic [ref=e2177]: 59 個來源
+            - generic [ref=e2179] [cursor=pointer]:
+              - link "[AI教學] 20260322｜介壽國小Gemini與NotebookLM｜教學應用 🎓" [ref=e2180]:
+                - /url: /notebook/fd85ed8d-224a-4f42-8f75-96e83b100d71
+              - generic [ref=e2181]:
+                - generic [ref=e2182]: 🎓
+                - button "專案動作選單" [ref=e2184]:
+                  - img [ref=e2185]: more_vert
+              - generic [ref=e2189]: "[AI教學] 20260322｜介壽國小Gemini與NotebookLM｜教學應用"
+              - generic [ref=e2190]:
+                - text: 2026年3月22日·
+                - generic [ref=e2191]: 1 個來源
+            - generic [ref=e2193] [cursor=pointer]:
+              - link "[NotebookLM] 20260322｜學習歷程與小論文應用｜資料A 🎓" [ref=e2194]:
+                - /url: /notebook/6ac042d5-d301-47ce-8cb2-2cb50b3283a5
+              - generic [ref=e2195]:
+                - generic [ref=e2196]: 🎓
+                - button "專案動作選單" [ref=e2198]:
+                  - img [ref=e2199]: more_vert
+              - generic [ref=e2203]: "[NotebookLM] 20260322｜學習歷程與小論文應用｜資料A"
+              - generic [ref=e2204]:
+                - text: 2026年3月22日·
+                - generic [ref=e2205]: 1 個來源
+            - generic [ref=e2207] [cursor=pointer]:
+              - link "[NotebookLM] 20260322｜外掛神器｜茶米教學 🔌" [ref=e2208]:
+                - /url: /notebook/e6a6de80-9ed4-4003-89d9-d970a0934a2a
+              - generic [ref=e2209]:
+                - generic [ref=e2210]: 🔌
+                - button "專案動作選單" [ref=e2212]:
+                  - img [ref=e2213]: more_vert
+              - generic [ref=e2217]: "[NotebookLM] 20260322｜外掛神器｜茶米教學"
+              - generic [ref=e2218]:
+                - text: 2026年3月22日·
+                - generic [ref=e2219]: 1 個來源
+            - generic [ref=e2221] [cursor=pointer]:
+              - link "[NotebookLM] 20260322｜學習歷程與小論文應用｜資料B 🔌" [ref=e2222]:
+                - /url: /notebook/218bc3ad-41a7-4583-b0d5-719128d85415
+              - generic [ref=e2223]:
+                - generic [ref=e2224]: 🔌
+                - button "專案動作選單" [ref=e2226]:
+                  - img [ref=e2227]: more_vert
+              - generic [ref=e2231]: "[NotebookLM] 20260322｜學習歷程與小論文應用｜資料B"
+              - generic [ref=e2232]:
+                - text: 2026年3月22日·
+                - generic [ref=e2233]: 1 個來源
+            - generic [ref=e2235] [cursor=pointer]:
+              - link "[科技產品] 20260322｜Apple春季新品｜五大產品升級 🍎" [ref=e2236]:
+                - /url: /notebook/c0e929b0-65f1-4443-aba3-de70ea43e0c8
+              - generic [ref=e2237]:
+                - generic [ref=e2238]: 🍎
+                - button "專案動作選單" [ref=e2240]:
+                  - img [ref=e2241]: more_vert
+              - generic [ref=e2245]: "[科技產品] 20260322｜Apple春季新品｜五大產品升級"
+              - generic [ref=e2246]:
+                - text: 2026年3月22日·
+                - generic [ref=e2247]: 26 個來源
+            - generic [ref=e2249] [cursor=pointer]:
+              - link "[科技產品] 20260322｜iPhone 17e｜產品資料 🎥" [ref=e2250]:
+                - /url: /notebook/b35c0483-5486-4f62-aa95-65d62ec2aa64
+              - generic [ref=e2251]:
+                - generic [ref=e2252]: 🎥
+                - button "專案動作選單" [ref=e2254]:
+                  - img [ref=e2255]: more_vert
+              - generic [ref=e2259]: "[科技產品] 20260322｜iPhone 17e｜產品資料"
+              - generic [ref=e2260]:
+                - text: 2026年3月22日·
+                - generic [ref=e2261]: 19 個來源
+            - generic [ref=e2263] [cursor=pointer]:
+              - link "[AI工具] 20260321｜Google AI Studio｜實務應用指南 🤖" [ref=e2264]:
+                - /url: /notebook/4dbd222b-acfa-414c-950c-266ce0be1ac6
+              - generic [ref=e2265]:
+                - generic [ref=e2266]: 🤖
+                - button "專案動作選單" [ref=e2268]:
+                  - img [ref=e2269]: more_vert
+              - generic [ref=e2273]: "[AI工具] 20260321｜Google AI Studio｜實務應用指南"
+              - generic [ref=e2274]:
+                - text: 2026年3月21日·
+                - generic [ref=e2275]: 43 個來源
+            - generic [ref=e2277] [cursor=pointer]:
+              - link "[教案設計] 20260321｜108課綱｜教案技能腳本 🍎" [ref=e2278]:
+                - /url: /notebook/f02ad229-e9bd-452e-8823-e7d8dd3ce403
+              - generic [ref=e2279]:
+                - generic [ref=e2280]: 🍎
+                - button "專案動作選單" [ref=e2282]:
+                  - img [ref=e2283]: more_vert
+              - generic [ref=e2287]: "[教案設計] 20260321｜108課綱｜教案技能腳本"
+              - generic [ref=e2288]:
+                - text: 2026年3月20日·
+                - generic [ref=e2289]: 12 個來源
+            - generic [ref=e2291] [cursor=pointer]:
+              - link "[AI工作流] 20260321｜Gemini職場提示詞｜企業實戰 🤖" [ref=e2292]:
+                - /url: /notebook/10e5d522-0e7a-42f2-b198-199a04347211
+              - generic [ref=e2293]:
+                - generic [ref=e2294]: 🤖
+                - button "專案動作選單" [ref=e2296]:
+                  - img [ref=e2297]: more_vert
+              - generic [ref=e2301]: "[AI工作流] 20260321｜Gemini職場提示詞｜企業實戰"
+              - generic [ref=e2302]:
+                - text: 2026年3月19日·
+                - generic [ref=e2303]: 1 個來源
+            - generic [ref=e2305] [cursor=pointer]:
+              - link "[資安防詐] 20260321｜深偽技術與AI詐騙｜防禦解析 🎭" [ref=e2306]:
+                - /url: /notebook/6ba57908-40bc-4f99-8c54-d4181922ddb3
+              - generic [ref=e2307]:
+                - generic [ref=e2308]: 🎭
+                - button "專案動作選單" [ref=e2310]:
+                  - img [ref=e2311]: more_vert
+              - generic [ref=e2315]: "[資安防詐] 20260321｜深偽技術與AI詐騙｜防禦解析"
+              - generic [ref=e2316]:
+                - text: 2026年3月21日·
+                - generic [ref=e2317]: 82 個來源
+            - generic [ref=e2319] [cursor=pointer]:
+              - link "[NotebookLM] 20260319｜Gemini修復簡報文字｜教學 🪄" [ref=e2320]:
+                - /url: /notebook/f4e6513f-6eba-4808-96c0-a2200ccfddd3
+              - generic [ref=e2321]:
+                - generic [ref=e2322]: 🪄
+                - button "專案動作選單" [ref=e2324]:
+                  - img [ref=e2325]: more_vert
+              - generic [ref=e2329]: "[NotebookLM] 20260319｜Gemini修復簡報文字｜教學"
+              - generic [ref=e2330]:
+                - text: 2026年3月19日·
+                - generic [ref=e2331]: 1 個來源
+            - generic [ref=e2333] [cursor=pointer]:
+              - link "[AI工作流] 20260319｜Google提示詞指南｜企業實踐 🤖" [ref=e2334]:
+                - /url: /notebook/d2dfca32-a95c-4b2e-a77b-10bd196828a1
+              - generic [ref=e2335]:
+                - generic [ref=e2336]: 🤖
+                - button "專案動作選單" [ref=e2338]:
+                  - img [ref=e2339]: more_vert
+              - generic [ref=e2343]: "[AI工作流] 20260319｜Google提示詞指南｜企業實踐"
+              - generic [ref=e2344]:
+                - text: 2026年3月19日·
+                - generic [ref=e2345]: 5 個來源
+            - generic [ref=e2347] [cursor=pointer]:
+              - link "[AI圖像] 20260318｜Nano Banana 2｜職場繪圖與圖表 🎨" [ref=e2348]:
+                - /url: /notebook/27f809f0-db04-4ab7-98c0-39d78472087e
+              - generic [ref=e2349]:
+                - generic [ref=e2350]: 🎨
+                - button "專案動作選單" [ref=e2352]:
+                  - img [ref=e2353]: more_vert
+              - generic [ref=e2357]: "[AI圖像] 20260318｜Nano Banana 2｜職場繪圖與圖表"
+              - generic [ref=e2358]:
+                - text: 2026年3月18日·
+                - generic [ref=e2359]: 27 個來源
+            - generic [ref=e2361] [cursor=pointer]:
+              - link "[體育賽事] 20260318｜世界棒球經典賽｜冠軍巔峰戰 ⚾️" [ref=e2362]:
+                - /url: /notebook/bede4290-db14-4615-9850-2999c4373bf7
+              - generic [ref=e2363]:
+                - generic [ref=e2364]: ⚾️
+                - button "專案動作選單" [ref=e2366]:
+                  - img [ref=e2367]: more_vert
+              - generic [ref=e2371]: "[體育賽事] 20260318｜世界棒球經典賽｜冠軍巔峰戰"
+              - generic [ref=e2372]:
+                - text: 2026年3月18日·
+                - generic [ref=e2373]: 2 個來源
+            - generic [ref=e2375] [cursor=pointer]:
+              - link "[寫作人文] 20260318｜文字的溫度與力量｜文章筆記 📰" [ref=e2376]:
+                - /url: /notebook/4acb2119-080e-4e26-a3cd-ae5b4709048b
+              - generic [ref=e2377]:
+                - generic [ref=e2378]: 📰
+                - button "專案動作選單" [ref=e2380]:
+                  - img [ref=e2381]: more_vert
+              - generic [ref=e2385]: "[寫作人文] 20260318｜文字的溫度與力量｜文章筆記"
+              - generic [ref=e2386]:
+                - text: 2026年3月18日·
+                - generic [ref=e2387]: 1 個來源
+            - generic [ref=e2389] [cursor=pointer]:
+              - link "[AI圖像] 20260317｜Nano Banana Pro｜繪圖教學應用 🍌" [ref=e2390]:
+                - /url: /notebook/3deab0e8-09df-437f-b0ae-092fafde675d
+              - generic [ref=e2391]:
+                - generic [ref=e2392]: 🍌
+                - button "專案動作選單" [ref=e2394]:
+                  - img [ref=e2395]: more_vert
+              - generic [ref=e2399]: "[AI圖像] 20260317｜Nano Banana Pro｜繪圖教學應用"
+              - generic [ref=e2400]:
+                - text: 2026年3月14日·
+                - generic [ref=e2401]: 51 個來源
+            - generic [ref=e2403] [cursor=pointer]:
+              - link "OpenClaw 了解 🦞" [ref=e2404]:
+                - /url: /notebook/efbda517-8646-469a-8c9a-c150bd81480d
+              - img [ref=e2406]: public
+              - generic [ref=e2407]:
+                - generic [ref=e2408]: 🦞
+                - button "專案動作選單" [ref=e2410]:
+                  - img [ref=e2411]: more_vert
+              - generic [ref=e2415]: OpenClaw 了解
+              - generic [ref=e2416]:
+                - text: 2026年3月13日·
+                - generic [ref=e2417]: 16 個來源
+            - generic [ref=e2419] [cursor=pointer]:
+              - link "[教育專案] 20260317｜雲林新庄國小｜KIST實驗學校轉型 🏫" [ref=e2420]:
+                - /url: /notebook/12ccb078-b163-4ad6-9076-414dc85a524e
+              - generic [ref=e2421]:
+                - generic [ref=e2422]: 🏫
+                - button "專案動作選單" [ref=e2424]:
+                  - img [ref=e2425]: more_vert
+              - generic [ref=e2429]: "[教育專案] 20260317｜雲林新庄國小｜KIST實驗學校轉型"
+              - generic [ref=e2430]:
+                - text: 2026年3月17日·
+                - generic [ref=e2431]: 1 個來源
+            - generic [ref=e2433] [cursor=pointer]:
+              - link "[資安紀錄] 20260317｜Cloudflare網路存取｜阻斷紀錄 🚫" [ref=e2434]:
+                - /url: /notebook/76dfe699-de3a-4ea4-a3df-df46caa277a6
+              - generic [ref=e2435]:
+                - generic [ref=e2436]: 🚫
+                - button "專案動作選單" [ref=e2438]:
+                  - img [ref=e2439]: more_vert
+              - generic [ref=e2443]: "[資安紀錄] 20260317｜Cloudflare網路存取｜阻斷紀錄"
+              - generic [ref=e2444]:
+                - text: 2026年3月17日·
+                - generic [ref=e2445]: 37 個來源
+            - generic [ref=e2447] [cursor=pointer]:
+              - link "[口語教學] 20260316｜暑假生活分享｜說話教案 🎙️" [ref=e2448]:
+                - /url: /notebook/708e1589-3a19-48b5-bc7d-70280a9fa57e
+              - generic [ref=e2449]:
+                - generic [ref=e2450]: 🎙️
+                - button "專案動作選單" [ref=e2452]:
+                  - img [ref=e2453]: more_vert
+              - generic [ref=e2457]: "[口語教學] 20260316｜暑假生活分享｜說話教案"
+              - generic [ref=e2458]:
+                - text: 2026年3月16日·
+                - generic [ref=e2459]: 3 個來源
+            - generic [ref=e2461] [cursor=pointer]:
+              - link "勿刪~簡報風格-Google GEM 🤖" [ref=e2462]:
+                - /url: /notebook/10f58a85-4ec1-4771-8f48-73f2e6f32c47
+              - img [ref=e2464]: public
+              - generic [ref=e2465]:
+                - generic [ref=e2466]: 🤖
+                - button "專案動作選單" [ref=e2468]:
+                  - img [ref=e2469]: more_vert
+              - generic [ref=e2473]: 勿刪~簡報風格-Google GEM
+              - generic [ref=e2474]:
+                - text: 2026年3月8日·
+                - generic [ref=e2475]: 9 個來源
+            - generic [ref=e2477] [cursor=pointer]:
+              - link "[旅遊行程] 20260314｜托斯卡尼白色之路｜旅行筆記 🌻" [ref=e2478]:
+                - /url: /notebook/3838d5fe-3458-431e-8838-e454ed8a627c
+              - generic [ref=e2479]:
+                - generic [ref=e2480]: 🌻
+                - button "專案動作選單" [ref=e2482]:
+                  - img [ref=e2483]: more_vert
+              - generic [ref=e2487]: "[旅遊行程] 20260314｜托斯卡尼白色之路｜旅行筆記"
+              - generic [ref=e2488]:
+                - text: 2026年3月14日·
+                - generic [ref=e2489]: 2 個來源
+            - generic [ref=e2491] [cursor=pointer]:
+              - link "[數位轉型] 20260314｜賦能計畫｜評估與實踐架構 📋" [ref=e2492]:
+                - /url: /notebook/0039c8f1-207d-49f5-b4ee-5005e358b3fa
+              - generic [ref=e2493]:
+                - generic [ref=e2494]: 📋
+                - button "專案動作選單" [ref=e2496]:
+                  - img [ref=e2497]: more_vert
+              - generic [ref=e2501]: "[數位轉型] 20260314｜賦能計畫｜評估與實踐架構"
+              - generic [ref=e2502]:
+                - text: 2026年3月14日·
+                - generic [ref=e2503]: 1 個來源
+            - generic [ref=e2505] [cursor=pointer]:
+              - link "[產業研究] 20260314｜AI與智慧水產｜轉型倫理挑戰 🦞" [ref=e2506]:
+                - /url: /notebook/aa5f26af-988a-4144-9dd8-179a78ba7274
+              - generic [ref=e2507]:
+                - generic [ref=e2508]: 🦞
+                - button "專案動作選單" [ref=e2510]:
+                  - img [ref=e2511]: more_vert
+              - generic [ref=e2515]: "[產業研究] 20260314｜AI與智慧水產｜轉型倫理挑戰"
+              - generic [ref=e2516]:
+                - text: 2026年3月14日·
+                - generic [ref=e2517]: 31 個來源
+            - generic [ref=e2519] [cursor=pointer]:
+              - link "[數學教學] 20260314｜國小數學認知負荷｜教學分析 🧠" [ref=e2520]:
+                - /url: /notebook/2c7242b5-42d6-4784-a5ca-b9cb5d68030f
+              - generic [ref=e2521]:
+                - generic [ref=e2522]: 🧠
+                - button "專案動作選單" [ref=e2524]:
+                  - img [ref=e2525]: more_vert
+              - generic [ref=e2529]: "[數學教學] 20260314｜國小數學認知負荷｜教學分析"
+              - generic [ref=e2530]:
+                - text: 2026年3月14日·
+                - generic [ref=e2531]: 1 個來源
+            - generic [ref=e2533] [cursor=pointer]:
+              - link "[聽力教學] 20260313｜小小判斷家｜聽力課 👂" [ref=e2534]:
+                - /url: /notebook/61617360-ba12-4b8c-b0f3-fed4cff2e88f
+              - generic [ref=e2535]:
+                - generic [ref=e2536]: 👂
+                - button "專案動作選單" [ref=e2538]:
+                  - img [ref=e2539]: more_vert
+              - generic [ref=e2543]: "[聽力教學] 20260313｜小小判斷家｜聽力課"
+              - generic [ref=e2544]:
+                - text: 2026年3月13日·
+                - generic [ref=e2545]: 2 個來源
+            - generic [ref=e2547] [cursor=pointer]:
+              - link "[心理人文] 20260313｜水分子物態轉變｜心理隱喻 👁️" [ref=e2548]:
+                - /url: /notebook/0ef40aaa-33cb-4f58-9d0e-c9474e772d82
+              - generic [ref=e2549]:
+                - generic [ref=e2550]: 👁️
+                - button "專案動作選單" [ref=e2552]:
+                  - img [ref=e2553]: more_vert
+              - generic [ref=e2557]: "[心理人文] 20260313｜水分子物態轉變｜心理隱喻"
+              - generic [ref=e2558]:
+                - text: 2026年3月13日·
+                - generic [ref=e2559]: 2 個來源
+            - generic [ref=e2561] [cursor=pointer]:
+              - link "[指令架構] 20260313｜YAML版本繼承｜規範手冊 🤖" [ref=e2562]:
+                - /url: /notebook/620d6db0-30fa-4b6a-ae50-61424d00d945
+              - generic [ref=e2563]:
+                - generic [ref=e2564]: 🤖
+                - button "專案動作選單" [ref=e2566]:
+                  - img [ref=e2567]: more_vert
+              - generic [ref=e2571]: "[指令架構] 20260313｜YAML版本繼承｜規範手冊"
+              - generic [ref=e2572]:
+                - text: 2026年3月8日·
+                - generic [ref=e2573]: 9 個來源
+            - generic [ref=e2575] [cursor=pointer]:
+              - link "[資安工具] 20260312｜OpenClaw安全指南｜惡意軟體防線 🦞" [ref=e2576]:
+                - /url: /notebook/ed5a4d3b-a320-4df3-8703-188576461a65
+              - generic [ref=e2577]:
+                - generic [ref=e2578]: 🦞
+                - button "專案動作選單" [ref=e2580]:
+                  - img [ref=e2581]: more_vert
+              - generic [ref=e2585]: "[資安工具] 20260312｜OpenClaw安全指南｜惡意軟體防線"
+              - generic [ref=e2586]:
+                - text: 2026年3月11日·
+                - generic [ref=e2587]: 3 個來源
+            - generic [ref=e2589] [cursor=pointer]:
+              - link "[傳統藝術] 20260312｜昇平五洲園｜布袋戲傳承革新 🎭" [ref=e2590]:
+                - /url: /notebook/9eb955e6-6e76-44ec-8467-2faea4595e10
+              - generic [ref=e2591]:
+                - generic [ref=e2592]: 🎭
+                - button "專案動作選單" [ref=e2594]:
+                  - img [ref=e2595]: more_vert
+              - generic [ref=e2599]: "[傳統藝術] 20260312｜昇平五洲園｜布袋戲傳承革新"
+              - generic [ref=e2600]:
+                - text: 2026年3月12日·
+                - generic [ref=e2601]: 9 個來源
+            - generic [ref=e2603] [cursor=pointer]:
+              - link "[文學研究] 20260311｜文學理論與革命趨勢｜文章筆記 📜" [ref=e2604]:
+                - /url: /notebook/d59d498a-62b1-4bea-a949-b229b78d16ef
+              - generic [ref=e2605]:
+                - generic [ref=e2606]: 📜
+                - button "專案動作選單" [ref=e2608]:
+                  - img [ref=e2609]: more_vert
+              - generic [ref=e2613]: "[文學研究] 20260311｜文學理論與革命趨勢｜文章筆記"
+              - generic [ref=e2614]:
+                - text: 2026年3月11日·
+                - generic [ref=e2615]: 1 個來源
+            - generic [ref=e2617] [cursor=pointer]:
+              - link "[健康研究] 20260311｜果糖葡萄糖與肝臟代謝｜胰島素阻抗 🧪" [ref=e2618]:
+                - /url: /notebook/c069dd3d-4ee7-4ca4-8155-88fef85ab6ae
+              - generic [ref=e2619]:
+                - generic [ref=e2620]: 🧪
+                - button "專案動作選單" [ref=e2622]:
+                  - img [ref=e2623]: more_vert
+              - generic [ref=e2627]: "[健康研究] 20260311｜果糖葡萄糖與肝臟代謝｜胰島素阻抗"
+              - generic [ref=e2628]:
+                - text: 2026年3月11日·
+                - generic [ref=e2629]: 35 個來源
+            - generic [ref=e2631] [cursor=pointer]:
+              - link "[待清理] 20260311｜空白筆記本｜0來源 📔" [ref=e2632]:
+                - /url: /notebook/3a67b6da-78c5-442e-87a7-044455ad09b6
+              - generic [ref=e2633]:
+                - generic [ref=e2634]: 📔
+                - button "專案動作選單" [ref=e2636]:
+                  - img [ref=e2637]: more_vert
+              - generic [ref=e2641]: "[待清理] 20260311｜空白筆記本｜0來源"
+              - generic [ref=e2642]:
+                - text: 2026年3月11日·
+                - generic [ref=e2643]: 0 個來源
+            - generic [ref=e2645] [cursor=pointer]:
+              - link "[法律金融] 20260311｜MEGA雲端與兆豐金融｜服務規約 ☁️" [ref=e2646]:
+                - /url: /notebook/a9f9f323-f251-4d48-b6d5-164dca476a33
+              - generic [ref=e2647]:
+                - generic [ref=e2648]: ☁️
+                - button "專案動作選單" [ref=e2650]:
+                  - img [ref=e2651]: more_vert
+              - generic [ref=e2655]: "[法律金融] 20260311｜MEGA雲端與兆豐金融｜服務規約"
+              - generic [ref=e2656]:
+                - text: 2026年3月11日·
+                - generic [ref=e2657]: 49 個來源
+            - generic [ref=e2659] [cursor=pointer]:
+              - link "[NotebookLM] 20260310｜YAML框架與視覺風格｜完整教學 🪄" [ref=e2660]:
+                - /url: /notebook/46ba1f9e-d9f0-451d-9412-dc3d517ab902
+              - generic [ref=e2661]:
+                - generic [ref=e2662]: 🪄
+                - button "專案動作選單" [ref=e2664]:
+                  - img [ref=e2665]: more_vert
+              - generic [ref=e2669]: "[NotebookLM] 20260310｜YAML框架與視覺風格｜完整教學"
+              - generic [ref=e2670]:
+                - text: 2026年3月11日·
+                - generic [ref=e2671]: 6 個來源
+            - generic [ref=e2673] [cursor=pointer]:
+              - link "[NotebookLM] 20260310｜YAML精準控制｜簡報圖片風格 📋" [ref=e2674]:
+                - /url: /notebook/fe4c4553-334b-4c65-9475-7957a2246f72
+              - generic [ref=e2675]:
+                - generic [ref=e2676]: 📋
+                - button "專案動作選單" [ref=e2678]:
+                  - img [ref=e2679]: more_vert
+              - generic [ref=e2683]: "[NotebookLM] 20260310｜YAML精準控制｜簡報圖片風格"
+              - generic [ref=e2684]:
+                - text: 2026年3月10日·
+                - generic [ref=e2685]: 1 個來源
+            - generic [ref=e2687] [cursor=pointer]:
+              - link "[AI簡報] 20260310｜班親會簡報｜指令架構教學 📺" [ref=e2688]:
+                - /url: /notebook/00accb7a-2b92-4d5a-b85c-f13238542404
+              - generic [ref=e2689]:
+                - generic [ref=e2690]: 📺
+                - button "專案動作選單" [ref=e2692]:
+                  - img [ref=e2693]: more_vert
+              - generic [ref=e2697]: "[AI簡報] 20260310｜班親會簡報｜指令架構教學"
+              - generic [ref=e2698]:
+                - text: 2026年3月10日·
+                - generic [ref=e2699]: 9 個來源
+            - generic [ref=e2701] [cursor=pointer]:
+              - link "[AI教學] 20260310｜Gemini新手村｜教學應用實戰3 📺" [ref=e2702]:
+                - /url: /notebook/00677e22-3a98-4e3e-b0b4-d5178ea5f429
+              - generic [ref=e2703]:
+                - generic [ref=e2704]: 📺
+                - button "專案動作選單" [ref=e2706]:
+                  - img [ref=e2707]: more_vert
+              - generic [ref=e2711]: "[AI教學] 20260310｜Gemini新手村｜教學應用實戰3"
+              - generic [ref=e2712]:
+                - text: 2026年3月10日·
+                - generic [ref=e2713]: 1 個來源
+            - generic [ref=e2715] [cursor=pointer]:
+              - link "[AI教學] 20260310｜CEv2課室整合｜實戰教學 📺" [ref=e2716]:
+                - /url: /notebook/6623e1c4-8305-4c10-8af7-dae8d34c4cd2
+              - generic [ref=e2717]:
+                - generic [ref=e2718]: 📺
+                - button "專案動作選單" [ref=e2720]:
+                  - img [ref=e2721]: more_vert
+              - generic [ref=e2725]: "[AI教學] 20260310｜CEv2課室整合｜實戰教學"
+              - generic [ref=e2726]:
+                - text: 2026年3月10日·
+                - generic [ref=e2727]: 1 個來源
+            - generic [ref=e2729] [cursor=pointer]:
+              - link "[瀏覽器工具] 20260310｜Chrome隱藏密技｜茶米教學 📺" [ref=e2730]:
+                - /url: /notebook/86a4f49e-1c27-4d48-aa4f-cef81fe3680e
+              - generic [ref=e2731]:
+                - generic [ref=e2732]: 📺
+                - button "專案動作選單" [ref=e2734]:
+                  - img [ref=e2735]: more_vert
+              - generic [ref=e2739]: "[瀏覽器工具] 20260310｜Chrome隱藏密技｜茶米教學"
+              - generic [ref=e2740]:
+                - text: 2026年3月10日·
+                - generic [ref=e2741]: 1 個來源
+            - generic [ref=e2743] [cursor=pointer]:
+              - link "[NotebookLM] 20260310｜外掛神器｜茶米教學影片 📺" [ref=e2744]:
+                - /url: /notebook/283a184a-d3b1-40c2-beb1-24eeabac756f
+              - generic [ref=e2745]:
+                - generic [ref=e2746]: 📺
+                - button "專案動作選單" [ref=e2748]:
+                  - img [ref=e2749]: more_vert
+              - generic [ref=e2753]: "[NotebookLM] 20260310｜外掛神器｜茶米教學影片"
+              - generic [ref=e2754]:
+                - text: 2026年3月10日·
+                - generic [ref=e2755]: 1 個來源
+            - generic [ref=e2757] [cursor=pointer]:
+              - link "[NotebookLM] 20260310｜智慧AI雲學園｜Google應用 📺" [ref=e2758]:
+                - /url: /notebook/92a51267-d2ef-456f-9b5f-dac5a626779d
+              - generic [ref=e2759]:
+                - generic [ref=e2760]: 📺
+                - button "專案動作選單" [ref=e2762]:
+                  - img [ref=e2763]: more_vert
+              - generic [ref=e2767]: "[NotebookLM] 20260310｜智慧AI雲學園｜Google應用"
+              - generic [ref=e2768]:
+                - text: 2026年3月10日·
+                - generic [ref=e2769]: 1 個來源
+            - generic [ref=e2771] [cursor=pointer]:
+              - link "[教學精進] 20260310｜文賢國小｜學力檢測分析 📝" [ref=e2772]:
+                - /url: /notebook/0aca2398-b1f4-4552-8938-6faa42c40039
+              - generic [ref=e2773]:
+                - generic [ref=e2774]: 📝
+                - button "專案動作選單" [ref=e2776]:
+                  - img [ref=e2777]: more_vert
+              - generic [ref=e2781]: "[教學精進] 20260310｜文賢國小｜學力檢測分析"
+              - generic [ref=e2782]:
+                - text: 2025年11月30日·
+                - generic [ref=e2783]: 1 個來源
+            - generic [ref=e2785] [cursor=pointer]:
+              - link "[視覺設計] 20260310｜科學風格線性流程圖｜設計規範 🧪" [ref=e2786]:
+                - /url: /notebook/8237c87d-28f1-4a45-83e2-1ae54fbddc19
+              - generic [ref=e2787]:
+                - generic [ref=e2788]: 🧪
+                - button "專案動作選單" [ref=e2790]:
+                  - img [ref=e2791]: more_vert
+              - generic [ref=e2795]: "[視覺設計] 20260310｜科學風格線性流程圖｜設計規範"
+              - generic [ref=e2796]:
+                - text: 2026年3月10日·
+                - generic [ref=e2797]: 2 個來源
+            - generic [ref=e2799] [cursor=pointer]:
+              - link "[友善校園] 20260310｜校園友善超能力｜守護指南 🤝" [ref=e2800]:
+                - /url: /notebook/0b75ddcd-a7ae-49cf-8291-82accf36f00a
+              - generic [ref=e2801]:
+                - generic [ref=e2802]: 🤝
+                - button "專案動作選單" [ref=e2804]:
+                  - img [ref=e2805]: more_vert
+              - generic [ref=e2809]: "[友善校園] 20260310｜校園友善超能力｜守護指南"
+              - generic [ref=e2810]:
+                - text: 2026年3月10日·
+                - generic [ref=e2811]: 1 個來源
+            - generic [ref=e2813] [cursor=pointer]:
+              - link "[NotebookLM] 20260310｜資訊圖表Prompt生成器｜2.0 📔" [ref=e2814]:
+                - /url: /notebook/25f28509-9a05-4d3c-899e-69e079313429
+              - generic [ref=e2815]:
+                - generic [ref=e2816]: 📔
+                - button "專案動作選單" [ref=e2818]:
+                  - img [ref=e2819]: more_vert
+              - generic [ref=e2823]: "[NotebookLM] 20260310｜資訊圖表Prompt生成器｜2.0"
+              - generic [ref=e2824]:
+                - text: 2026年3月10日·
+                - generic [ref=e2825]: 1 個來源
+            - generic [ref=e2827] [cursor=pointer]:
+              - link "[AI提示詞] 20260310｜Prompt Library系統化｜教學 📺" [ref=e2828]:
+                - /url: /notebook/cd38fc42-e042-4c01-b175-b41a3aceb902
+              - generic [ref=e2829]:
+                - generic [ref=e2830]: 📺
+                - button "專案動作選單" [ref=e2832]:
+                  - img [ref=e2833]: more_vert
+              - generic [ref=e2837]: "[AI提示詞] 20260310｜Prompt Library系統化｜教學"
+              - generic [ref=e2838]:
+                - text: 2026年3月10日·
+                - generic [ref=e2839]: 1 個來源
+            - generic [ref=e2841] [cursor=pointer]:
+              - link "[NotebookLM] 20260310｜新手村下集｜育達長鴻 📺" [ref=e2842]:
+                - /url: /notebook/f855906f-b4d9-41b2-a6f7-c6e42eee4db9
+              - generic [ref=e2843]:
+                - generic [ref=e2844]: 📺
+                - button "專案動作選單" [ref=e2846]:
+                  - img [ref=e2847]: more_vert
+              - generic [ref=e2851]: "[NotebookLM] 20260310｜新手村下集｜育達長鴻"
+              - generic [ref=e2852]:
+                - text: 2026年3月10日·
+                - generic [ref=e2853]: 1 個來源
+            - generic [ref=e2855] [cursor=pointer]:
+              - link "[NotebookLM] 20260310｜YAML框架與視覺風格｜影片版 📺" [ref=e2856]:
+                - /url: /notebook/ae164982-8755-4b06-8773-b9d68f69fb69
+              - generic [ref=e2857]:
+                - generic [ref=e2858]: 📺
+                - button "專案動作選單" [ref=e2860]:
+                  - img [ref=e2861]: more_vert
+              - generic [ref=e2865]: "[NotebookLM] 20260310｜YAML框架與視覺風格｜影片版"
+              - generic [ref=e2866]:
+                - text: 2026年3月10日·
+                - generic [ref=e2867]: 1 個來源
+            - generic [ref=e2869] [cursor=pointer]:
+              - link "[Canva教學] 20260310｜學習檔案視覺亮點｜育達長鴻 📺" [ref=e2870]:
+                - /url: /notebook/895651e0-75ce-4087-b4c8-7de4b392a331
+              - generic [ref=e2871]:
+                - generic [ref=e2872]: 📺
+                - button "專案動作選單" [ref=e2874]:
+                  - img [ref=e2875]: more_vert
+              - generic [ref=e2879]: "[Canva教學] 20260310｜學習檔案視覺亮點｜育達長鴻"
+              - generic [ref=e2880]:
+                - text: 2026年3月10日·
+                - generic [ref=e2881]: 1 個來源
+            - generic [ref=e2883] [cursor=pointer]:
+              - link "[AI倫理] 20260310｜作品二創與引用文獻｜製片廠分享 📺" [ref=e2884]:
+                - /url: /notebook/dd892e43-cb2a-4918-a9db-0ed0c4e63478
+              - generic [ref=e2885]:
+                - generic [ref=e2886]: 📺
+                - button "專案動作選單" [ref=e2888]:
+                  - img [ref=e2889]: more_vert
+              - generic [ref=e2893]: "[AI倫理] 20260310｜作品二創與引用文獻｜製片廠分享"
+              - generic [ref=e2894]:
+                - text: 2026年3月10日·
+                - generic [ref=e2895]: 1 個來源
+            - generic [ref=e2897] [cursor=pointer]:
+              - link "[教學工具] 20260310｜Padlet TA數位助教｜茶米教學 📺" [ref=e2898]:
+                - /url: /notebook/37db5383-4af9-4a05-b5af-b995e2fdd9a0
+              - generic [ref=e2899]:
+                - generic [ref=e2900]: 📺
+                - button "專案動作選單" [ref=e2902]:
+                  - img [ref=e2903]: more_vert
+              - generic [ref=e2907]: "[教學工具] 20260310｜Padlet TA數位助教｜茶米教學"
+              - generic [ref=e2908]:
+                - text: 2026年3月10日·
+                - generic [ref=e2909]: 1 個來源
+            - generic [ref=e2911] [cursor=pointer]:
+              - link "[NotebookLM] 20260310｜資訊圖表更新教學｜風格動線 📺" [ref=e2912]:
+                - /url: /notebook/e5628da2-e8ba-4ab5-8ecb-216beccb4a7b
+              - generic [ref=e2913]:
+                - generic [ref=e2914]: 📺
+                - button "專案動作選單" [ref=e2916]:
+                  - img [ref=e2917]: more_vert
+              - generic [ref=e2921]: "[NotebookLM] 20260310｜資訊圖表更新教學｜風格動線"
+              - generic [ref=e2922]:
+                - text: 2026年3月10日·
+                - generic [ref=e2923]: 1 個來源
+            - generic [ref=e2925] [cursor=pointer]:
+              - link "[NotebookLM] 20260310｜升級與擴充功能｜茶米教學 📺" [ref=e2926]:
+                - /url: /notebook/b7cfc946-c72e-476c-ab86-1c67976bde9c
+              - generic [ref=e2927]:
+                - generic [ref=e2928]: 📺
+                - button "專案動作選單" [ref=e2930]:
+                  - img [ref=e2931]: more_vert
+              - generic [ref=e2935]: "[NotebookLM] 20260310｜升級與擴充功能｜茶米教學"
+              - generic [ref=e2936]:
+                - text: 2026年3月10日·
+                - generic [ref=e2937]: 1 個來源
+            - generic [ref=e2939] [cursor=pointer]:
+              - link "[品牌行銷] 20260310｜2026社群趨勢｜真實感戰略 📔" [ref=e2940]:
+                - /url: /notebook/31b5271f-937c-4705-b6a7-d20c744c436e
+              - generic [ref=e2941]:
+                - generic [ref=e2942]: 📔
+                - button "專案動作選單" [ref=e2944]:
+                  - img [ref=e2945]: more_vert
+              - generic [ref=e2949]: "[品牌行銷] 20260310｜2026社群趨勢｜真實感戰略"
+              - generic [ref=e2950]:
+                - text: 2026年3月10日·
+                - generic [ref=e2951]: 1 個來源
+            - generic [ref=e2953] [cursor=pointer]:
+              - link "[AI入門] 20260310｜人工智慧基本概念｜應用指南 🧠" [ref=e2954]:
+                - /url: /notebook/b1a59642-b49c-451e-af63-5c8e1832728c
+              - generic [ref=e2955]:
+                - generic [ref=e2956]: 🧠
+                - button "專案動作選單" [ref=e2958]:
+                  - img [ref=e2959]: more_vert
+              - generic [ref=e2963]: "[AI入門] 20260310｜人工智慧基本概念｜應用指南"
+              - generic [ref=e2964]:
+                - text: 2026年3月10日·
+                - generic [ref=e2965]: 1 個來源
+            - generic [ref=e2967] [cursor=pointer]:
+              - link "[AI創作] 20260310｜審美優勢與品味博弈｜內容創作 👅" [ref=e2968]:
+                - /url: /notebook/45625875-930e-47d1-b9ad-605c49de65d1
+              - generic [ref=e2969]:
+                - generic [ref=e2970]: 👅
+                - button "專案動作選單" [ref=e2972]:
+                  - img [ref=e2973]: more_vert
+              - generic [ref=e2977]: "[AI創作] 20260310｜審美優勢與品味博弈｜內容創作"
+              - generic [ref=e2978]:
+                - text: 2026年3月2日·
+                - generic [ref=e2979]: 2 個來源
+            - generic [ref=e2981] [cursor=pointer]:
+              - link "[防災教育] 20260309｜校園悲劇回顧｜生命教育 🕯️" [ref=e2982]:
+                - /url: /notebook/0e0b4092-d6a0-4b91-9f6a-6dc9a9015cd1
+              - generic [ref=e2983]:
+                - generic [ref=e2984]: 🕯️
+                - button "專案動作選單" [ref=e2986]:
+                  - img [ref=e2987]: more_vert
+              - generic [ref=e2991]: "[防災教育] 20260309｜校園悲劇回顧｜生命教育"
+              - generic [ref=e2992]:
+                - text: 2026年3月9日·
+                - generic [ref=e2993]: 34 個來源
+            - generic [ref=e2995] [cursor=pointer]:
+              - link "[防災教育] 20260309｜釜石奇跡｜學校防災實踐 🏃‍♂️" [ref=e2996]:
+                - /url: /notebook/610fa86d-d65d-434e-9325-bd19c1dde0fc
+              - generic [ref=e2997]:
+                - generic [ref=e2998]: 🏃‍♂️
+                - button "專案動作選單" [ref=e3000]:
+                  - img [ref=e3001]: more_vert
+              - generic [ref=e3005]: "[防災教育] 20260309｜釜石奇跡｜學校防災實踐"
+              - generic [ref=e3006]:
+                - text: 2026年3月8日·
+                - generic [ref=e3007]: 52 個來源
+            - generic [ref=e3009] [cursor=pointer]:
+              - link "[NotebookLM] 20260307｜品牌IP植入｜簡報編輯攻略 🪄" [ref=e3010]:
+                - /url: /notebook/936dd2e9-430e-4b2e-892e-185ad49bc41b
+              - generic [ref=e3011]:
+                - generic [ref=e3012]: 🪄
+                - button "專案動作選單" [ref=e3014]:
+                  - img [ref=e3015]: more_vert
+              - generic [ref=e3019]: "[NotebookLM] 20260307｜品牌IP植入｜簡報編輯攻略"
+              - generic [ref=e3020]:
+                - text: 2026年3月7日·
+                - generic [ref=e3021]: 21 個來源
+            - generic [ref=e3023] [cursor=pointer]:
+              - link "[地方導覽] 20260307｜左營眷村與蓮池潭｜文化美食 🏘️" [ref=e3024]:
+                - /url: /notebook/dc4371c7-0348-4369-a4b2-c3e04281b317
+              - generic [ref=e3025]:
+                - generic [ref=e3026]: 🏘️
+                - button "專案動作選單" [ref=e3028]:
+                  - img [ref=e3029]: more_vert
+              - generic [ref=e3033]: "[地方導覽] 20260307｜左營眷村與蓮池潭｜文化美食"
+              - generic [ref=e3034]:
+                - text: 2026年3月7日·
+                - generic [ref=e3035]: 32 個來源
+            - generic [ref=e3037] [cursor=pointer]:
+              - link "[旅遊研究] 20260307｜台灣觀光趨勢｜國旅補助指南 🧳" [ref=e3038]:
+                - /url: /notebook/5b726991-b169-4740-9086-a466540a51df
+              - generic [ref=e3039]:
+                - generic [ref=e3040]: 🧳
+                - button "專案動作選單" [ref=e3042]:
+                  - img [ref=e3043]: more_vert
+              - generic [ref=e3047]: "[旅遊研究] 20260307｜台灣觀光趨勢｜國旅補助指南"
+              - generic [ref=e3048]:
+                - text: 2026年3月6日·
+                - generic [ref=e3049]: 20 個來源
+            - generic [ref=e3051] [cursor=pointer]:
+              - link "[地方踏查] 20260307｜西螺古鎮｜螺陽拾遺指南 🥢" [ref=e3052]:
+                - /url: /notebook/137643e8-51b6-4cfa-a053-6ea39b1099c0
+              - generic [ref=e3053]:
+                - generic [ref=e3054]: 🥢
+                - button "專案動作選單" [ref=e3056]:
+                  - img [ref=e3057]: more_vert
+              - generic [ref=e3061]: "[地方踏查] 20260307｜西螺古鎮｜螺陽拾遺指南"
+              - generic [ref=e3062]:
+                - text: 2026年3月7日·
+                - generic [ref=e3063]: 34 個來源
+            - generic [ref=e3065] [cursor=pointer]:
+              - link "[文學研究] 20260306｜麻雀的文學意象｜主題筆記 🐦" [ref=e3066]:
+                - /url: /notebook/1dac5618-a1c8-40c7-9a11-d09ee7582d70
+              - generic [ref=e3067]:
+                - generic [ref=e3068]: 🐦
+                - button "專案動作選單" [ref=e3070]:
+                  - img [ref=e3071]: more_vert
+              - generic [ref=e3075]: "[文學研究] 20260306｜麻雀的文學意象｜主題筆記"
+              - generic [ref=e3076]:
+                - text: 2026年3月2日·
+                - generic [ref=e3077]: 3 個來源
+            - generic [ref=e3079] [cursor=pointer]:
+              - link "[安全指南] 20260304｜鋰電池與行動電源｜使用回收 🔋" [ref=e3080]:
+                - /url: /notebook/4344894b-ad53-483b-8dc5-1a183355da00
+              - generic [ref=e3081]:
+                - generic [ref=e3082]: 🔋
+                - button "專案動作選單" [ref=e3084]:
+                  - img [ref=e3085]: more_vert
+              - generic [ref=e3089]: "[安全指南] 20260304｜鋰電池與行動電源｜使用回收"
+              - generic [ref=e3090]:
+                - text: 2026年3月4日·
+                - generic [ref=e3091]: 43 個來源
+            - generic [ref=e3093] [cursor=pointer]:
+              - link "[海洋教育] 20260304｜蔚藍守護者｜五階段行動指南 🌊" [ref=e3094]:
+                - /url: /notebook/59791ca2-097e-4654-971d-74a34cda9cc7
+              - generic [ref=e3095]:
+                - generic [ref=e3096]: 🌊
+                - button "專案動作選單" [ref=e3098]:
+                  - img [ref=e3099]: more_vert
+              - generic [ref=e3103]: "[海洋教育] 20260304｜蔚藍守護者｜五階段行動指南"
+              - generic [ref=e3104]:
+                - text: 2026年3月4日·
+                - generic [ref=e3105]: 1 個來源
+            - generic [ref=e3107] [cursor=pointer]:
+              - link "[防災教育] 20260304｜大川小學記憶｜災後生命教育 🏫" [ref=e3108]:
+                - /url: /notebook/4b81d3ff-55f1-4ae2-aed5-ffc34583c9de
+              - generic [ref=e3109]:
+                - generic [ref=e3110]: 🏫
+                - button "專案動作選單" [ref=e3112]:
+                  - img [ref=e3113]: more_vert
+              - generic [ref=e3117]: "[防災教育] 20260304｜大川小學記憶｜災後生命教育"
+              - generic [ref=e3118]:
+                - text: 2026年3月4日·
+                - generic [ref=e3119]: 1 個來源
+            - generic [ref=e3121] [cursor=pointer]:
+              - link "[生活資訊] 20260303｜運動部五百元運動券｜登記指南 🏃" [ref=e3122]:
+                - /url: /notebook/1e3ca91f-6f70-46b0-9ab3-b912eff9651a
+              - generic [ref=e3123]:
+                - generic [ref=e3124]: 🏃
+                - button "專案動作選單" [ref=e3126]:
+                  - img [ref=e3127]: more_vert
+              - generic [ref=e3131]: "[生活資訊] 20260303｜運動部五百元運動券｜登記指南"
+              - generic [ref=e3132]:
+                - text: 2026年3月3日·
+                - generic [ref=e3133]: 2 個來源
+            - generic [ref=e3135] [cursor=pointer]:
+              - link "[健康教育] 20260303｜國小藥物濫用防制｜宣導指南 🚫" [ref=e3136]:
+                - /url: /notebook/e72dcf40-6ecc-4729-b33b-a6dc9cbf9fad
+              - generic [ref=e3137]:
+                - generic [ref=e3138]: 🚫
+                - button "專案動作選單" [ref=e3140]:
+                  - img [ref=e3141]: more_vert
+              - generic [ref=e3145]: "[健康教育] 20260303｜國小藥物濫用防制｜宣導指南"
+              - generic [ref=e3146]:
+                - text: 2026年3月3日·
+                - generic [ref=e3147]: 18 個來源
+            - generic [ref=e3149] [cursor=pointer]:
+              - link "[AI備課] 20260303｜人機協作與知識共創｜教學指南 🪄" [ref=e3150]:
+                - /url: /notebook/0269cc02-2dfb-4b9f-923a-74967ac13586
+              - generic [ref=e3151]:
+                - generic [ref=e3152]: 🪄
+                - button "專案動作選單" [ref=e3154]:
+                  - img [ref=e3155]: more_vert
+              - generic [ref=e3159]: "[AI備課] 20260303｜人機協作與知識共創｜教學指南"
+              - generic [ref=e3160]:
+                - text: 2026年3月3日·
+                - generic [ref=e3161]: 1 個來源
+            - generic [ref=e3163] [cursor=pointer]:
+              - link "[AI簡報] 20260302｜羊毛氈風格｜友善校園週 🧶" [ref=e3164]:
+                - /url: /notebook/a766568d-1214-4b7a-9195-ac46e1d6c361
+              - img [ref=e3166]: person
+              - generic [ref=e3167]:
+                - generic [ref=e3168]: 🧶
+                - button "專案動作選單" [ref=e3170]:
+                  - img [ref=e3171]: more_vert
+              - generic [ref=e3175]: "[AI簡報] 20260302｜羊毛氈風格｜友善校園週"
+              - generic [ref=e3176]:
+                - text: 2026年2月18日·
+                - generic [ref=e3177]: 1 個來源
+            - generic [ref=e3179] [cursor=pointer]:
+              - link "[校務活動] 20260302｜文賢國小第66屆畢旅｜企劃書 🎓" [ref=e3180]:
+                - /url: /notebook/8b7509cd-5af6-45ed-a446-67f782013229
+              - generic [ref=e3181]:
+                - generic [ref=e3182]: 🎓
+                - button "專案動作選單" [ref=e3184]:
+                  - img [ref=e3185]: more_vert
+              - generic [ref=e3189]: "[校務活動] 20260302｜文賢國小第66屆畢旅｜企劃書"
+              - generic [ref=e3190]:
+                - text: 2026年2月28日·
+                - generic [ref=e3191]: 2 個來源
+            - generic [ref=e3193] [cursor=pointer]:
+              - link "[親師溝通] 20260302｜AI領航家長日｜智慧經營攻略 🍎" [ref=e3194]:
+                - /url: /notebook/55cf5c65-3a20-4159-8d5d-f215aaa88322
+              - generic [ref=e3195]:
+                - generic [ref=e3196]: 🍎
+                - button "專案動作選單" [ref=e3198]:
+                  - img [ref=e3199]: more_vert
+              - generic [ref=e3203]: "[親師溝通] 20260302｜AI領航家長日｜智慧經營攻略"
+              - generic [ref=e3204]:
+                - text: 2026年2月26日·
+                - generic [ref=e3205]: 2 個來源
+            - generic [ref=e3207] [cursor=pointer]:
+              - link "[AI倫理] 20260302｜法律規範與學術簡報｜指南 📜" [ref=e3208]:
+                - /url: /notebook/3365b562-c584-4a0d-8fe1-50027e3f602c
+              - generic [ref=e3209]:
+                - generic [ref=e3210]: 📜
+                - button "專案動作選單" [ref=e3212]:
+                  - img [ref=e3213]: more_vert
+              - generic [ref=e3217]: "[AI倫理] 20260302｜法律規範與學術簡報｜指南"
+              - generic [ref=e3218]:
+                - text: 2026年2月25日·
+                - generic [ref=e3219]: 3 個來源
+            - generic [ref=e3221] [cursor=pointer]:
+              - link "[知識管理] 20260302｜智匯漏斗｜資料結構化資產 ⏳" [ref=e3222]:
+                - /url: /notebook/5bb043d7-cdee-4c99-b6a1-e3cf7a479f3c
+              - generic [ref=e3223]:
+                - generic [ref=e3224]: ⏳
+                - button "專案動作選單" [ref=e3226]:
+                  - img [ref=e3227]: more_vert
+              - generic [ref=e3231]: "[知識管理] 20260302｜智匯漏斗｜資料結構化資產"
+              - generic [ref=e3232]:
+                - text: 2026年2月25日·
+                - generic [ref=e3233]: 9 個來源
+            - generic [ref=e3235] [cursor=pointer]:
+              - link "[國際教育] 20260302｜教育交流與SEL策略｜研習指南 🏫" [ref=e3236]:
+                - /url: /notebook/cbecb06e-1b5e-4da6-a39c-d8586881dd3c
+              - generic [ref=e3237]:
+                - generic [ref=e3238]: 🏫
+                - button "專案動作選單" [ref=e3240]:
+                  - img [ref=e3241]: more_vert
+              - generic [ref=e3245]: "[國際教育] 20260302｜教育交流與SEL策略｜研習指南"
+              - generic [ref=e3246]:
+                - text: 2026年3月2日·
+                - generic [ref=e3247]: 1 個來源
+            - generic [ref=e3249] [cursor=pointer]:
+              - link "校事會議法律諮詢小助手 📝" [ref=e3250]:
+                - /url: /notebook/e0887d12-a5c4-4e89-87f5-6e14502c23ea
+              - img [ref=e3252]: public
+              - generic [ref=e3253]:
+                - generic [ref=e3254]: 📝
+                - button "專案動作選單" [ref=e3256]:
+                  - img [ref=e3257]: more_vert
+              - generic [ref=e3261]: 校事會議法律諮詢小助手
+              - generic [ref=e3262]: 2025年2月15日
+            - generic [ref=e3264] [cursor=pointer]:
+              - link "2026NotebookLM外掛&高效簡報生成修改術 🔌" [ref=e3265]:
+                - /url: /notebook/e5baa93f-5f0b-4cb3-9aa9-21f6158931fa
+              - img [ref=e3267]: public
+              - generic [ref=e3268]:
+                - generic [ref=e3269]: 🔌
+                - button "專案動作選單" [ref=e3271]:
+                  - img [ref=e3272]: more_vert
+              - generic [ref=e3276]: 2026NotebookLM外掛&高效簡報生成修改術
+              - generic [ref=e3277]:
+                - text: 2026年2月21日·
+                - generic [ref=e3278]: 22 個來源
+            - generic [ref=e3280] [cursor=pointer]:
+              - link "[AI簡報] 20260301｜高質感PPT模板｜工具全攻略 📊" [ref=e3281]:
+                - /url: /notebook/fd3f7a61-00c7-4f68-965e-673a78ee08eb
+              - generic [ref=e3282]:
+                - generic [ref=e3283]: 📊
+                - button "專案動作選單" [ref=e3285]:
+                  - img [ref=e3286]: more_vert
+              - generic [ref=e3290]: "[AI簡報] 20260301｜高質感PPT模板｜工具全攻略"
+              - generic [ref=e3291]:
+                - text: 2026年2月28日·
+                - generic [ref=e3292]: 3 個來源
+            - generic [ref=e3294] [cursor=pointer]:
+              - link "手繪視覺教學模板指南 🎨" [ref=e3295]:
+                - /url: /notebook/480a1971-d99c-44cf-8d0c-dbae0a048d7f
+              - img [ref=e3297]: public
+              - generic [ref=e3298]:
+                - generic [ref=e3299]: 🎨
+                - button "專案動作選單" [ref=e3301]:
+                  - img [ref=e3302]: more_vert
+              - generic [ref=e3306]: 手繪視覺教學模板指南
+              - generic [ref=e3307]:
+                - text: 2026年2月22日·
+                - generic [ref=e3308]: 4 個來源
+            - generic [ref=e3310] [cursor=pointer]:
+              - link "[產業研究] 20260228｜晶片短缺與汽車供應鏈｜韌性策略 🚗" [ref=e3311]:
+                - /url: /notebook/3ef23311-e6ce-428f-8ce4-28d85d53cb79
+              - generic [ref=e3312]:
+                - generic [ref=e3313]: 🚗
+                - button "專案動作選單" [ref=e3315]:
+                  - img [ref=e3316]: more_vert
+              - generic [ref=e3320]: "[產業研究] 20260228｜晶片短缺與汽車供應鏈｜韌性策略"
+              - generic [ref=e3321]:
+                - text: 2026年2月28日·
+                - generic [ref=e3322]: 1 個來源
+            - generic [ref=e3324] [cursor=pointer]:
+              - link "[班級經營] 20260227｜CEO思維｜班級管理策略 👨‍🏫" [ref=e3325]:
+                - /url: /notebook/a0d6b83a-e136-4083-a770-5deec8da8043
+              - generic [ref=e3326]:
+                - generic [ref=e3327]: 👨‍🏫
+                - button "專案動作選單" [ref=e3329]:
+                  - img [ref=e3330]: more_vert
+              - generic [ref=e3334]: "[班級經營] 20260227｜CEO思維｜班級管理策略"
+              - generic [ref=e3335]:
+                - text: 2026年2月27日·
+                - generic [ref=e3336]: 2 個來源
+            - generic [ref=e3338] [cursor=pointer]:
+              - link "[校務活動] 20260226｜文賢國小第66屆畢旅｜執行全案 🚌" [ref=e3339]:
+                - /url: /notebook/89dce349-b644-470a-be2e-54b4ec8e375d
+              - generic [ref=e3340]:
+                - generic [ref=e3341]: 🚌
+                - button "專案動作選單" [ref=e3343]:
+                  - img [ref=e3344]: more_vert
+              - generic [ref=e3348]: "[校務活動] 20260226｜文賢國小第66屆畢旅｜執行全案"
+              - generic [ref=e3349]:
+                - text: 2026年2月25日·
+                - generic [ref=e3350]: 3 個來源
+            - generic [ref=e3352] [cursor=pointer]:
+              - link "[人物資料] 20260226｜成功大學張偉翔副教授｜資料筆記 🧪" [ref=e3353]:
+                - /url: /notebook/6ba1c2b6-709a-47a7-9ebb-14c58dd010c3
+              - generic [ref=e3354]:
+                - generic [ref=e3355]: 🧪
+                - button "專案動作選單" [ref=e3357]:
+                  - img [ref=e3358]: more_vert
+              - generic [ref=e3362]: "[人物資料] 20260226｜成功大學張偉翔副教授｜資料筆記"
+              - generic [ref=e3363]:
+                - text: 2026年2月26日·
+                - generic [ref=e3364]: 1 個來源
+            - generic [ref=e3366] [cursor=pointer]:
+              - link "[心理成長] 20260225｜衝突應對｜心靈防身術 🛡️" [ref=e3367]:
+                - /url: /notebook/357c6b06-2ae5-4300-bfb3-29a8c469f2a6
+              - generic [ref=e3368]:
+                - generic [ref=e3369]: 🛡️
+                - button "專案動作選單" [ref=e3371]:
+                  - img [ref=e3372]: more_vert
+              - generic [ref=e3376]: "[心理成長] 20260225｜衝突應對｜心靈防身術"
+              - generic [ref=e3377]:
+                - text: 2026年2月25日·
+                - generic [ref=e3378]: 7 個來源
+            - generic [ref=e3380] [cursor=pointer]:
+              - link "[料理食譜] 20260224｜究極滷製之道｜入味靜置秘笈 🍲" [ref=e3381]:
+                - /url: /notebook/7f2bf02b-d16c-49d3-8427-eb87339038a8
+              - generic [ref=e3382]:
+                - generic [ref=e3383]: 🍲
+                - button "專案動作選單" [ref=e3385]:
+                  - img [ref=e3386]: more_vert
+              - generic [ref=e3390]: "[料理食譜] 20260224｜究極滷製之道｜入味靜置秘笈"
+              - generic [ref=e3391]:
+                - text: 2026年2月24日·
+                - generic [ref=e3392]: 15 個來源
+            - generic [ref=e3394] [cursor=pointer]:
+              - link "[生命教育] 20260224｜校長給學生的十四堂課｜暑期人生課 🧑‍🏫" [ref=e3395]:
+                - /url: /notebook/dea21e8a-8351-4a90-8414-d5f0bdab78b9
+              - generic [ref=e3396]:
+                - generic [ref=e3397]: 🧑‍🏫
+                - button "專案動作選單" [ref=e3399]:
+                  - img [ref=e3400]: more_vert
+              - generic [ref=e3404]: "[生命教育] 20260224｜校長給學生的十四堂課｜暑期人生課"
+              - generic [ref=e3405]:
+                - text: 2026年2月24日·
+                - generic [ref=e3406]: 2 個來源
+            - generic [ref=e3408] [cursor=pointer]:
+              - link "[生命教育] 20260224｜校長開學勉勵｜十四張簡報精華 🏫" [ref=e3409]:
+                - /url: /notebook/6fd52e1d-b66a-4673-b030-0bd78a5edeef
+              - generic [ref=e3410]:
+                - generic [ref=e3411]: 🏫
+                - button "專案動作選單" [ref=e3413]:
+                  - img [ref=e3414]: more_vert
+              - generic [ref=e3418]: "[生命教育] 20260224｜校長開學勉勵｜十四張簡報精華"
+              - generic [ref=e3419]:
+                - text: 2026年2月24日·
+                - generic [ref=e3420]: 2 個來源
+            - generic [ref=e3422] [cursor=pointer]:
+              - link "[友善校園] 20260223｜114學年度第2學期｜宣導重點 🏫" [ref=e3423]:
+                - /url: /notebook/8a1c6f1a-7020-4a23-b1c8-d7453485d807
+              - generic [ref=e3424]:
+                - generic [ref=e3425]: 🏫
+                - button "專案動作選單" [ref=e3427]:
+                  - img [ref=e3428]: more_vert
+              - generic [ref=e3432]: "[友善校園] 20260223｜114學年度第2學期｜宣導重點"
+              - generic [ref=e3433]:
+                - text: 2026年2月8日·
+                - generic [ref=e3434]: 2 個來源
+            - generic [ref=e3436] [cursor=pointer]:
+              - link "[友善校園] 20260223｜國小友善校園週｜簡報設計指南 🏫" [ref=e3437]:
+                - /url: /notebook/6e289ba3-9b1c-4b80-b735-c495e7555d0a
+              - generic [ref=e3438]:
+                - generic [ref=e3439]: 🏫
+                - button "專案動作選單" [ref=e3441]:
+                  - img [ref=e3442]: more_vert
+              - generic [ref=e3446]: "[友善校園] 20260223｜國小友善校園週｜簡報設計指南"
+              - generic [ref=e3447]:
+                - text: 2026年2月17日·
+                - generic [ref=e3448]: 1 個來源
+            - generic [ref=e3450] [cursor=pointer]:
+              - link "[友善校園] 20260223｜微型電動車與數位防護｜宣導指南 🛡️" [ref=e3451]:
+                - /url: /notebook/477ee2be-d7f4-4fcc-8961-71ac4d1553df
+              - generic [ref=e3452]:
+                - generic [ref=e3453]: 🛡️
+                - button "專案動作選單" [ref=e3455]:
+                  - img [ref=e3456]: more_vert
+              - generic [ref=e3460]: "[友善校園] 20260223｜微型電動車與數位防護｜宣導指南"
+              - generic [ref=e3461]:
+                - text: 2026年2月18日·
+                - generic [ref=e3462]: 2 個來源
+            - generic [ref=e3464] [cursor=pointer]:
+              - link "[媒體素養] 20260223｜短影音風險｜友善校園宣導 🛡️" [ref=e3465]:
+                - /url: /notebook/37388a15-5879-47d6-8472-0379bc12df6b
+              - generic [ref=e3466]:
+                - generic [ref=e3467]: 🛡️
+                - button "專案動作選單" [ref=e3469]:
+                  - img [ref=e3470]: more_vert
+              - generic [ref=e3474]: "[媒體素養] 20260223｜短影音風險｜友善校園宣導"
+              - generic [ref=e3475]:
+                - text: 2026年2月17日·
+                - generic [ref=e3476]: 1 個來源
+            - generic [ref=e3478] [cursor=pointer]:
+              - link "[友善校園] 20260223｜114學年度第2學期｜活動資料 🛡️" [ref=e3479]:
+                - /url: /notebook/23490218-f830-490e-ad21-4ce68e92fd3d
+              - generic [ref=e3480]:
+                - generic [ref=e3481]: 🛡️
+                - button "專案動作選單" [ref=e3483]:
+                  - img [ref=e3484]: more_vert
+              - generic [ref=e3488]: "[友善校園] 20260223｜114學年度第2學期｜活動資料"
+              - generic [ref=e3489]:
+                - text: 2026年2月14日·
+                - generic [ref=e3490]: 3 個來源
+            - generic [ref=e3492] [cursor=pointer]:
+              - link "[友善校園] 20260223｜短影音大挑戰｜教學簡報 🎨" [ref=e3493]:
+                - /url: /notebook/865cdeef-d8f8-41a2-b1d1-0d4306ae09c0
+              - generic [ref=e3494]:
+                - generic [ref=e3495]: 🎨
+                - button "專案動作選單" [ref=e3497]:
+                  - img [ref=e3498]: more_vert
+              - generic [ref=e3502]: "[友善校園] 20260223｜短影音大挑戰｜教學簡報"
+              - generic [ref=e3503]:
+                - text: 2026年2月19日·
+                - generic [ref=e3504]: 2 個來源
+            - generic [ref=e3506] [cursor=pointer]:
+              - link "[NotebookLM] 20260223｜Chrome擴充功能｜進階使用者 🔌" [ref=e3507]:
+                - /url: /notebook/c4c8b5b1-875b-480c-9436-b00b1bd58e7f
+              - generic [ref=e3508]:
+                - generic [ref=e3509]: 🔌
+                - button "專案動作選單" [ref=e3511]:
+                  - img [ref=e3512]: more_vert
+              - generic [ref=e3516]: "[NotebookLM] 20260223｜Chrome擴充功能｜進階使用者"
+              - generic [ref=e3517]:
+                - text: 2026年2月23日·
+                - generic [ref=e3518]: 1 個來源
+            - generic [ref=e3520] [cursor=pointer]:
+              - link "[性別平等] 20260223｜臺北市性平會第14屆｜會前會紀錄 ⚖️" [ref=e3521]:
+                - /url: /notebook/96a1c0ec-04ec-4038-b0ca-da1ce130691d
+              - generic [ref=e3522]:
+                - generic [ref=e3523]: ⚖️
+                - button "專案動作選單" [ref=e3525]:
+                  - img [ref=e3526]: more_vert
+              - generic [ref=e3530]: "[性別平等] 20260223｜臺北市性平會第14屆｜會前會紀錄"
+              - generic [ref=e3531]:
+                - text: 2026年2月22日·
+                - generic [ref=e3532]: 1 個來源
+            - generic [ref=e3534] [cursor=pointer]:
+              - link "Puti-AI【五年級】學測Bot 📝" [ref=e3535]:
+                - /url: /notebook/ca640a0b-22f1-4bd8-8bfd-c3ef8b42af0a
+              - img [ref=e3537]: public
+              - generic [ref=e3538]:
+                - generic [ref=e3539]: 📝
+                - button "專案動作選單" [ref=e3541]:
+                  - img [ref=e3542]: more_vert
+              - generic [ref=e3546]: Puti-AI【五年級】學測Bot
+              - generic [ref=e3547]: 2025年10月26日
+            - generic [ref=e3549] [cursor=pointer]:
+              - link "[健康飲食] 20260223｜美國飲食指南2025-2030｜真食物與蛋白質 🥗" [ref=e3550]:
+                - /url: /notebook/67a2587d-b608-4de2-8761-766ffaf614ec
+              - generic [ref=e3551]:
+                - generic [ref=e3552]: 🥗
+                - button "專案動作選單" [ref=e3554]:
+                  - img [ref=e3555]: more_vert
+              - generic [ref=e3559]: "[健康飲食] 20260223｜美國飲食指南2025-2030｜真食物與蛋白質"
+              - generic [ref=e3560]:
+                - text: 2026年2月22日·
+                - generic [ref=e3561]: 35 個來源
+            - generic [ref=e3563] [cursor=pointer]:
+              - link "[健康飲食] 20260222｜美國生命階段飲食指南｜營養目標 🥗" [ref=e3564]:
+                - /url: /notebook/c2009680-8391-4fef-817d-45e875a763d7
+              - generic [ref=e3565]:
+                - generic [ref=e3566]: 🥗
+                - button "專案動作選單" [ref=e3568]:
+                  - img [ref=e3569]: more_vert
+              - generic [ref=e3573]: "[健康飲食] 20260222｜美國生命階段飲食指南｜營養目標"
+              - generic [ref=e3574]:
+                - text: 2026年2月22日·
+                - generic [ref=e3575]: 10 個來源
+            - generic [ref=e3577] [cursor=pointer]:
+              - link "[NotebookLM] 20260222｜新手村下集｜育達長鴻 🎓" [ref=e3578]:
+                - /url: /notebook/0e3a3f6c-b1be-406a-81e0-ee40e4968724
+              - generic [ref=e3579]:
+                - generic [ref=e3580]: 🎓
+                - button "專案動作選單" [ref=e3582]:
+                  - img [ref=e3583]: more_vert
+              - generic [ref=e3587]: "[NotebookLM] 20260222｜新手村下集｜育達長鴻"
+              - generic [ref=e3588]:
+                - text: 2026年2月22日·
+                - generic [ref=e3589]: 3 個來源
+            - generic [ref=e3591] [cursor=pointer]:
+              - link "[心理成長] 20260221｜找到正確位置｜資料筆記 🧩" [ref=e3592]:
+                - /url: /notebook/b532790b-e1d6-49e2-95eb-57c75d05ff91
+              - generic [ref=e3593]:
+                - generic [ref=e3594]: 🧩
+                - button "專案動作選單" [ref=e3596]:
+                  - img [ref=e3597]: more_vert
+              - generic [ref=e3601]: "[心理成長] 20260221｜找到正確位置｜資料筆記"
+              - generic [ref=e3602]:
+                - text: 2026年2月21日·
+                - generic [ref=e3603]: 5 個來源
+            - generic [ref=e3605] [cursor=pointer]:
+              - link "[教育省思] 20260221｜冰上教育啟示｜人的主體性 ⛸️" [ref=e3606]:
+                - /url: /notebook/de13c296-ecbf-4047-ae2b-e285068bcf90
+              - generic [ref=e3607]:
+                - generic [ref=e3608]: ⛸️
+                - button "專案動作選單" [ref=e3610]:
+                  - img [ref=e3611]: more_vert
+              - generic [ref=e3615]: "[教育省思] 20260221｜冰上教育啟示｜人的主體性"
+              - generic [ref=e3616]:
+                - text: 2026年2月21日·
+                - generic [ref=e3617]: 8 個來源
+            - generic [ref=e3619] [cursor=pointer]:
+              - link "[教育省思] 20260221｜冰雪背後｜教育與成長之路 ⛸️" [ref=e3620]:
+                - /url: /notebook/a7a30b94-91da-4482-949c-57555f0462d2
+              - generic [ref=e3621]:
+                - generic [ref=e3622]: ⛸️
+                - button "專案動作選單" [ref=e3624]:
+                  - img [ref=e3625]: more_vert
+              - generic [ref=e3629]: "[教育省思] 20260221｜冰雪背後｜教育與成長之路"
+              - generic [ref=e3630]:
+                - text: 2026年2月21日·
+                - generic [ref=e3631]: 3 個來源
+            - generic [ref=e3633] [cursor=pointer]:
+              - link "[旅遊交通] 20260220｜九州JR Pass｜入門攻略 🎫" [ref=e3634]:
+                - /url: /notebook/c3828832-45d7-44c3-a693-b886c294cb8a
+              - generic [ref=e3635]:
+                - generic [ref=e3636]: 🎫
+                - button "專案動作選單" [ref=e3638]:
+                  - img [ref=e3639]: more_vert
+              - generic [ref=e3643]: "[旅遊交通] 20260220｜九州JR Pass｜入門攻略"
+              - generic [ref=e3644]:
+                - text: 2026年2月20日·
+                - generic [ref=e3645]: 5 個來源
+            - generic [ref=e3647] [cursor=pointer]:
+              - link "《白雪公主》：經典童話的多重面貌 🪞" [ref=e3648]:
+                - /url: /notebook/4b6d06ba-6d17-4598-b1b8-51cd5e481d41
+              - img [ref=e3650]: public
+              - generic [ref=e3651]:
+                - generic [ref=e3652]: 🪞
+                - button "專案動作選單" [ref=e3654]:
+                  - img [ref=e3655]: more_vert
+              - generic [ref=e3659]: 《白雪公主》：經典童話的多重面貌
+              - generic [ref=e3660]:
+                - text: 2025年12月8日·
+                - generic [ref=e3661]: 11 個來源
+            - generic [ref=e3663] [cursor=pointer]:
+              - link "[國語文學] 20260220｜朱自清背影｜改編資料 🍊" [ref=e3664]:
+                - /url: /notebook/bfb174f4-bf16-46bc-ba1e-50a3c11bb494
+              - generic [ref=e3665]:
+                - generic [ref=e3666]: 🍊
+                - button "專案動作選單" [ref=e3668]:
+                  - img [ref=e3669]: more_vert
+              - generic [ref=e3673]: "[國語文學] 20260220｜朱自清背影｜改編資料"
+              - generic [ref=e3674]:
+                - text: 2026年2月20日·
+                - generic [ref=e3675]: 2 個來源
+            - generic [ref=e3677] [cursor=pointer]:
+              - link "[AI管理] 20260220｜Steve Jobs與AGI管理｜Apple情境 🍎" [ref=e3678]:
+                - /url: /notebook/0658d9bc-51d2-43b0-a7ae-5b3e89348684
+              - generic [ref=e3679]:
+                - generic [ref=e3680]: 🍎
+                - button "專案動作選單" [ref=e3682]:
+                  - img [ref=e3683]: more_vert
+              - generic [ref=e3687]: "[AI管理] 20260220｜Steve Jobs與AGI管理｜Apple情境"
+              - generic [ref=e3688]:
+                - text: 2026年2月19日·
+                - generic [ref=e3689]: 1 個來源
+            - generic [ref=e3691] [cursor=pointer]:
+              - link "[AI產品] 20260219｜Apple Intelligence｜繁體中文版 🍎" [ref=e3692]:
+                - /url: /notebook/87171f6f-1911-42ce-9314-bd930c9638fe
+              - generic [ref=e3693]:
+                - generic [ref=e3694]: 🍎
+                - button "專案動作選單" [ref=e3696]:
+                  - img [ref=e3697]: more_vert
+              - generic [ref=e3701]: "[AI產品] 20260219｜Apple Intelligence｜繁體中文版"
+              - generic [ref=e3702]:
+                - text: 2026年2月19日·
+                - generic [ref=e3703]: 1 個來源
+            - generic [ref=e3705] [cursor=pointer]:
+              - link "[職場趨勢] 20260218｜AI淘汰白領工作｜職場建議 🤖" [ref=e3706]:
+                - /url: /notebook/aebd7faf-42b5-40ef-b78f-f904fdde26b9
+              - generic [ref=e3707]:
+                - generic [ref=e3708]: 🤖
+                - button "專案動作選單" [ref=e3710]:
+                  - img [ref=e3711]: more_vert
+              - generic [ref=e3715]: "[職場趨勢] 20260218｜AI淘汰白領工作｜職場建議"
+              - generic [ref=e3716]:
+                - text: 2026年2月18日·
+                - generic [ref=e3717]: 4 個來源
+            - generic [ref=e3719] [cursor=pointer]:
+              - link "[國語文學] 20260216｜守株待兔｜腳踏實地教學 🐰" [ref=e3720]:
+                - /url: /notebook/b901bc09-ee36-47f6-b18c-c576291ed56d
+              - generic [ref=e3721]:
+                - generic [ref=e3722]: 🐰
+                - button "專案動作選單" [ref=e3724]:
+                  - img [ref=e3725]: more_vert
+              - generic [ref=e3729]: "[國語文學] 20260216｜守株待兔｜腳踏實地教學"
+              - generic [ref=e3730]:
+                - text: 2026年2月16日·
+                - generic [ref=e3731]: 1 個來源
+            - generic [ref=e3733] [cursor=pointer]:
+              - link "[國語文學] 20260216｜守株待兔｜教學資料 🐰" [ref=e3734]:
+                - /url: /notebook/6777fbb9-7cab-4e20-99ff-59a3e080cab9
+              - generic [ref=e3735]:
+                - generic [ref=e3736]: 🐰
+                - button "專案動作選單" [ref=e3738]:
+                  - img [ref=e3739]: more_vert
+              - generic [ref=e3743]: "[國語文學] 20260216｜守株待兔｜教學資料"
+              - generic [ref=e3744]:
+                - text: 2026年2月16日·
+                - generic [ref=e3745]: 1 個來源
+            - generic [ref=e3747] [cursor=pointer]:
+              - link "[待清理] 20260215｜空白筆記本｜0來源 📔" [ref=e3748]:
+                - /url: /notebook/b94ef8d7-f89d-4c64-b625-ea3efe808802
+              - generic [ref=e3749]:
+                - generic [ref=e3750]: 📔
+                - button "專案動作選單" [ref=e3752]:
+                  - img [ref=e3753]: more_vert
+              - generic [ref=e3757]: "[待清理] 20260215｜空白筆記本｜0來源"
+              - generic [ref=e3758]:
+                - text: 2026年2月16日·
+                - generic [ref=e3759]: 0 個來源
+            - generic [ref=e3761] [cursor=pointer]:
+              - link "[音樂教育] 20260215｜國小音樂教育｜AI指令模板 🎼" [ref=e3762]:
+                - /url: /notebook/0814e8ed-a568-4566-a03c-23014fffe623
+              - generic [ref=e3763]:
+                - generic [ref=e3764]: 🎼
+                - button "專案動作選單" [ref=e3766]:
+                  - img [ref=e3767]: more_vert
+              - generic [ref=e3771]: "[音樂教育] 20260215｜國小音樂教育｜AI指令模板"
+              - generic [ref=e3772]:
+                - text: 2026年2月15日·
+                - generic [ref=e3773]: 1 個來源
+            - generic [ref=e3775] [cursor=pointer]:
+              - link "[自然科學] 20260215｜小水滴奇幻旅程｜水循環教學 💧" [ref=e3776]:
+                - /url: /notebook/c49bafd8-aeba-4d70-8aa2-11c95ae2ffb4
+              - generic [ref=e3777]:
+                - generic [ref=e3778]: 💧
+                - button "專案動作選單" [ref=e3780]:
+                  - img [ref=e3781]: more_vert
+              - generic [ref=e3785]: "[自然科學] 20260215｜小水滴奇幻旅程｜水循環教學"
+              - generic [ref=e3786]:
+                - text: 2026年2月15日·
+                - generic [ref=e3787]: 1 個來源
+            - generic [ref=e3789] [cursor=pointer]:
+              - link "[心理測驗] 20260214｜64型人格｜資料筆記 🔼" [ref=e3790]:
+                - /url: /notebook/a53cd937-bd06-4070-ac01-697235535186
+              - generic [ref=e3791]:
+                - generic [ref=e3792]: 🔼
+                - button "專案動作選單" [ref=e3794]:
+                  - img [ref=e3795]: more_vert
+              - generic [ref=e3799]: "[心理測驗] 20260214｜64型人格｜資料筆記"
+              - generic [ref=e3800]:
+                - text: 2026年2月14日·
+                - generic [ref=e3801]: 1 個來源
+            - generic [ref=e3803] [cursor=pointer]:
+              - link "[旅遊研究] 20260214｜不住宿的旅行社會｜趨勢觀察 🏨" [ref=e3804]:
+                - /url: /notebook/04da1fa8-a21e-46c5-8dc8-4ef91d9597c5
+              - generic [ref=e3805]:
+                - generic [ref=e3806]: 🏨
+                - button "專案動作選單" [ref=e3808]:
+                  - img [ref=e3809]: more_vert
+              - generic [ref=e3813]: "[旅遊研究] 20260214｜不住宿的旅行社會｜趨勢觀察"
+              - generic [ref=e3814]:
+                - text: 2026年2月14日·
+                - generic [ref=e3815]: 1 個來源
+            - generic [ref=e3817] [cursor=pointer]:
+              - link "[NotebookLM] 20260214｜資訊圖表生成｜指南 📊" [ref=e3818]:
+                - /url: /notebook/94019c05-3442-4420-aa2a-f6339bad8605
+              - generic [ref=e3819]:
+                - generic [ref=e3820]: 📊
+                - button "專案動作選單" [ref=e3822]:
+                  - img [ref=e3823]: more_vert
+              - generic [ref=e3827]: "[NotebookLM] 20260214｜資訊圖表生成｜指南"
+              - generic [ref=e3828]:
+                - text: 2026年2月14日·
+                - generic [ref=e3829]: 2 個來源
+            - generic [ref=e3831] [cursor=pointer]:
+              - link "[教學企劃] 20260214｜蒸汽大競賽｜機械之心企劃 ⚙️" [ref=e3832]:
+                - /url: /notebook/503d7af8-892f-4684-aa17-f9e3cd4d905c
+              - generic [ref=e3833]:
+                - generic [ref=e3834]: ⚙️
+                - button "專案動作選單" [ref=e3836]:
+                  - img [ref=e3837]: more_vert
+              - generic [ref=e3841]: "[教學企劃] 20260214｜蒸汽大競賽｜機械之心企劃"
+              - generic [ref=e3842]:
+                - text: 2026年2月14日·
+                - generic [ref=e3843]: 1 個來源
+            - generic [ref=e3845] [cursor=pointer]:
+              - link "[創意寫作] 20260214｜純白訓練家｜奇幻之旅 🍎" [ref=e3846]:
+                - /url: /notebook/525937c3-ab9f-45d3-8292-d08980ac88c9
+              - generic [ref=e3847]:
+                - generic [ref=e3848]: 🍎
+                - button "專案動作選單" [ref=e3850]:
+                  - img [ref=e3851]: more_vert
+              - generic [ref=e3855]: "[創意寫作] 20260214｜純白訓練家｜奇幻之旅"
+              - generic [ref=e3856]:
+                - text: 2026年2月14日·
+                - generic [ref=e3857]: 2 個來源
+            - generic [ref=e3859] [cursor=pointer]:
+              - link "[互動企劃] 20260214｜黏土王國大冒險｜國王的驢耳朵 🎨" [ref=e3860]:
+                - /url: /notebook/04d9dfc5-b72a-4db6-acd5-86325483a54f
+              - generic [ref=e3861]:
+                - generic [ref=e3862]: 🎨
+                - button "專案動作選單" [ref=e3864]:
+                  - img [ref=e3865]: more_vert
+              - generic [ref=e3869]: "[互動企劃] 20260214｜黏土王國大冒險｜國王的驢耳朵"
+              - generic [ref=e3870]:
+                - text: 2026年2月14日·
+                - generic [ref=e3871]: 2 個來源
+            - generic [ref=e3873] [cursor=pointer]:
+              - link "[友善校園] 20260212｜溫暖童心｜守護指南 🤝" [ref=e3874]:
+                - /url: /notebook/01c4daa3-5c9c-43bb-9430-0f4b1bc673cd
+              - generic [ref=e3875]:
+                - generic [ref=e3876]: 🤝
+                - button "專案動作選單" [ref=e3878]:
+                  - img [ref=e3879]: more_vert
+              - generic [ref=e3883]: "[友善校園] 20260212｜溫暖童心｜守護指南"
+              - generic [ref=e3884]:
+                - text: 2026年2月12日·
+                - generic [ref=e3885]: 1 個來源
+            - generic [ref=e3887] [cursor=pointer]:
+              - link "[表達溝通] 20260212｜胡中中｜贏在表達之道 🗣️" [ref=e3888]:
+                - /url: /notebook/c44a4d6f-87ee-44e5-ad61-43f155d59f68
+              - generic [ref=e3889]:
+                - generic [ref=e3890]: 🗣️
+                - button "專案動作選單" [ref=e3892]:
+                  - img [ref=e3893]: more_vert
+              - generic [ref=e3897]: "[表達溝通] 20260212｜胡中中｜贏在表達之道"
+              - generic [ref=e3898]:
+                - text: 2026年2月12日·
+                - generic [ref=e3899]: 1 個來源
+            - generic [ref=e3901] [cursor=pointer]:
+              - link "[課程設計] 20260212｜Apple極簡美學｜課綱優化 🍎" [ref=e3902]:
+                - /url: /notebook/1d6bccf3-2a9a-4b3b-9e7c-e168b54f2f2a
+              - generic [ref=e3903]:
+                - generic [ref=e3904]: 🍎
+                - button "專案動作選單" [ref=e3906]:
+                  - img [ref=e3907]: more_vert
+              - generic [ref=e3911]: "[課程設計] 20260212｜Apple極簡美學｜課綱優化"
+              - generic [ref=e3912]:
+                - text: 2026年1月26日·
+                - generic [ref=e3913]: 1 個來源
+            - generic [ref=e3915] [cursor=pointer]:
+              - link "[旅遊行程] 20260212｜紐西蘭南北島｜冰河探索12日 🇳🇿" [ref=e3916]:
+                - /url: /notebook/806d36a9-3f65-4a0d-9ad9-7e79bf381eab
+              - generic [ref=e3917]:
+                - generic [ref=e3918]: 🇳🇿
+                - button "專案動作選單" [ref=e3920]:
+                  - img [ref=e3921]: more_vert
+              - generic [ref=e3925]: "[旅遊行程] 20260212｜紐西蘭南北島｜冰河探索12日"
+              - generic [ref=e3926]:
+                - text: 2026年1月19日·
+                - generic [ref=e3927]: 1 個來源
+            - generic [ref=e3929] [cursor=pointer]:
+              - link "[AI提示詞] 20260212｜Gemini 71頁提示詞指南｜Google發布 💡" [ref=e3930]:
+                - /url: /notebook/78fbda43-0e32-4584-a2e4-04f302a509a6
+              - generic [ref=e3931]:
+                - generic [ref=e3932]: 💡
+                - button "專案動作選單" [ref=e3934]:
+                  - img [ref=e3935]: more_vert
+              - generic [ref=e3939]: "[AI提示詞] 20260212｜Gemini 71頁提示詞指南｜Google發布"
+              - generic [ref=e3940]:
+                - text: 2026年2月8日·
+                - generic [ref=e3941]: 1 個來源
+            - generic [ref=e3943] [cursor=pointer]:
+              - link "[教育轉型] 20260212｜AI治理與數位學習｜2026藍圖 🎓" [ref=e3944]:
+                - /url: /notebook/1b143a40-a903-4481-a286-62be3ef4ed94
+              - generic [ref=e3945]:
+                - generic [ref=e3946]: 🎓
+                - button "專案動作選單" [ref=e3948]:
+                  - img [ref=e3949]: more_vert
+              - generic [ref=e3953]: "[教育轉型] 20260212｜AI治理與數位學習｜2026藍圖"
+              - generic [ref=e3954]:
+                - text: 2026年2月11日·
+                - generic [ref=e3955]: 1 個來源
+            - generic [ref=e3957] [cursor=pointer]:
+              - link "[AI提示詞] 20260211｜高階提示詞優化｜顧問指南 🪄" [ref=e3958]:
+                - /url: /notebook/9af28842-3eba-485b-8a46-be5cdb3a94cc
+              - generic [ref=e3959]:
+                - generic [ref=e3960]: 🪄
+                - button "專案動作選單" [ref=e3962]:
+                  - img [ref=e3963]: more_vert
+              - generic [ref=e3967]: "[AI提示詞] 20260211｜高階提示詞優化｜顧問指南"
+              - generic [ref=e3968]:
+                - text: 2026年2月11日·
+                - generic [ref=e3969]: 1 個來源
+            - generic [ref=e3971] [cursor=pointer]:
+              - link "徒手攀岩的風險結構與生命安全 🧗" [ref=e3972]:
+                - /url: /notebook/a2da7606-33de-485e-84b5-3383e466cce5
+              - img [ref=e3974]: public
+              - generic [ref=e3975]:
+                - generic [ref=e3976]: 🧗
+                - button "專案動作選單" [ref=e3978]:
+                  - img [ref=e3979]: more_vert
+              - generic [ref=e3983]: 徒手攀岩的風險結構與生命安全
+              - generic [ref=e3984]: 2026年1月25日
+            - generic [ref=e3986] [cursor=pointer]:
+              - link "[生活趨勢] 20260126｜AI應用職場成長與影劇｜生活指南 ✨" [ref=e3987]:
+                - /url: /notebook/84c12ade-22a5-43a9-a184-f4ac9050934b
+              - generic [ref=e3988]:
+                - generic [ref=e3989]: ✨
+                - button "專案動作選單" [ref=e3991]:
+                  - img [ref=e3992]: more_vert
+              - generic [ref=e3996]: "[生活趨勢] 20260126｜AI應用職場成長與影劇｜生活指南"
+              - generic [ref=e3997]:
+                - text: 2026年1月26日·
+                - generic [ref=e3998]: 2 個來源
+            - generic [ref=e4000] [cursor=pointer]:
+              - link "[NotebookLM] 20260126｜簡報風格提示詞｜十種風格模板 📔" [ref=e4001]:
+                - /url: /notebook/4ac377fc-147a-4524-9282-47610b057f1c
+              - generic [ref=e4002]:
+                - generic [ref=e4003]: 📔
+                - button "專案動作選單" [ref=e4005]:
+                  - img [ref=e4006]: more_vert
+              - generic [ref=e4010]: "[NotebookLM] 20260126｜簡報風格提示詞｜十種風格模板"
+              - generic [ref=e4011]:
+                - text: 2026年1月26日·
+                - generic [ref=e4012]: 1 個來源
+            - generic [ref=e4014] [cursor=pointer]:
+              - link "YAML指令：NotebookLM職人簡報技巧指南 📊" [ref=e4015]:
+                - /url: /notebook/a125ce57-05d4-4a5a-bf7a-a55e7efab665
+              - img [ref=e4017]: public
+              - generic [ref=e4018]:
+                - generic [ref=e4019]: 📊
+                - button "專案動作選單" [ref=e4021]:
+                  - img [ref=e4022]: more_vert
+              - generic [ref=e4026]: YAML指令：NotebookLM職人簡報技巧指南
+              - generic [ref=e4027]:
+                - text: 2025年12月26日·
+                - generic [ref=e4028]: 11 個來源
+            - generic [ref=e4030] [cursor=pointer]:
+              - link "[數位教養] 20260126｜AI時代｜孩子賦能與創造 🧠" [ref=e4031]:
+                - /url: /notebook/4f65833c-0e42-445f-a304-8958bbe29ec4
+              - generic [ref=e4032]:
+                - generic [ref=e4033]: 🧠
+                - button "專案動作選單" [ref=e4035]:
+                  - img [ref=e4036]: more_vert
+              - generic [ref=e4040]: "[數位教養] 20260126｜AI時代｜孩子賦能與創造"
+              - generic [ref=e4041]:
+                - text: 2026年1月26日·
+                - generic [ref=e4042]: 1 個來源
+            - generic [ref=e4044] [cursor=pointer]:
+              - link "[AI提示詞] 20260126｜GeminiAI提示詞工程｜進階培訓 👨‍🏫" [ref=e4045]:
+                - /url: /notebook/bd76f578-53e4-4de4-9ec4-321f7e4c99ba
+              - generic [ref=e4046]:
+                - generic [ref=e4047]: 👨‍🏫
+                - button "專案動作選單" [ref=e4049]:
+                  - img [ref=e4050]: more_vert
+              - generic [ref=e4054]: "[AI提示詞] 20260126｜GeminiAI提示詞工程｜進階培訓"
+              - generic [ref=e4055]:
+                - text: 2026年1月26日·
+                - generic [ref=e4056]: 1 個來源
+            - generic [ref=e4058] [cursor=pointer]:
+              - link "[AI簡報] 20260126｜插圖式提示詞工程｜簡報指南 📊" [ref=e4059]:
+                - /url: /notebook/2654d291-ceb7-4a41-a02a-bd7af0c79798
+              - generic [ref=e4060]:
+                - generic [ref=e4061]: 📊
+                - button "專案動作選單" [ref=e4063]:
+                  - img [ref=e4064]: more_vert
+              - generic [ref=e4068]: "[AI簡報] 20260126｜插圖式提示詞工程｜簡報指南"
+              - generic [ref=e4069]:
+                - text: 2026年1月26日·
+                - generic [ref=e4070]: 1 個來源
+            - generic [ref=e4072] [cursor=pointer]:
+              - link "[AI簡報] 20260126｜人工智慧職場應用｜簡報設計 🤖" [ref=e4073]:
+                - /url: /notebook/05cfa7c9-5139-40a8-8922-40eeaf3ed002
+              - generic [ref=e4074]:
+                - generic [ref=e4075]: 🤖
+                - button "專案動作選單" [ref=e4077]:
+                  - img [ref=e4078]: more_vert
+              - generic [ref=e4082]: "[AI簡報] 20260126｜人工智慧職場應用｜簡報設計"
+              - generic [ref=e4083]:
+                - text: 2026年1月26日·
+                - generic [ref=e4084]: 1 個來源
+            - generic [ref=e4086] [cursor=pointer]:
+              - link "[AI簡報] 20260126｜專業簡報資訊圖表｜五種模板 📊" [ref=e4087]:
+                - /url: /notebook/fb872fd6-ce6d-4d58-9271-991f8c5729f8
+              - generic [ref=e4088]:
+                - generic [ref=e4089]: 📊
+                - button "專案動作選單" [ref=e4091]:
+                  - img [ref=e4092]: more_vert
+              - generic [ref=e4096]: "[AI簡報] 20260126｜專業簡報資訊圖表｜五種模板"
+              - generic [ref=e4097]:
+                - text: 2026年1月26日·
+                - generic [ref=e4098]: 1 個來源
+            - generic [ref=e4100] [cursor=pointer]:
+              - link "[金融生活] 20260126｜星展信用卡｜權益手冊 💳" [ref=e4101]:
+                - /url: /notebook/f0f93efc-e7b2-4e26-9fec-d5e414a2cae4
+              - generic [ref=e4102]:
+                - generic [ref=e4103]: 💳
+                - button "專案動作選單" [ref=e4105]:
+                  - img [ref=e4106]: more_vert
+              - generic [ref=e4110]: "[金融生活] 20260126｜星展信用卡｜權益手冊"
+              - generic [ref=e4111]:
+                - text: 2026年1月26日·
+                - generic [ref=e4112]: 1 個來源
+            - generic [ref=e4114] [cursor=pointer]:
+              - link "[旅遊行程] 20260125｜紐西蘭旅遊｜領隊提醒與行前須知 🇳🇿" [ref=e4115]:
+                - /url: /notebook/bf31a181-8928-4f15-879b-a986dbf78b54
+              - generic [ref=e4116]:
+                - generic [ref=e4117]: 🇳🇿
+                - button "專案動作選單" [ref=e4119]:
+                  - img [ref=e4120]: more_vert
+              - generic [ref=e4124]: "[旅遊行程] 20260125｜紐西蘭旅遊｜領隊提醒與行前須知"
+              - generic [ref=e4125]:
+                - text: 2026年1月22日·
+                - generic [ref=e4126]: 3 個來源
+            - generic [ref=e4128] [cursor=pointer]:
+              - link "NBLM 國小數學探究敘事設計大師 📐" [ref=e4129]:
+                - /url: /notebook/782c3570-7674-4b4f-b24f-c6aaeb604ea1
+              - img [ref=e4131]: public
+              - generic [ref=e4132]:
+                - generic [ref=e4133]: 📐
+                - button "專案動作選單" [ref=e4135]:
+                  - img [ref=e4136]: more_vert
+              - generic [ref=e4140]: NBLM 國小數學探究敘事設計大師
+              - generic [ref=e4141]: 2026年1月21日
+            - generic [ref=e4143] [cursor=pointer]:
+              - link "[AI素養] 20260121｜人工智慧素養｜指南 🤖" [ref=e4144]:
+                - /url: /notebook/29b941b9-2f98-4d84-a4b5-6ec4d78637a1
+              - generic [ref=e4145]:
+                - generic [ref=e4146]: 🤖
+                - button "專案動作選單" [ref=e4148]:
+                  - img [ref=e4149]: more_vert
+              - generic [ref=e4153]: "[AI素養] 20260121｜人工智慧素養｜指南"
+              - generic [ref=e4154]:
+                - text: 2026年1月21日·
+                - generic [ref=e4155]: 1 個來源
+            - generic [ref=e4157] [cursor=pointer]:
+              - link "[語言學習] 20260121｜韓語單字圖卡｜NotebookLM與Nano Banana Pro 🎨" [ref=e4158]:
+                - /url: /notebook/fb326f86-aff1-4e08-89c6-f3e2f9fc8357
+              - generic [ref=e4159]:
+                - generic [ref=e4160]: 🎨
+                - button "專案動作選單" [ref=e4162]:
+                  - img [ref=e4163]: more_vert
+              - generic [ref=e4167]: "[語言學習] 20260121｜韓語單字圖卡｜NotebookLM與Nano Banana Pro"
+              - generic [ref=e4168]:
+                - text: 2026年1月21日·
+                - generic [ref=e4169]: 11 個來源
+            - generic [ref=e4171] [cursor=pointer]:
+              - link "[AI提示詞] 20260119｜重複輸入指令｜模型表現優化 🔁" [ref=e4172]:
+                - /url: /notebook/2fdc9012-67c3-43b9-a2ba-517a4aa1f41a
+              - generic [ref=e4173]:
+                - generic [ref=e4174]: 🔁
+                - button "專案動作選單" [ref=e4176]:
+                  - img [ref=e4177]: more_vert
+              - generic [ref=e4181]: "[AI提示詞] 20260119｜重複輸入指令｜模型表現優化"
+              - generic [ref=e4182]:
+                - text: 2026年1月20日·
+                - generic [ref=e4183]: 1 個來源
+            - generic [ref=e4185] [cursor=pointer]:
+              - link "[旅遊行程] 20260119｜紐西蘭南北島12日｜自然地景指南 🇳🇿" [ref=e4186]:
+                - /url: /notebook/d0c0a59b-1e67-47b9-9e2f-897a66423e18
+              - generic [ref=e4187]:
+                - generic [ref=e4188]: 🇳🇿
+                - button "專案動作選單" [ref=e4190]:
+                  - img [ref=e4191]: more_vert
+              - generic [ref=e4195]: "[旅遊行程] 20260119｜紐西蘭南北島12日｜自然地景指南"
+              - generic [ref=e4196]:
+                - text: 2026年1月19日·
+                - generic [ref=e4197]: 1 個來源
+            - generic [ref=e4199] [cursor=pointer]:
+              - link "[教育企劃] 20260118｜教育專案藍圖｜架構指南 📊" [ref=e4200]:
+                - /url: /notebook/5debc2ef-dd9f-4fe4-8d16-de5618f6d7c3
+              - generic [ref=e4201]:
+                - generic [ref=e4202]: 📊
+                - button "專案動作選單" [ref=e4204]:
+                  - img [ref=e4205]: more_vert
+              - generic [ref=e4209]: "[教育企劃] 20260118｜教育專案藍圖｜架構指南"
+              - generic [ref=e4210]:
+                - text: 2026年1月18日·
+                - generic [ref=e4211]: 1 個來源
+            - generic [ref=e4213] [cursor=pointer]:
+              - link "數位精進計劃：生生用平板硬體採購 📱" [ref=e4214]:
+                - /url: /notebook/2d8f3c01-db0b-439d-9b82-e63ee1ce4da3
+              - img [ref=e4216]: public
+              - generic [ref=e4217]:
+                - generic [ref=e4218]: 📱
+                - button "專案動作選單" [ref=e4220]:
+                  - img [ref=e4221]: more_vert
+              - generic [ref=e4225]: 數位精進計劃：生生用平板硬體採購
+              - generic [ref=e4226]:
+                - text: 2026年1月17日·
+                - generic [ref=e4227]: 7 個來源
+            - generic [ref=e4229] [cursor=pointer]:
+              - link "[數位創作] 20260118｜LINE貼圖上架｜申請教學 🎨" [ref=e4230]:
+                - /url: /notebook/9c25fe19-7ea9-49c4-889f-d79314bb8b3e
+              - generic [ref=e4231]:
+                - generic [ref=e4232]: 🎨
+                - button "專案動作選單" [ref=e4234]:
+                  - img [ref=e4235]: more_vert
+              - generic [ref=e4239]: "[數位創作] 20260118｜LINE貼圖上架｜申請教學"
+              - generic [ref=e4240]:
+                - text: 2026年1月18日·
+                - generic [ref=e4241]: 1 個來源
+            - generic [ref=e4243] [cursor=pointer]:
+              - link "[AI教學] 20260118｜數位觀課｜Gemini與NotebookLM打造 📝" [ref=e4244]:
+                - /url: /notebook/d8276192-c7fc-47fb-a78d-0a855491ccdf
+              - generic [ref=e4245]:
+                - generic [ref=e4246]: 📝
+                - button "專案動作選單" [ref=e4248]:
+                  - img [ref=e4249]: more_vert
+              - generic [ref=e4253]: "[AI教學] 20260118｜數位觀課｜Gemini與NotebookLM打造"
+              - generic [ref=e4254]:
+                - text: 2026年1月18日·
+                - generic [ref=e4255]: 1 個來源
+            - generic [ref=e4257] [cursor=pointer]:
+              - link "[創業企劃] 20260118｜727理論｜創業計劃 🧠" [ref=e4258]:
+                - /url: /notebook/57111e1b-36b1-4a56-9f64-d47082f55a95
+              - generic [ref=e4259]:
+                - generic [ref=e4260]: 🧠
+                - button "專案動作選單" [ref=e4262]:
+                  - img [ref=e4263]: more_vert
+              - generic [ref=e4267]: "[創業企劃] 20260118｜727理論｜創業計劃"
+              - generic [ref=e4268]:
+                - text: 2026年1月18日·
+                - generic [ref=e4269]: 1 個來源
+            - generic [ref=e4271] [cursor=pointer]:
+              - link "[永續教育] 20260118｜SDG12｜簡報設計與教學手冊 ♻️" [ref=e4272]:
+                - /url: /notebook/94befe31-0022-43dd-b4ac-481180fbc89a
+              - generic [ref=e4273]:
+                - generic [ref=e4274]: ♻️
+                - button "專案動作選單" [ref=e4276]:
+                  - img [ref=e4277]: more_vert
+              - generic [ref=e4281]: "[永續教育] 20260118｜SDG12｜簡報設計與教學手冊"
+              - generic [ref=e4282]:
+                - text: 2026年1月18日·
+                - generic [ref=e4283]: 2 個來源
+            - generic [ref=e4285] [cursor=pointer]:
+              - link "[旅遊行程] 20260117｜紐西蘭入境NZTD｜申請指南 🇳🇿" [ref=e4286]:
+                - /url: /notebook/cad1772a-503a-4900-a081-6dc6229f5439
+              - generic [ref=e4287]:
+                - generic [ref=e4288]: 🇳🇿
+                - button "專案動作選單" [ref=e4290]:
+                  - img [ref=e4291]: more_vert
+              - generic [ref=e4295]: "[旅遊行程] 20260117｜紐西蘭入境NZTD｜申請指南"
+              - generic [ref=e4296]:
+                - text: 2026年1月17日·
+                - generic [ref=e4297]: 3 個來源
+            - generic [ref=e4299] [cursor=pointer]:
+              - link "[英語教育] 20260117｜偏鄉國小英語｜現況分析 📝" [ref=e4300]:
+                - /url: /notebook/ec60ffef-5c35-43e1-873b-7c0287a8243b
+              - generic [ref=e4301]:
+                - generic [ref=e4302]: 📝
+                - button "專案動作選單" [ref=e4304]:
+                  - img [ref=e4305]: more_vert
+              - generic [ref=e4309]: "[英語教育] 20260117｜偏鄉國小英語｜現況分析"
+              - generic [ref=e4310]:
+                - text: 2026年1月17日·
+                - generic [ref=e4311]: 2 個來源
+            - generic [ref=e4313] [cursor=pointer]:
+              - link "[學習心理] 20260117｜多巴胺與習慣養成｜經理人文章 🧠" [ref=e4314]:
+                - /url: /notebook/92e846e7-4492-4aee-bc8d-7a004b0d4677
+              - generic [ref=e4315]:
+                - generic [ref=e4316]: 🧠
+                - button "專案動作選單" [ref=e4318]:
+                  - img [ref=e4319]: more_vert
+              - generic [ref=e4323]: "[學習心理] 20260117｜多巴胺與習慣養成｜經理人文章"
+              - generic [ref=e4324]:
+                - text: 2026年1月17日·
+                - generic [ref=e4325]: 8 個來源
+            - generic [ref=e4327] [cursor=pointer]:
+              - link "[AI教育] 20260117｜AI教育報告｜推動策略 🎓" [ref=e4328]:
+                - /url: /notebook/138d1c66-959d-41e5-8c12-da8b46ee06ad
+              - generic [ref=e4329]:
+                - generic [ref=e4330]: 🎓
+                - button "專案動作選單" [ref=e4332]:
+                  - img [ref=e4333]: more_vert
+              - generic [ref=e4337]: "[AI教育] 20260117｜AI教育報告｜推動策略"
+              - generic [ref=e4338]:
+                - text: 2026年1月17日·
+                - generic [ref=e4339]: 1 個來源
+            - generic [ref=e4341] [cursor=pointer]:
+              - link "[輔導管教] 20260116｜品德行為｜檢核表 📋" [ref=e4342]:
+                - /url: /notebook/719c1a5c-06b9-4be3-a3e4-140de0a1be24
+              - generic [ref=e4343]:
+                - generic [ref=e4344]: 📋
+                - button "專案動作選單" [ref=e4346]:
+                  - img [ref=e4347]: more_vert
+              - generic [ref=e4351]: "[輔導管教] 20260116｜品德行為｜檢核表"
+              - generic [ref=e4352]:
+                - text: 2026年1月17日·
+                - generic [ref=e4353]: 7 個來源
+            - generic [ref=e4355] [cursor=pointer]:
+              - link "科技與性別教育：跨域創新教學策略 💡" [ref=e4356]:
+                - /url: /notebook/e8afb4d3-9588-42f6-bef5-9714f9df8dd4
+              - img [ref=e4358]: public
+              - generic [ref=e4359]:
+                - generic [ref=e4360]: 💡
+                - button "專案動作選單" [ref=e4362]:
+                  - img [ref=e4363]: more_vert
+              - generic [ref=e4367]: 科技與性別教育：跨域創新教學策略
+              - generic [ref=e4368]:
+                - text: 2025年11月25日·
+                - generic [ref=e4369]: 20 個來源
+            - generic [ref=e4371] [cursor=pointer]:
+              - link "國中資科課程七年級 💻" [ref=e4372]:
+                - /url: /notebook/54146d16-8dd3-4f6a-9e2d-3f08e0599824
+              - img [ref=e4374]: public
+              - generic [ref=e4375]:
+                - generic [ref=e4376]: 💻
+                - button "專案動作選單" [ref=e4378]:
+                  - img [ref=e4379]: more_vert
+              - generic [ref=e4383]: 國中資科課程七年級
+              - generic [ref=e4384]:
+                - text: 2026年1月14日·
+                - generic [ref=e4385]: 30 個來源
+            - generic [ref=e4387] [cursor=pointer]:
+              - link "[永續教育] 20260115｜低碳飲食｜食物里程教學 🌍" [ref=e4388]:
+                - /url: /notebook/63409497-6e45-43c5-a85e-2d5c4922df5f
+              - generic [ref=e4389]:
+                - generic [ref=e4390]: 🌍
+                - button "專案動作選單" [ref=e4392]:
+                  - img [ref=e4393]: more_vert
+              - generic [ref=e4397]: "[永續教育] 20260115｜低碳飲食｜食物里程教學"
+              - generic [ref=e4398]:
+                - text: 2026年1月15日·
+                - generic [ref=e4399]: 1 個來源
+            - generic [ref=e4401] [cursor=pointer]:
+              - link "[旅遊行程] 20260115｜紐西蘭南北島12日｜行程資料 🇳🇿" [ref=e4402]:
+                - /url: /notebook/9bd485af-ef3b-432c-aa8f-19490b146df4
+              - generic [ref=e4403]:
+                - generic [ref=e4404]: 🇳🇿
+                - button "專案動作選單" [ref=e4406]:
+                  - img [ref=e4407]: more_vert
+              - generic [ref=e4411]: "[旅遊行程] 20260115｜紐西蘭南北島12日｜行程資料"
+              - generic [ref=e4412]:
+                - text: 2026年1月7日·
+                - generic [ref=e4413]: 2 個來源
+            - generic [ref=e4415] [cursor=pointer]:
+              - link "[NotebookLM] 20260115｜資訊圖表Prompt｜生成框架 📊" [ref=e4416]:
+                - /url: /notebook/daabcbc7-956c-41ff-8bfa-6d6f2ea5867c
+              - generic [ref=e4417]:
+                - generic [ref=e4418]: 📊
+                - button "專案動作選單" [ref=e4420]:
+                  - img [ref=e4421]: more_vert
+              - generic [ref=e4425]: "[NotebookLM] 20260115｜資訊圖表Prompt｜生成框架"
+              - generic [ref=e4426]:
+                - text: 2026年1月15日·
+                - generic [ref=e4427]: 4 個來源
+            - generic [ref=e4429] [cursor=pointer]:
+              - link "[AI圖表] 20260115｜圖表生成指令｜建模指南 📊" [ref=e4430]:
+                - /url: /notebook/0e2bb045-dc66-4d8d-ba6b-2011afa8a17f
+              - generic [ref=e4431]:
+                - generic [ref=e4432]: 📊
+                - button "專案動作選單" [ref=e4434]:
+                  - img [ref=e4435]: more_vert
+              - generic [ref=e4439]: "[AI圖表] 20260115｜圖表生成指令｜建模指南"
+              - generic [ref=e4440]:
+                - text: 2026年1月15日·
+                - generic [ref=e4441]: 1 個來源
+            - generic [ref=e4443] [cursor=pointer]:
+              - link "[影視料理] 20260115｜黑白大廚｜賽後對談 👨‍🍳" [ref=e4444]:
+                - /url: /notebook/a33d8e11-3b9d-4f8a-803e-68cc44017e38
+              - img [ref=e4446]: public
+              - generic [ref=e4447]:
+                - generic [ref=e4448]: 👨‍🍳
+                - button "專案動作選單" [ref=e4450]:
+                  - img [ref=e4451]: more_vert
+              - generic [ref=e4455]: "[影視料理] 20260115｜黑白大廚｜賽後對談"
+              - generic [ref=e4456]:
+                - text: 2026年1月14日·
+                - generic [ref=e4457]: 4 個來源
+            - generic [ref=e4459] [cursor=pointer]:
+              - link "[AI工具] 20260115｜Notion提示詞懶人包｜AI Agent應用 🚀" [ref=e4460]:
+                - /url: /notebook/837194f2-863e-4377-92ca-135e11959dff
+              - generic [ref=e4461]:
+                - generic [ref=e4462]: 🚀
+                - button "專案動作選單" [ref=e4464]:
+                  - img [ref=e4465]: more_vert
+              - generic [ref=e4469]: "[AI工具] 20260115｜Notion提示詞懶人包｜AI Agent應用"
+              - generic [ref=e4470]:
+                - text: 2026年1月15日·
+                - generic [ref=e4471]: 4 個來源
+            - generic [ref=e4473] [cursor=pointer]:
+              - link "2026Gemini Education：Gemini in Google Classroom 教學應用指南 🎓" [ref=e4474]:
+                - /url: /notebook/d8011134-0ecd-45ca-a1e3-8e7310288767
+              - img [ref=e4476]: public
+              - generic [ref=e4477]:
+                - generic [ref=e4478]: 🎓
+                - button "專案動作選單" [ref=e4480]:
+                  - img [ref=e4481]: more_vert
+              - generic [ref=e4485]: 2026Gemini Education：Gemini in Google Classroom 教學應用指南
+              - generic [ref=e4486]:
+                - text: 2026年1月3日·
+                - generic [ref=e4487]: 42 個來源
+            - generic [ref=e4489] [cursor=pointer]:
+              - link "[校園安全] 20260113｜115年寒假｜學生活動安全宣導 🛡️" [ref=e4490]:
+                - /url: /notebook/e9cd86af-9293-4794-9ed3-0f957285ac5d
+              - generic [ref=e4491]:
+                - generic [ref=e4492]: 🛡️
+                - button "專案動作選單" [ref=e4494]:
+                  - img [ref=e4495]: more_vert
+              - generic [ref=e4499]: "[校園安全] 20260113｜115年寒假｜學生活動安全宣導"
+              - generic [ref=e4500]:
+                - text: 2025年12月31日·
+                - generic [ref=e4501]: 1 個來源
+            - generic [ref=e4503] [cursor=pointer]:
+              - link "[健康醫療] 20260113｜高血脂與急性胰臟炎｜案例資料 ⚠️" [ref=e4504]:
+                - /url: /notebook/f2fe5203-d1e0-442d-af1d-dbc618f84c6d
+              - generic [ref=e4505]:
+                - generic [ref=e4506]: ⚠️
+                - button "專案動作選單" [ref=e4508]:
+                  - img [ref=e4509]: more_vert
+              - generic [ref=e4513]: "[健康醫療] 20260113｜高血脂與急性胰臟炎｜案例資料"
+              - generic [ref=e4514]:
+                - text: 2026年1月13日·
+                - generic [ref=e4515]: 2 個來源
+            - generic [ref=e4517] [cursor=pointer]:
+              - link "[AI Agent] 20260113｜從零打造AI Agent｜入門教學 🎓" [ref=e4518]:
+                - /url: /notebook/d275dcc9-6fbd-4207-a40a-7905ff40af41
+              - generic [ref=e4519]:
+                - generic [ref=e4520]: 🎓
+                - button "專案動作選單" [ref=e4522]:
+                  - img [ref=e4523]: more_vert
+              - generic [ref=e4527]: "[AI Agent] 20260113｜從零打造AI Agent｜入門教學"
+              - generic [ref=e4528]:
+                - text: 2026年1月12日·
+                - generic [ref=e4529]: 2 個來源
+            - generic [ref=e4531] [cursor=pointer]:
+              - link "[AI圖像] 20260111｜專業風格關鍵字｜生成指南 🎨" [ref=e4532]:
+                - /url: /notebook/ed260ebc-29bd-4f49-87c6-b7b2e039093f
+              - generic [ref=e4533]:
+                - generic [ref=e4534]: 🎨
+                - button "專案動作選單" [ref=e4536]:
+                  - img [ref=e4537]: more_vert
+              - generic [ref=e4541]: "[AI圖像] 20260111｜專業風格關鍵字｜生成指南"
+              - generic [ref=e4542]:
+                - text: 2026年1月11日·
+                - generic [ref=e4543]: 1 個來源
+            - generic [ref=e4545] [cursor=pointer]:
+              - link "[旅遊行程] 20260111｜紐西蘭南北島12日｜行程規劃 🇳🇿" [ref=e4546]:
+                - /url: /notebook/03edb9b1-7c48-4edc-8008-a1969968719e
+              - generic [ref=e4547]:
+                - generic [ref=e4548]: 🇳🇿
+                - button "專案動作選單" [ref=e4550]:
+                  - img [ref=e4551]: more_vert
+              - generic [ref=e4555]: "[旅遊行程] 20260111｜紐西蘭南北島12日｜行程規劃"
+              - generic [ref=e4556]:
+                - text: 2026年1月11日·
+                - generic [ref=e4557]: 1 個來源
+            - generic [ref=e4559] [cursor=pointer]:
+              - link "[學習心理] 20260111｜多元智能與大五人格｜學習歷程指南 🎓" [ref=e4560]:
+                - /url: /notebook/d2d2cb27-b1cf-40fb-a4c2-5f47f31511a3
+              - generic [ref=e4561]:
+                - generic [ref=e4562]: 🎓
+                - button "專案動作選單" [ref=e4564]:
+                  - img [ref=e4565]: more_vert
+              - generic [ref=e4569]: "[學習心理] 20260111｜多元智能與大五人格｜學習歷程指南"
+              - generic [ref=e4570]:
+                - text: 2026年1月11日·
+                - generic [ref=e4571]: 9 個來源
+            - generic [ref=e4573] [cursor=pointer]:
+              - link "[社群經營] 20260111｜線上教學社群｜入社問題解答 🎓" [ref=e4574]:
+                - /url: /notebook/7d9b673e-c57a-4e30-9f70-a1b4439457e9
+              - generic [ref=e4575]:
+                - generic [ref=e4576]: 🎓
+                - button "專案動作選單" [ref=e4578]:
+                  - img [ref=e4579]: more_vert
+              - generic [ref=e4583]: "[社群經營] 20260111｜線上教學社群｜入社問題解答"
+              - generic [ref=e4584]:
+                - text: 2026年1月11日·
+                - generic [ref=e4585]: 1 個來源
+            - generic [ref=e4587] [cursor=pointer]:
+              - link "[NotebookLM] 20260111｜進階功能與擴充外掛｜教學分享 🔌" [ref=e4588]:
+                - /url: /notebook/7f957622-c6ae-41be-a998-752553925326
+              - generic [ref=e4589]:
+                - generic [ref=e4590]: 🔌
+                - button "專案動作選單" [ref=e4592]:
+                  - img [ref=e4593]: more_vert
+              - generic [ref=e4597]: "[NotebookLM] 20260111｜進階功能與擴充外掛｜教學分享"
+              - generic [ref=e4598]:
+                - text: 2026年1月11日·
+                - generic [ref=e4599]: 6 個來源
+            - generic [ref=e4601] [cursor=pointer]:
+              - link "[AI教育] 20260110｜AI垃圾內容｜孩童教育危機 🛡️" [ref=e4602]:
+                - /url: /notebook/6732f361-af9c-40a6-8f77-44c1cd447c7e
+              - generic [ref=e4603]:
+                - generic [ref=e4604]: 🛡️
+                - button "專案動作選單" [ref=e4606]:
+                  - img [ref=e4607]: more_vert
+              - generic [ref=e4611]: "[AI教育] 20260110｜AI垃圾內容｜孩童教育危機"
+              - generic [ref=e4612]:
+                - text: 2026年1月10日·
+                - generic [ref=e4613]: 1 個來源
+            - generic [ref=e4615] [cursor=pointer]:
+              - link "[AI開發] 20260110｜Build with Andrew｜開發筆記 🚀" [ref=e4616]:
+                - /url: /notebook/f96db4ca-0265-4cfe-acfc-9477abb9e2db
+              - generic [ref=e4617]:
+                - generic [ref=e4618]: 🚀
+                - button "專案動作選單" [ref=e4620]:
+                  - img [ref=e4621]: more_vert
+              - generic [ref=e4625]: "[AI開發] 20260110｜Build with Andrew｜開發筆記"
+              - generic [ref=e4626]:
+                - text: 2026年1月10日·
+                - generic [ref=e4627]: 1 個來源
+            - generic [ref=e4629] [cursor=pointer]:
+              - link "[AI工具] 20260109｜Chrome分頁簡報筆記｜效率指南 🪟" [ref=e4630]:
+                - /url: /notebook/5663e838-73f4-43a1-8edf-05170cbd2a86
+              - generic [ref=e4631]:
+                - generic [ref=e4632]: 🪟
+                - button "專案動作選單" [ref=e4634]:
+                  - img [ref=e4635]: more_vert
+              - generic [ref=e4639]: "[AI工具] 20260109｜Chrome分頁簡報筆記｜效率指南"
+              - generic [ref=e4640]:
+                - text: 2026年1月9日·
+                - generic [ref=e4641]: 7 個來源
+            - generic [ref=e4643] [cursor=pointer]:
+              - link "[Chromebook] 20260109｜多重登入與帳號切換｜全攻略 🔄" [ref=e4644]:
+                - /url: /notebook/35cca6a6-ca5b-4130-b296-fb3f88d190b4
+              - generic [ref=e4645]:
+                - generic [ref=e4646]: 🔄
+                - button "專案動作選單" [ref=e4648]:
+                  - img [ref=e4649]: more_vert
+              - generic [ref=e4653]: "[Chromebook] 20260109｜多重登入與帳號切換｜全攻略"
+              - generic [ref=e4654]:
+                - text: 2026年1月9日·
+                - generic [ref=e4655]: 1 個來源
+            - generic [ref=e4657] [cursor=pointer]:
+              - link "[Google工具] 20260107｜Google文件高效辦公｜簡報資料 📊" [ref=e4658]:
+                - /url: /notebook/f44fd46b-54e0-43f5-b3dd-0d50cfd0c517
+              - generic [ref=e4659]:
+                - generic [ref=e4660]: 📊
+                - button "專案動作選單" [ref=e4662]:
+                  - img [ref=e4663]: more_vert
+              - generic [ref=e4667]: "[Google工具] 20260107｜Google文件高效辦公｜簡報資料"
+              - generic [ref=e4668]:
+                - text: 2026年1月7日·
+                - generic [ref=e4669]: 1 個來源
+            - generic [ref=e4671] [cursor=pointer]:
+              - link "[教育評量] 20260107｜學生學習表現評語｜待補來源 📔" [ref=e4672]:
+                - /url: /notebook/f6cdb898-ade7-4f33-b3cf-b3a2eaded5bc
+              - generic [ref=e4673]:
+                - generic [ref=e4674]: 📔
+                - button "專案動作選單" [ref=e4676]:
+                  - img [ref=e4677]: more_vert
+              - generic [ref=e4681]: "[教育評量] 20260107｜學生學習表現評語｜待補來源"
+              - generic [ref=e4682]:
+                - text: 2026年1月7日·
+                - generic [ref=e4683]: 0 個來源
+            - generic [ref=e4685] [cursor=pointer]:
+              - link "[親子旅遊] 20260107｜蠟筆小新2026｜出國大作戰 ✈️" [ref=e4686]:
+                - /url: /notebook/b381e753-2613-4852-9662-370a34fddf1f
+              - generic [ref=e4687]:
+                - generic [ref=e4688]: ✈️
+                - button "專案動作選單" [ref=e4690]:
+                  - img [ref=e4691]: more_vert
+              - generic [ref=e4695]: "[親子旅遊] 20260107｜蠟筆小新2026｜出國大作戰"
+              - generic [ref=e4696]:
+                - text: 2026年1月7日·
+                - generic [ref=e4697]: 8 個來源
+            - generic [ref=e4699] [cursor=pointer]:
+              - link "[國語文學] 20260106｜巨人的花園｜文本資料 🏰" [ref=e4700]:
+                - /url: /notebook/a7504f8f-c69a-4f53-a206-7ccc700e4ab8
+              - generic [ref=e4701]:
+                - generic [ref=e4702]: 🏰
+                - button "專案動作選單" [ref=e4704]:
+                  - img [ref=e4705]: more_vert
+              - generic [ref=e4709]: "[國語文學] 20260106｜巨人的花園｜文本資料"
+              - generic [ref=e4710]:
+                - text: 2026年1月7日·
+                - generic [ref=e4711]: 2 個來源
+            - generic [ref=e4713] [cursor=pointer]:
+              - link "[AI工具] 20260106｜Google Gemini｜資料筆記 📔" [ref=e4714]:
+                - /url: /notebook/a5dc8b45-6e1c-4df5-9729-ad76d71a6a7e
+              - generic [ref=e4715]:
+                - generic [ref=e4716]: 📔
+                - button "專案動作選單" [ref=e4718]:
+                  - img [ref=e4719]: more_vert
+              - generic [ref=e4723]: "[AI工具] 20260106｜Google Gemini｜資料筆記"
+              - generic [ref=e4724]:
+                - text: 2026年1月6日·
+                - generic [ref=e4725]: 1 個來源
+            - generic [ref=e4727] [cursor=pointer]:
+              - link "20260101_李炫皞組長Gemini 遇上 Chromebook = 最強雲端 AI 助理！ ☁️" [ref=e4728]:
+                - /url: /notebook/5721bdad-c5e0-4111-894c-c193584e7f7d
+              - img [ref=e4730]: public
+              - generic [ref=e4731]:
+                - generic [ref=e4732]: ☁️
+                - button "專案動作選單" [ref=e4734]:
+                  - img [ref=e4735]: more_vert
+              - generic [ref=e4739]: 20260101_李炫皞組長Gemini 遇上 Chromebook = 最強雲端 AI 助理！
+              - generic [ref=e4740]:
+                - text: 2026年1月4日·
+                - generic [ref=e4741]: 3 個來源
+            - generic [ref=e4743] [cursor=pointer]:
+              - link "[NotebookLM] 20260104｜系統架構與YAML簡報風格｜控制指南 🏗️" [ref=e4744]:
+                - /url: /notebook/4ffbc229-92aa-42c0-95b6-f941f512af1e
+              - generic [ref=e4745]:
+                - generic [ref=e4746]: 🏗️
+                - button "專案動作選單" [ref=e4748]:
+                  - img [ref=e4749]: more_vert
+              - generic [ref=e4753]: "[NotebookLM] 20260104｜系統架構與YAML簡報風格｜控制指南"
+              - generic [ref=e4754]:
+                - text: 2026年1月4日·
+                - generic [ref=e4755]: 10 個來源
+            - generic [ref=e4757] [cursor=pointer]:
+              - link "[旅遊行程] 20260103｜合歡山二日遊｜時間軸 🏞️" [ref=e4758]:
+                - /url: /notebook/a4acb29b-3332-4a4d-9f33-50a542145936
+              - generic [ref=e4759]:
+                - generic [ref=e4760]: 🏞️
+                - button "專案動作選單" [ref=e4762]:
+                  - img [ref=e4763]: more_vert
+              - generic [ref=e4767]: "[旅遊行程] 20260103｜合歡山二日遊｜時間軸"
+              - generic [ref=e4768]:
+                - text: 2025年11月23日·
+                - generic [ref=e4769]: 1 個來源
+            - generic [ref=e4771] [cursor=pointer]:
+              - link "[文學閱讀] 20260102｜世界文學速讀｜計畫 📚" [ref=e4772]:
+                - /url: /notebook/96d5fc69-740e-4d24-8496-16f0a601bc04
+              - generic [ref=e4773]:
+                - generic [ref=e4774]: 📚
+                - button "專案動作選單" [ref=e4776]:
+                  - img [ref=e4777]: more_vert
+              - generic [ref=e4781]: "[文學閱讀] 20260102｜世界文學速讀｜計畫"
+              - generic [ref=e4782]:
+                - text: 2026年1月2日·
+                - generic [ref=e4783]: 1 個來源
+            - generic [ref=e4785] [cursor=pointer]:
+              - link "[國語文學] 20260101｜母雞｜老舍文本 ❤️" [ref=e4786]:
+                - /url: /notebook/29009ff4-47a3-481c-84f3-7824afbf1024
+              - generic [ref=e4787]:
+                - generic [ref=e4788]: ❤️
+                - button "專案動作選單" [ref=e4790]:
+                  - img [ref=e4791]: more_vert
+              - generic [ref=e4795]: "[國語文學] 20260101｜母雞｜老舍文本"
+              - generic [ref=e4796]:
+                - text: 2026年1月1日·
+                - generic [ref=e4797]: 1 個來源
+            - generic [ref=e4799] [cursor=pointer]:
+              - link "[NotebookLM] 20260101｜自動生成簡報圖表｜優化編輯指南 📊" [ref=e4800]:
+                - /url: /notebook/98fc7c1c-8784-440c-bc45-fdcfec17c4f2
+              - generic [ref=e4801]:
+                - generic [ref=e4802]: 📊
+                - button "專案動作選單" [ref=e4804]:
+                  - img [ref=e4805]: more_vert
+              - generic [ref=e4809]: "[NotebookLM] 20260101｜自動生成簡報圖表｜優化編輯指南"
+              - generic [ref=e4810]:
+                - text: 2026年1月1日·
+                - generic [ref=e4811]: 1 個來源
+            - generic [ref=e4813] [cursor=pointer]:
+              - link "[Chrome工具] 20260101｜Chrome升級清單｜Gemini資料 💎" [ref=e4814]:
+                - /url: /notebook/d03d55bd-358b-41a9-b528-fb32cd42e91a
+              - generic [ref=e4815]:
+                - generic [ref=e4816]: 💎
+                - button "專案動作選單" [ref=e4818]:
+                  - img [ref=e4819]: more_vert
+              - generic [ref=e4823]: "[Chrome工具] 20260101｜Chrome升級清單｜Gemini資料"
+              - generic [ref=e4824]:
+                - text: 2026年1月1日·
+                - generic [ref=e4825]: 1 個來源
+            - generic [ref=e4827] [cursor=pointer]:
+              - link "[教育行政] 20251231｜導師加給與鐘點費｜調整資料 🍎" [ref=e4828]:
+                - /url: /notebook/1b9b7ed1-563d-4930-b30e-a0c29d02ef61
+              - generic [ref=e4829]:
+                - generic [ref=e4830]: 🍎
+                - button "專案動作選單" [ref=e4832]:
+                  - img [ref=e4833]: more_vert
+              - generic [ref=e4837]: "[教育行政] 20251231｜導師加給與鐘點費｜調整資料"
+              - generic [ref=e4838]:
+                - text: 2025年12月31日·
+                - generic [ref=e4839]: 1 個來源
+            - generic [ref=e4841] [cursor=pointer]:
+              - link "[AI圖像] 20251230｜泳池人像照片｜生成提示 📸" [ref=e4842]:
+                - /url: /notebook/fa820bed-4965-46d9-84b7-6b144b016952
+              - generic [ref=e4843]:
+                - generic [ref=e4844]: 📸
+                - button "專案動作選單" [ref=e4846]:
+                  - img [ref=e4847]: more_vert
+              - generic [ref=e4851]: "[AI圖像] 20251230｜泳池人像照片｜生成提示"
+              - generic [ref=e4852]:
+                - text: 2025年12月31日·
+                - generic [ref=e4853]: 1 個來源
+            - generic [ref=e4855] [cursor=pointer]:
+              - link "[AI技術] 20251230｜Google RAG System｜核心價值與優勢 🤖" [ref=e4856]:
+                - /url: /notebook/f2e02064-9cd9-4c62-8b37-6935806c6214
+              - generic [ref=e4857]:
+                - generic [ref=e4858]: 🤖
+                - button "專案動作選單" [ref=e4860]:
+                  - img [ref=e4861]: more_vert
+              - generic [ref=e4865]: "[AI技術] 20251230｜Google RAG System｜核心價值與優勢"
+              - generic [ref=e4866]:
+                - text: 2025年12月30日·
+                - generic [ref=e4867]: 1 個來源
+            - generic [ref=e4869] [cursor=pointer]:
+              - link "阿原之聲： Gemini 3 怎麼可以這樣用！多模態教學應用 🚀 💡" [ref=e4870]:
+                - /url: /notebook/83cdf73e-3ecc-4c3e-802f-f69579a8a0bb
+              - img [ref=e4872]: public
+              - generic [ref=e4873]:
+                - generic [ref=e4874]: 💡
+                - button "專案動作選單" [ref=e4876]:
+                  - img [ref=e4877]: more_vert
+              - generic [ref=e4881]: 阿原之聲： Gemini 3 怎麼可以這樣用！多模態教學應用 🚀
+              - generic [ref=e4882]:
+                - text: 2025年12月12日·
+                - generic [ref=e4883]: 1 個來源
+            - generic [ref=e4885] [cursor=pointer]:
+              - link "[地方活動] 20251230｜雲林縣跨年晚會｜2025-2026 🚧" [ref=e4886]:
+                - /url: /notebook/7059b76a-32c1-4271-b6dc-bf06a7757537
+              - generic [ref=e4887]:
+                - generic [ref=e4888]: 🚧
+                - button "專案動作選單" [ref=e4890]:
+                  - img [ref=e4891]: more_vert
+              - generic [ref=e4895]: "[地方活動] 20251230｜雲林縣跨年晚會｜2025-2026"
+              - generic [ref=e4896]:
+                - text: 2025年12月30日·
+                - generic [ref=e4897]: 1 個來源
+            - generic [ref=e4899] [cursor=pointer]:
+              - link "[性別平等] 20251230｜國家考試｜白皮書 ⚖️" [ref=e4900]:
+                - /url: /notebook/a5554daf-d3fd-41dd-9785-44673684fa0f
+              - generic [ref=e4901]:
+                - generic [ref=e4902]: ⚖️
+                - button "專案動作選單" [ref=e4904]:
+                  - img [ref=e4905]: more_vert
+              - generic [ref=e4909]: "[性別平等] 20251230｜國家考試｜白皮書"
+              - generic [ref=e4910]:
+                - text: 2025年12月30日·
+                - generic [ref=e4911]: 1 個來源
+            - generic [ref=e4913] [cursor=pointer]:
+              - link "兩大AI大語言模型應用 🚀" [ref=e4914]:
+                - /url: /notebook/82e91424-8e29-41a0-9380-5803fe3d1020
+              - img [ref=e4916]: public
+              - generic [ref=e4917]:
+                - generic [ref=e4918]: 🚀
+                - button "專案動作選單" [ref=e4920]:
+                  - img [ref=e4921]: more_vert
+              - generic [ref=e4925]: 兩大AI大語言模型應用
+              - generic [ref=e4926]:
+                - text: 2025年12月28日·
+                - generic [ref=e4927]: 2 個來源
+            - generic [ref=e4929] [cursor=pointer]:
+              - link "【晨學講堂】員工必用問答系統 📑" [ref=e4930]:
+                - /url: /notebook/76c85ae6-b16b-41a8-af5a-c869b2ec31ad
+              - img [ref=e4932]: public
+              - generic [ref=e4933]:
+                - generic [ref=e4934]: 📑
+                - button "專案動作選單" [ref=e4936]:
+                  - img [ref=e4937]: more_vert
+              - generic [ref=e4941]: 【晨學講堂】員工必用問答系統
+              - generic [ref=e4942]:
+                - text: 2025年12月14日·
+                - generic [ref=e4943]: 3 個來源
+            - generic [ref=e4945] [cursor=pointer]:
+              - link "四四南村 🏙️" [ref=e4946]:
+                - /url: /notebook/e9168fa2-adb1-433d-9e9c-fac3077a34de
+              - img [ref=e4948]: public
+              - generic [ref=e4949]:
+                - generic [ref=e4950]: 🏙️
+                - button "專案動作選單" [ref=e4952]:
+                  - img [ref=e4953]: more_vert
+              - generic [ref=e4957]: 四四南村
+              - generic [ref=e4958]:
+                - text: 2025年12月26日·
+                - generic [ref=e4959]: 13 個來源
+            - generic [ref=e4961] [cursor=pointer]:
+              - link "[心理陪伴] 20251226｜葉子語錄｜心情導師 🍃" [ref=e4962]:
+                - /url: /notebook/aa241219-5e13-4494-9450-89f0325a4842
+              - generic [ref=e4963]:
+                - generic [ref=e4964]: 🍃
+                - button "專案動作選單" [ref=e4966]:
+                  - img [ref=e4967]: more_vert
+              - generic [ref=e4971]: "[心理陪伴] 20251226｜葉子語錄｜心情導師"
+              - generic [ref=e4972]:
+                - text: 2025年12月26日·
+                - generic [ref=e4973]: 4 個來源
+            - generic [ref=e4975] [cursor=pointer]:
+              - link "[永續教育] 20251225｜國小SDGs｜實施規劃 🌱" [ref=e4976]:
+                - /url: /notebook/6856dcd5-6086-4b3e-ab12-e973c69fa94d
+              - generic [ref=e4977]:
+                - generic [ref=e4978]: 🌱
+                - button "專案動作選單" [ref=e4980]:
+                  - img [ref=e4981]: more_vert
+              - generic [ref=e4985]: "[永續教育] 20251225｜國小SDGs｜實施規劃"
+              - generic [ref=e4986]:
+                - text: 2025年12月25日·
+                - generic [ref=e4987]: 1 個來源
+            - generic [ref=e4989] [cursor=pointer]:
+              - link "[產業研究] 20251220｜台灣手搖茶飲｜全景調查 🧋" [ref=e4990]:
+                - /url: /notebook/a655be6d-bce6-4003-b512-82a4bb7b98ff
+              - generic [ref=e4991]:
+                - generic [ref=e4992]: 🧋
+                - button "專案動作選單" [ref=e4994]:
+                  - img [ref=e4995]: more_vert
+              - generic [ref=e4999]: "[產業研究] 20251220｜台灣手搖茶飲｜全景調查"
+              - generic [ref=e5000]:
+                - text: 2025年12月19日·
+                - generic [ref=e5001]: 2 個來源
+            - generic [ref=e5003] [cursor=pointer]:
+              - link "[永續教育] 20251218｜國小淨零生活｜推動方案 ♻️" [ref=e5004]:
+                - /url: /notebook/593f773e-9fbe-488a-b417-06a60eca2034
+              - generic [ref=e5005]:
+                - generic [ref=e5006]: ♻️
+                - button "專案動作選單" [ref=e5008]:
+                  - img [ref=e5009]: more_vert
+              - generic [ref=e5013]: "[永續教育] 20251218｜國小淨零生活｜推動方案"
+              - generic [ref=e5014]:
+                - text: 2025年12月18日·
+                - generic [ref=e5015]: 1 個來源
+            - generic [ref=e5017] [cursor=pointer]:
+              - link "[國語文學] 20251217｜八拜之交｜友誼八種境界 🤝" [ref=e5018]:
+                - /url: /notebook/d2769d96-fa27-4232-b4e4-dd877634662d
+              - generic [ref=e5019]:
+                - generic [ref=e5020]: 🤝
+                - button "專案動作選單" [ref=e5022]:
+                  - img [ref=e5023]: more_vert
+              - generic [ref=e5027]: "[國語文學] 20251217｜八拜之交｜友誼八種境界"
+              - generic [ref=e5028]:
+                - text: 2025年12月17日·
+                - generic [ref=e5029]: 1 個來源
+            - generic [ref=e5031] [cursor=pointer]:
+              - link "[教學工具] 20251217｜Padlet互動看板協作白板｜AI助理 🧑‍🏫" [ref=e5032]:
+                - /url: /notebook/642a2bcc-d2e9-4ceb-aa87-94c51ebc2e99
+              - generic [ref=e5033]:
+                - generic [ref=e5034]: 🧑‍🏫
+                - button "專案動作選單" [ref=e5036]:
+                  - img [ref=e5037]: more_vert
+              - generic [ref=e5041]: "[教學工具] 20251217｜Padlet互動看板協作白板｜AI助理"
+              - generic [ref=e5042]:
+                - text: 2025年12月17日·
+                - generic [ref=e5043]: 1 個來源
+            - generic [ref=e5045] [cursor=pointer]:
+              - link "[社會研究] 20251216｜台灣節慶活動｜休閒社會學 🎭" [ref=e5046]:
+                - /url: /notebook/9ff7f7d7-5244-4686-8895-f1901a227afe
+              - generic [ref=e5047]:
+                - generic [ref=e5048]: 🎭
+                - button "專案動作選單" [ref=e5050]:
+                  - img [ref=e5051]: more_vert
+              - generic [ref=e5055]: "[社會研究] 20251216｜台灣節慶活動｜休閒社會學"
+              - generic [ref=e5056]:
+                - text: 2025年12月15日·
+                - generic [ref=e5057]: 1 個來源
+            - generic [ref=e5059] [cursor=pointer]:
+              - link "[投資分析] 20251214｜台積電｜投資分析 📈" [ref=e5060]:
+                - /url: /notebook/29efb02a-e62f-41a2-bccc-2f160598d8bd
+              - generic [ref=e5061]:
+                - generic [ref=e5062]: 📈
+                - button "專案動作選單" [ref=e5064]:
+                  - img [ref=e5065]: more_vert
+              - generic [ref=e5069]: "[投資分析] 20251214｜台積電｜投資分析"
+              - generic [ref=e5070]:
+                - text: 2025年12月14日·
+                - generic [ref=e5071]: 2 個來源
+            - generic [ref=e5073] [cursor=pointer]:
+              - link "[NotebookLM] 20251210｜升級與擴充應用外掛｜解析 💡" [ref=e5074]:
+                - /url: /notebook/284d8e8d-9979-4cd0-9c40-30584cecbcd1
+              - generic [ref=e5075]:
+                - generic [ref=e5076]: 💡
+                - button "專案動作選單" [ref=e5078]:
+                  - img [ref=e5079]: more_vert
+              - generic [ref=e5083]: "[NotebookLM] 20251210｜升級與擴充應用外掛｜解析"
+              - generic [ref=e5084]:
+                - text: 2025年12月10日·
+                - generic [ref=e5085]: 1 個來源
+            - generic [ref=e5087] [cursor=pointer]:
+              - link "[文學閱讀] 20251206｜憤怒的葡萄｜文本資料 🍇" [ref=e5088]:
+                - /url: /notebook/9337dc9d-87ca-4158-94e4-64c8384794b7
+              - generic [ref=e5089]:
+                - generic [ref=e5090]: 🍇
+                - button "專案動作選單" [ref=e5092]:
+                  - img [ref=e5093]: more_vert
+              - generic [ref=e5097]: "[文學閱讀] 20251206｜憤怒的葡萄｜文本資料"
+              - generic [ref=e5098]:
+                - text: 2025年12月6日·
+                - generic [ref=e5099]: 1 個來源
+            - generic [ref=e5101] [cursor=pointer]:
+              - link "[兒童教育] 20251206｜勇闖乳酪迷宮｜變革教育 🧀" [ref=e5102]:
+                - /url: /notebook/76982998-a6f5-4d32-8736-085f40030617
+              - generic [ref=e5103]:
+                - generic [ref=e5104]: 🧀
+                - button "專案動作選單" [ref=e5106]:
+                  - img [ref=e5107]: more_vert
+              - generic [ref=e5111]: "[兒童教育] 20251206｜勇闖乳酪迷宮｜變革教育"
+              - generic [ref=e5112]:
+                - text: 2025年12月6日·
+                - generic [ref=e5113]: 1 個來源
+            - generic [ref=e5115] [cursor=pointer]:
+              - link "[教育行政] 20251130｜音樂暨鄉土歌謠比賽｜會務部署 📋" [ref=e5116]:
+                - /url: /notebook/235ab108-f769-49d3-aff2-ec23c10e615d
+              - generic [ref=e5117]:
+                - generic [ref=e5118]: 📋
+                - button "專案動作選單" [ref=e5120]:
+                  - img [ref=e5121]: more_vert
+              - generic [ref=e5125]: "[教育行政] 20251130｜音樂暨鄉土歌謠比賽｜會務部署"
+              - generic [ref=e5126]:
+                - text: 2025年11月30日·
+                - generic [ref=e5127]: 7 個來源
+            - generic [ref=e5129] [cursor=pointer]:
+              - link "[教育行政] 20251129｜雲林區高中特色招生｜核定要點 📑" [ref=e5130]:
+                - /url: /notebook/45d773d1-9f2b-4f7f-8d8b-ad474336da53
+              - generic [ref=e5131]:
+                - generic [ref=e5132]: 📑
+                - button "專案動作選單" [ref=e5134]:
+                  - img [ref=e5135]: more_vert
+              - generic [ref=e5139]: "[教育行政] 20251129｜雲林區高中特色招生｜核定要點"
+              - generic [ref=e5140]:
+                - text: 2025年11月29日·
+                - generic [ref=e5141]: 1 個來源

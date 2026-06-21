@@ -1,0 +1,49 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e6]:
+        - generic [ref=e7]: 載入中
+        - progressbar [ref=e8]
+      - main [ref=e15]:
+        - generic [ref=e16]:
+          - img [ref=e19]
+          - generic [ref=e24]:
+            - heading "登入" [level=1] [ref=e25]
+            - generic [ref=e26]: 使用 Google 帳戶登入。請注意，瀏覽器中的其他 Google 應用程式可以存取您登入的帳戶。
+        - generic [ref=e29]:
+          - generic [ref=e34]:
+            - generic [ref=e39]:
+              - textbox "電子郵件地址或電話號碼" [active] [ref=e40]
+              - generic: 電子郵件地址或電話號碼
+            - button "忘記電子郵件地址？" [ref=e44] [cursor=pointer]
+          - generic [ref=e47]:
+            - text: 如果這不是你的電腦，請使用訪客模式以私密方式登入。
+            - link "進一步瞭解如何使用訪客模式 (外部連結，在新視窗開啟)" [ref=e48] [cursor=pointer]:
+              - /url: https://support.google.com/chrome/answer/6130773?hl=zh-TW
+              - text: 進一步瞭解如何使用訪客模式
+        - generic [ref=e50]:
+          - button "下一步" [ref=e54]:
+            - generic [ref=e57]: 下一步
+          - button "建立帳戶" [ref=e63]:
+            - generic [ref=e66]: 建立帳戶
+    - contentinfo [ref=e70]:
+      - combobox "變更語言 繁體中文" [ref=e74] [cursor=pointer]:
+        - generic:
+          - generic: 繁體中文
+        - generic:
+          - img
+      - list [ref=e76]:
+        - listitem [ref=e77]:
+          - link "開啟 Google 帳戶說明中心 (在新視窗開啟此外部連結)" [ref=e78] [cursor=pointer]:
+            - /url: https://support.google.com/accounts?hl=zh-TW&p=account_iph
+            - text: 說明
+        - listitem [ref=e79]:
+          - link "隱私權政策 (在新視窗開啟此外部連結)" [ref=e80] [cursor=pointer]:
+            - /url: https://accounts.google.com/TOS?loc=TW&hl=zh-TW&privacy=true
+            - text: 隱私權設定
+        - listitem [ref=e81]:
+          - link "Google 服務條款 (外部連結，在新視窗開啟)" [ref=e82] [cursor=pointer]:
+            - /url: https://accounts.google.com/TOS?loc=TW&hl=zh-TW
+            - text: 條款
+  - iframe [ref=e83]:
+    

@@ -1,0 +1,24 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e5]:
+    - button "Google 應用程式" [ref=e9] [cursor=pointer]:
+      - img [ref=e10]
+    - button "Google 帳戶： 鍾進益 (jychun2005@gmail.com)" [ref=e15] [cursor=pointer]:
+      - img [ref=e17]
+      - img [ref=e23]
+  - generic [ref=e26]:
+    - generic [ref=e28]:
+      - link "NotebookLM 首頁" [ref=e30] [cursor=pointer]:
+        - /url: /
+        - img "NotebookLM 標誌" [ref=e32]
+      - generic "設定" [ref=e35]:
+        - button "設定" [ref=e37]:
+          - img [ref=e38]: settings
+          - generic [ref=e40]: 設定
+    - generic [ref=e43]:
+      - generic [ref=e44]: 正在載入筆記本...
+      - progressbar "正在載入專案" [ref=e46]:
+        - img [ref=e48]
+        - generic [ref=e51]:
+          - img [ref=e53]
+          - img [ref=e56]
+          - img [ref=e59]
